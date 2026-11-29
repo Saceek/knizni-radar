@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:13:53.151Z",
+  "updatedAt": "2026-11-29T14:13:20.923Z",
   "games": [
     {
       "title": "just volleyball",
@@ -470,18 +470,6 @@
       "note": "Minimální konfigurace: NVIDIA GTX 960 (4GB) / AMD Radeon R9 380, 2.5Ghz or better"
     },
     {
-      "title": "Zkoušky v čínském stylu",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD Graphics 4400",
-      "cpu": "i5",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics 4400, i5"
-    },
-    {
       "title": "Sardoinky",
       "tier": "green",
       "tiers": {
@@ -492,6 +480,18 @@
       "cpu": "2.0 GHz quad-core or better",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Dedicated GPU with OpenGL 3.0+, 2.0 GHz quad-core or better"
+    },
+    {
+      "title": "Zkoušky v čínském stylu",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics 4400",
+      "cpu": "i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics 4400, i5"
     },
     {
       "title": "When Chests Rain Tons of Loot",
@@ -650,18 +650,6 @@
       "note": "Minimální konfigurace: Integrated Graphics, 2.0GHz"
     },
     {
-      "title": "Arkheron",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB",
-      "cpu": "Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB, Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core"
-    },
-    {
       "title": "Malignus",
       "tier": "green",
       "tiers": {
@@ -672,6 +660,18 @@
       "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600 (6 cores)",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 Super / AMD Radeon RX 6600, 6 GB VRAM, Intel Core i5-12400 / AMD Ryzen 5 5600 (6 cores)"
+    },
+    {
+      "title": "Arkheron",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB",
+      "cpu": "Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB, Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core"
     },
     {
       "title": "Shanhai Phantasm",
@@ -686,18 +686,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 / Intel Iris Xe Graphics or better, Intel Core i5 or AMD Ryzen 5"
     },
     {
-      "title": "Warpack",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1060 / AMD equivalent",
-      "cpu": "Intel i7 / Ryzen 5",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1060 / AMD equivalent, Intel i7 / Ryzen 5"
-    },
-    {
       "title": "Paper2Galgame",
       "tier": "green",
       "tiers": {
@@ -708,6 +696,18 @@
       "cpu": "Intel Core i3 / AMD Ryzen 3",
       "usedMinimum": true,
       "note": "Minimální konfigurace: DirectX 11–compatible integrated or dedicated graphics, Intel Core i3 / AMD Ryzen 3"
+    },
+    {
+      "title": "Warpack",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1060 / AMD equivalent",
+      "cpu": "Intel i7 / Ryzen 5",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1060 / AMD equivalent, Intel i7 / Ryzen 5"
     },
     {
       "title": "Func Key",
@@ -734,18 +734,6 @@
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 or AMD equivalent, Intel Core i5-2500 or AMD equivalent"
     },
     {
-      "title": "SCAD",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD Graphics 4000",
-      "cpu": "2GHz 4 Cores",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics 4000, 2GHz 4 Cores"
-    },
-    {
       "title": "Underbloom",
       "tier": "green",
       "tiers": {
@@ -756,6 +744,18 @@
       "cpu": "Any dual-core processor from 2015 or later",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Any GPU that runs a web browser (the game draws a 640x360 picture), Any dual-core processor from 2015 or later"
+    },
+    {
+      "title": "SCAD",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics 4000",
+      "cpu": "2GHz 4 Cores",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics 4000, 2GHz 4 Cores"
     },
     {
       "title": "A Real Life Party",
