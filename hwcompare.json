@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T05:13:47.468Z",
+  "updatedAt": "2026-11-30T06:14:40.670Z",
   "games": [
     {
       "title": "just volleyball",
@@ -782,6 +782,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 5600 XT (6 GB), Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
+      "title": "Incremental RTS",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD 4000",
+      "cpu": "Dual Core 2.5 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Intel HD 4000, Dual Core 2.5 GHz"
+    },
+    {
       "title": "Shark Mart",
       "tier": "orange",
       "tiers": {
@@ -804,18 +816,6 @@
       "cpu": "Any",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Any, Any"
-    },
-    {
-      "title": "Incremental RTS",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD 4000",
-      "cpu": "Dual Core 2.5 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Intel HD 4000, Dual Core 2.5 GHz"
     },
     {
       "title": "BORE",
@@ -902,6 +902,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 12 GB / AMD Radeon RX 6700 XT 12 GB, Intel Core i5-12400 / AMD Ryzen 5 5600X"
     },
     {
+      "title": "Auto Mechanic Tidy Up",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "RTX 3060",
+      "cpu": "Intel Core i7 8700K",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: RTX 3060, Intel Core i7 8700K"
+    },
+    {
       "title": "Toto's Journey",
       "tier": "red",
       "tiers": {
@@ -912,18 +924,6 @@
       "cpu": "Intel Core i5-12600K / AMD Ryzen 5 5600X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 12 GB, Intel Core i5-12600K / AMD Ryzen 5 5600X"
-    },
-    {
-      "title": "少女三国志",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated",
-      "cpu": "2Ghz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Integrated, 2Ghz"
     }
   ]
 }
