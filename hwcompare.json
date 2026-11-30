@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T14:14:30.048Z",
+  "updatedAt": "2026-11-30T15:13:51.327Z",
   "games": [
     {
       "title": "just volleyball",
@@ -614,6 +614,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060, i5-7400"
     },
     {
+      "title": "Arkheron",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB",
+      "cpu": "Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB, Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core"
+    },
+    {
       "title": "Cucumber",
       "tier": "green",
       "tiers": {
@@ -636,18 +648,6 @@
       "cpu": "Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 or equivalent, Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz"
-    },
-    {
-      "title": "Arkheron",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB",
-      "cpu": "Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB, Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core"
     },
     {
       "title": "Traveloot",
@@ -686,6 +686,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 Super / AMD Radeon RX 6600, 6 GB VRAM, Intel Core i5-12400 / AMD Ryzen 5 5600 (6 cores)"
     },
     {
+      "title": "A Real Life Party",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA® GeForce® GTX 1060",
+      "cpu": "Intel® Core™ i7-4770 or AMD Ryzen™ 5 1400",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA® GeForce® GTX 1060, Intel® Core™ i7-4770 or AMD Ryzen™ 5 1400"
+    },
+    {
       "title": "Warpack",
       "tier": "green",
       "tiers": {
@@ -708,18 +720,6 @@
       "cpu": "Intel Core i3 / AMD Ryzen 3",
       "usedMinimum": true,
       "note": "Minimální konfigurace: DirectX 11–compatible integrated or dedicated graphics, Intel Core i3 / AMD Ryzen 3"
-    },
-    {
-      "title": "A Real Life Party",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA® GeForce® GTX 1060",
-      "cpu": "Intel® Core™ i7-4770 or AMD Ryzen™ 5 1400",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA® GeForce® GTX 1060, Intel® Core™ i7-4770 or AMD Ryzen™ 5 1400"
     },
     {
       "title": "Func Key",
@@ -914,18 +914,6 @@
       "note": "Doporučená konfigurace: Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM, Intel i5 4650 / AMD FX-8320 or equivalent"
     },
     {
-      "title": "Toto's Journey",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "orange"
-      },
-      "gpu": "NVIDIA GeForce RTX 4070 12 GB",
-      "cpu": "Intel Core i5-12600K / AMD Ryzen 5 5600X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 12 GB, Intel Core i5-12600K / AMD Ryzen 5 5600X"
-    },
-    {
       "title": "Goobies 2",
       "tier": "green",
       "tiers": {
@@ -938,16 +926,16 @@
       "note": "Doporučená konfigurace: GTX 1070, Intel Core i5-7500"
     },
     {
-      "title": "Auto Mechanic Tidy Up",
+      "title": "Toto's Journey",
       "tier": "red",
       "tiers": {
         "allyx": "red",
-        "pc": "green"
+        "pc": "orange"
       },
-      "gpu": "RTX 3060",
-      "cpu": "Intel Core i7 8700K",
+      "gpu": "NVIDIA GeForce RTX 4070 12 GB",
+      "cpu": "Intel Core i5-12600K / AMD Ryzen 5 5600X",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX 3060, Intel Core i7 8700K"
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 12 GB, Intel Core i5-12600K / AMD Ryzen 5 5600X"
     },
     {
       "title": "少女三国志",
@@ -960,6 +948,18 @@
       "cpu": "2Ghz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Integrated, 2Ghz"
+    },
+    {
+      "title": "Auto Mechanic Tidy Up",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "RTX 3060",
+      "cpu": "Intel Core i7 8700K",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: RTX 3060, Intel Core i7 8700K"
     },
     {
       "title": "Chronocracy",
