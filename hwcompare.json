@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:13:27.255Z",
+  "updatedAt": "2026-11-30T10:13:28.682Z",
   "games": [
     {
       "title": "just volleyball",
@@ -74,18 +74,6 @@
       "note": "Doporučená konfigurace: GeForce GTX 1660 / Radeon RX 5600 XT, 4 GB VRAM, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Milki Delivery",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated graphics should be enough",
-      "cpu": "x86, x64 architecture",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Integrated graphics should be enough, x86, x64 architecture"
-    },
-    {
       "title": "Am I Nima",
       "tier": "green",
       "tiers": {
@@ -96,6 +84,18 @@
       "cpu": "i3–4150 CPU",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Intel HD Graphics Family, i3–4150 CPU"
+    },
+    {
+      "title": "Milki Delivery",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated graphics should be enough",
+      "cpu": "x86, x64 architecture",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated graphics should be enough, x86, x64 architecture"
     },
     {
       "title": "Here Comes the Horde",
@@ -614,18 +614,6 @@
       "note": "Minimální konfigurace: DirectX 11-compatible graphics with current manufacturer drivers, 64-bit processor (x64) with SSE2"
     },
     {
-      "title": "Arkheron",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB",
-      "cpu": "Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB, Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core"
-    },
-    {
       "title": "Arctic Drive",
       "tier": "red",
       "tiers": {
@@ -636,6 +624,18 @@
       "cpu": "Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 or equivalent, Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz"
+    },
+    {
+      "title": "Arkheron",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB",
+      "cpu": "Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB, Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core"
     },
     {
       "title": "Traveloot",
@@ -794,18 +794,6 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 or AMD Radeon RX 5700 XT, AMD Ryzen 5 5600X or Intel Core i5-12400"
     },
     {
-      "title": "Incremental RTS",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD 4000",
-      "cpu": "Dual Core 2.5 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Intel HD 4000, Dual Core 2.5 GHz"
-    },
-    {
       "title": "Me and You",
       "tier": "green",
       "tiers": {
@@ -816,6 +804,18 @@
       "cpu": "Any",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Any, Any"
+    },
+    {
+      "title": "Incremental RTS",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD 4000",
+      "cpu": "Dual Core 2.5 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Intel HD 4000, Dual Core 2.5 GHz"
     },
     {
       "title": "BORE",
@@ -926,18 +926,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 12 GB, Intel Core i5-12600K / AMD Ryzen 5 5600X"
     },
     {
-      "title": "Tidy Up the Flower Shop: Christmas",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
-    },
-    {
       "title": "Goobies 2",
       "tier": "green",
       "tiers": {
@@ -948,6 +936,18 @@
       "cpu": "Intel Core i5-7500",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GTX 1070, Intel Core i5-7500"
+    },
+    {
+      "title": "Tidy Up the Flower Shop: Christmas",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "少女三国志",
@@ -996,6 +996,18 @@
       "cpu": "Dual-core 2.5 GHz",
       "usedMinimum": true,
       "note": "Minimální konfigurace: OpenGL 3.0 compatible graphics card, Dual-core 2.5 GHz"
+    },
+    {
+      "title": "Chronocracy",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 9 Compatible GPU",
+      "cpu": "2.0 Ghz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: DirectX 9 Compatible GPU, 2.0 Ghz"
     },
     {
       "title": "Marque & Reprisal",
