@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:13:39.763Z",
+  "updatedAt": "2026-12-01T21:06:05.333Z",
   "games": [
     {
       "title": "SHRED A BILLION",
@@ -324,18 +324,6 @@
       "cpu": "2.5Ghz or better",
       "usedMinimum": true,
       "note": "Minimální konfigurace: NVIDIA GTX 960 (4GB) / AMD Radeon R9 380, 2.5Ghz or better"
-    },
-    {
-      "title": "Touhou Chess",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 11 compatible, 2 GB VRAM",
-      "cpu": "Quad-core 2.5 GHz or faster",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: DirectX 11 compatible, 2 GB VRAM, Quad-core 2.5 GHz or faster"
     },
     {
       "title": "HARMA",
@@ -722,18 +710,6 @@
       "note": "Minimální konfigurace: Intel HD Graphics 4000, 2GHz 4 Cores"
     },
     {
-      "title": "Auto Mechanic Tidy Up",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "RTX 3060",
-      "cpu": "Intel Core i7 8700K",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX 3060, Intel Core i7 8700K"
-    },
-    {
       "title": "Goobies 2",
       "tier": "green",
       "tiers": {
@@ -744,6 +720,18 @@
       "cpu": "Intel Core i5-7500",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GTX 1070, Intel Core i5-7500"
+    },
+    {
+      "title": "Auto Mechanic Tidy Up",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "RTX 3060",
+      "cpu": "Intel Core i7 8700K",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: RTX 3060, Intel Core i7 8700K"
     },
     {
       "title": "Zero Mass",
@@ -890,6 +878,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 12 GB, Intel Core i5-12600K / AMD Ryzen 5 5600X"
     },
     {
+      "title": "Paint the Town",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 1660 / Radeon RX 5600",
+      "cpu": "6-core 3.0 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce GTX 1660 / Radeon RX 5600, 6-core 3.0 GHz"
+    },
+    {
       "title": "Tidy Up the Flower Shop: Christmas",
       "tier": "orange",
       "tiers": {
@@ -912,18 +912,6 @@
       "cpu": "4 core 2,5 GHz+;",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce RTX 2060, 4 core 2,5 GHz+;"
-    },
-    {
-      "title": "Paint the Town",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 1660 / Radeon RX 5600",
-      "cpu": "6-core 3.0 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce GTX 1660 / Radeon RX 5600, 6-core 3.0 GHz"
     },
     {
       "title": "Lucky Scoop",
@@ -950,6 +938,18 @@
       "note": "Doporučená konfigurace: RTX 3060, Intel i7 9th Gen, Ryzen 5 3000 Series"
     },
     {
+      "title": "Orion Blue",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "OpenGL 3.2+ Compatible",
+      "cpu": "Intel Core i5",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
+    },
+    {
       "title": "Rocket Scrapyard",
       "tier": "orange",
       "tiers": {
@@ -972,6 +972,18 @@
       "cpu": "Quad-core",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1050, Radeon RX 560 or Intel Iris Xe, Quad-core"
+    },
+    {
+      "title": "Your party died again",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated GPU",
+      "cpu": "Any 2012+",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated GPU, Any 2012+"
     },
     {
       "title": "Marque & Reprisal",
