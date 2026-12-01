@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:13:51.727Z",
+  "updatedAt": "2026-12-01T05:13:20.657Z",
   "games": [
     {
       "title": "just volleyball",
@@ -38,18 +38,6 @@
       "note": "Minimální konfigurace: Integrated Graphics, An Intel Pentium 4 processor or later that's SSE2 capable"
     },
     {
-      "title": "Dungeonbound",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated graphics (e.g., Intel HD Graphics) or equivalent; dedicated GPU not necessary",
-      "cpu": "Dual-core 2.0 GHz or higher",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Integrated graphics (e.g., Intel HD Graphics) or equivalent; dedicated GPU not necessary, Dual-core 2.0 GHz or higher"
-    },
-    {
       "title": "Am I Nima",
       "tier": "green",
       "tiers": {
@@ -60,6 +48,18 @@
       "cpu": "i3–4150 CPU",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Intel HD Graphics Family, i3–4150 CPU"
+    },
+    {
+      "title": "Dungeonbound",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated graphics (e.g., Intel HD Graphics) or equivalent; dedicated GPU not necessary",
+      "cpu": "Dual-core 2.0 GHz or higher",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated graphics (e.g., Intel HD Graphics) or equivalent; dedicated GPU not necessary, Dual-core 2.0 GHz or higher"
     },
     {
       "title": "No Asteroids",
@@ -878,18 +878,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 SUPER (6 GB) / AMD Radeon RX 5600 XT (6 GB), Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
-      "title": "IT THINKS! - Build Your Own GPU",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 12 or Vulkan capable (e.g. AMD Radeon Vega 8)",
-      "cpu": "Intel i5",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: DirectX 12 or Vulkan capable (e.g. AMD Radeon Vega 8), Intel i5"
-    },
-    {
       "title": "Goobies 2",
       "tier": "green",
       "tiers": {
@@ -900,6 +888,18 @@
       "cpu": "Intel Core i5-7500",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GTX 1070, Intel Core i5-7500"
+    },
+    {
+      "title": "IT THINKS! - Build Your Own GPU",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 12 or Vulkan capable (e.g. AMD Radeon Vega 8)",
+      "cpu": "Intel i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: DirectX 12 or Vulkan capable (e.g. AMD Radeon Vega 8), Intel i5"
     },
     {
       "title": "Auto Mechanic Tidy Up",
@@ -926,18 +926,6 @@
       "note": "Doporučená konfigurace: Integrated, 2Ghz"
     },
     {
-      "title": "FROG IS CRIME",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "1GB",
-      "cpu": "2 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: 1GB, 2 GHz"
-    },
-    {
       "title": "My Dirty Little Lake",
       "tier": "orange",
       "tiers": {
@@ -948,6 +936,18 @@
       "cpu": "Intel Core i5-12600K / AMD Ryzen 5 7600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 5500 XT, 2 GB VRAM, Intel Core i5-12600K / AMD Ryzen 5 7600"
+    },
+    {
+      "title": "FROG IS CRIME",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "1GB",
+      "cpu": "2 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: 1GB, 2 GHz"
     },
     {
       "title": "Farmer's Diary",
@@ -1058,6 +1058,18 @@
       "note": "Doporučená konfigurace: Nvidia GTX 750ti or equivalent, Intel Core i5 2500k or equivalent"
     },
     {
+      "title": "Rocket Scrapyard",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1080 8GB / AMD RX 6600 8GB",
+      "cpu": "i7 8700K / Ryzen 7 2700x",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1080 8GB / AMD RX 6600 8GB, i7 8700K / Ryzen 7 2700x"
+    },
+    {
       "title": "Marque & Reprisal",
       "tier": "green",
       "tiers": {
@@ -1080,18 +1092,6 @@
       "cpu": "Quad-core",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1050, Radeon RX 560 or Intel Iris Xe, Quad-core"
-    },
-    {
-      "title": "Rocket Scrapyard",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1080 8GB / AMD RX 6600 8GB",
-      "cpu": "i7 8700K / Ryzen 7 2700x",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1080 8GB / AMD RX 6600 8GB, i7 8700K / Ryzen 7 2700x"
     },
     {
       "title": "The Incident at Galley House",
