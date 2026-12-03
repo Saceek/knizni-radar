@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T05:13:18.629Z",
+  "updatedAt": "2026-12-03T06:12:46.213Z",
   "games": [
     {
       "title": "SHRED A BILLION",
@@ -266,18 +266,6 @@
       "note": "Doporučená konfigurace: GeForce GTX 1080 / Radeon RX Vega 56 / Arc A580, Intel Core i5-8600K / AMD Ryzen 5 1600"
     },
     {
-      "title": "Sardoinky",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Dedicated GPU with OpenGL 3.0+",
-      "cpu": "2.0 GHz quad-core or better",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Dedicated GPU with OpenGL 3.0+, 2.0 GHz quad-core or better"
-    },
-    {
       "title": "KILLDOZER SIMULATOR",
       "tier": "green",
       "tiers": {
@@ -288,6 +276,18 @@
       "cpu": "6-core 3.0 GHz (AMD Ryzen 5 5600H / Intel Core i5-10400 or better)",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: 2 GB dedicated graphics with OpenGL 3.3 (AMD Radeon RX 6500M / NVIDIA GeForce GTX 1650 or better), 6-core 3.0 GHz (AMD Ryzen 5 5600H / Intel Core i5-10400 or better)"
+    },
+    {
+      "title": "Sardoinky",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Dedicated GPU with OpenGL 3.0+",
+      "cpu": "2.0 GHz quad-core or better",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Dedicated GPU with OpenGL 3.0+, 2.0 GHz quad-core or better"
     },
     {
       "title": "Zombie Apocalypse Together",
@@ -638,6 +638,18 @@
       "note": "Doporučená konfigurace: NVidia 3060 or equivalent, Ryzen 9 3900XT or equivalent"
     },
     {
+      "title": "Book Nook",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GeForce GTX 1060 | AMD Radeon RX 580",
+      "cpu": "Intel Core i5-8400 | AMD Ryzen 5 2600X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GeForce GTX 1060 | AMD Radeon RX 580, Intel Core i5-8400 | AMD Ryzen 5 2600X"
+    },
+    {
       "title": "Incremental RTS",
       "tier": "green",
       "tiers": {
@@ -660,18 +672,6 @@
       "cpu": "Any",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Any, Any"
-    },
-    {
-      "title": "Book Nook",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GeForce GTX 1060 | AMD Radeon RX 580",
-      "cpu": "Intel Core i5-8400 | AMD Ryzen 5 2600X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GeForce GTX 1060 | AMD Radeon RX 580, Intel Core i5-8400 | AMD Ryzen 5 2600X"
     },
     {
       "title": "Split Brain Samsara",
@@ -722,18 +722,6 @@
       "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
     },
     {
-      "title": "SCAD",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD Graphics 4000",
-      "cpu": "2GHz 4 Cores",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics 4000, 2GHz 4 Cores"
-    },
-    {
       "title": "Rekindled: Cozy Tavern Life",
       "tier": "orange",
       "tiers": {
@@ -744,6 +732,18 @@
       "cpu": "Intel i5 4650 / AMD FX-8320 or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM, Intel i5 4650 / AMD FX-8320 or equivalent"
+    },
+    {
+      "title": "SCAD",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics 4000",
+      "cpu": "2GHz 4 Cores",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics 4000, 2GHz 4 Cores"
     },
     {
       "title": "IT THINKS! - Build Your Own GPU",
@@ -818,18 +818,6 @@
       "note": "Doporučená konfigurace: DirectX 9 Compatible GPU, 2.0 Ghz"
     },
     {
-      "title": "Last Bake",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "GeForce RTX 2060",
-      "cpu": "4 core 2,5 GHz+;",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce RTX 2060, 4 core 2,5 GHz+;"
-    },
-    {
       "title": "Pocket Pilots",
       "tier": "green",
       "tiers": {
@@ -840,6 +828,18 @@
       "cpu": "Quad-core",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1050, Radeon RX 560 or Intel Iris Xe, Quad-core"
+    },
+    {
+      "title": "Last Bake",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "GeForce RTX 2060",
+      "cpu": "4 core 2,5 GHz+;",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce RTX 2060, 4 core 2,5 GHz+;"
     },
     {
       "title": "Lucky Scoop",
@@ -890,18 +890,6 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1080 8GB / AMD RX 6600 8GB, i7 8700K / Ryzen 7 2700x"
     },
     {
-      "title": "Attack of the Astrals",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Must support OpenGL 2.1 or higher. Intel HD 3000 or better.",
-      "cpu": "1.7+ GHz or better",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Must support OpenGL 2.1 or higher. Intel HD 3000 or better., 1.7+ GHz or better"
-    },
-    {
       "title": "桜降る代に決闘を〜絢爛競演〜",
       "tier": "green",
       "tiers": {
@@ -912,6 +900,18 @@
       "cpu": "Generic Dual Core Processor",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Recent DirectX 11-capable GPUs (incl. Integrated Graphics), Generic Dual Core Processor"
+    },
+    {
+      "title": "Attack of the Astrals",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Must support OpenGL 2.1 or higher. Intel HD 3000 or better.",
+      "cpu": "1.7+ GHz or better",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Must support OpenGL 2.1 or higher. Intel HD 3000 or better., 1.7+ GHz or better"
     },
     {
       "title": "Marque & Reprisal",
