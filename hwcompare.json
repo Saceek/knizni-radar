@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:13:33.380Z",
+  "updatedAt": "2026-12-04T20:13:44.330Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -122,18 +122,6 @@
       "note": "Doporučená konfigurace: Dedicated GPU with OpenGL 3.3+ support, 3 GHz dual-core or better"
     },
     {
-      "title": "HOOD",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Any",
-      "cpu": "Any",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Any, Any"
-    },
-    {
       "title": "Rayman Legends Retold",
       "tier": "orange",
       "tiers": {
@@ -144,6 +132,18 @@
       "cpu": "i5-8400, Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: RTX-2060 S, RX-5700, Arc A750, i5-8400, Ryzen 5 3600"
+    },
+    {
+      "title": "HOOD",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Any",
+      "cpu": "Any",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Any, Any"
     },
     {
       "title": "Cinema Simulator 2027",
@@ -398,18 +398,6 @@
       "note": "Minimální konfigurace: Intel HD Graphics 4400, i5"
     },
     {
-      "title": "Arctic Drive",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 or equivalent",
-      "cpu": "Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 or equivalent, Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz"
-    },
-    {
       "title": "Hela: of Mice & Magic",
       "tier": "red",
       "tiers": {
@@ -420,6 +408,18 @@
       "cpu": "Intel® Core i7-12700K / AMD Ryzen 7 7800X3D",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia GeForce RTX 3070 / AMD Radeon RX 6700 XT, Intel® Core i7-12700K / AMD Ryzen 7 7800X3D"
+    },
+    {
+      "title": "Arctic Drive",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 or equivalent",
+      "cpu": "Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 or equivalent, Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz"
     },
     {
       "title": "Book Nook",
@@ -434,6 +434,30 @@
       "note": "Doporučená konfigurace: Nvidia GeForce GTX 1060 | AMD Radeon RX 580, Intel Core i5-8400 | AMD Ryzen 5 2600X"
     },
     {
+      "title": "Dumpster Gang",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 1660 Ti (6144 MB) \t Radeon RX 5700 (8192 MB)",
+      "cpu": "Intel Core i5-10600K (6 * 4100) \t AMD Ryzen 5 2600 (6 * 3400)",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce GTX 1660 Ti (6144 MB) \t Radeon RX 5700 (8192 MB), Intel Core i5-10600K (6 * 4100) \t AMD Ryzen 5 2600 (6 * 3400)"
+    },
+    {
+      "title": "Quadrillion Carrots",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 2060 or equivalent",
+      "cpu": "AMD R5 3600X or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 or equivalent, AMD R5 3600X or equivalent"
+    },
+    {
       "title": "Shanhai Phantasm",
       "tier": "green",
       "tiers": {
@@ -446,16 +470,16 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 / Intel Iris Xe Graphics or better, Intel Core i5 or AMD Ryzen 5"
     },
     {
-      "title": "Dumpster Gang",
+      "title": "Thief: The Dark Project Remastered",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "GeForce GTX 1660 Ti (6144 MB) \t Radeon RX 5700 (8192 MB)",
-      "cpu": "Intel Core i5-10600K (6 * 4100) \t AMD Ryzen 5 2600 (6 * 3400)",
+      "gpu": "GPU with DirectX 11 or Vulkan 1.1 support",
+      "cpu": "Intel Core i5-2300 2.8 GHz/AMD Phenom II X4 945 3.0 GHz or equivalent",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce GTX 1660 Ti (6144 MB) \t Radeon RX 5700 (8192 MB), Intel Core i5-10600K (6 * 4100) \t AMD Ryzen 5 2600 (6 * 3400)"
+      "note": "Doporučená konfigurace: GPU with DirectX 11 or Vulkan 1.1 support, Intel Core i5-2300 2.8 GHz/AMD Phenom II X4 945 3.0 GHz or equivalent"
     },
     {
       "title": "Cucumber",
@@ -492,30 +516,6 @@
       "cpu": "Intel® Core™ i7-4770 or AMD Ryzen™ 5 1400",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA® GeForce® GTX 1060, Intel® Core™ i7-4770 or AMD Ryzen™ 5 1400"
-    },
-    {
-      "title": "Thief: The Dark Project Remastered",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GPU with DirectX 11 or Vulkan 1.1 support",
-      "cpu": "Intel Core i5-2300 2.8 GHz/AMD Phenom II X4 945 3.0 GHz or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GPU with DirectX 11 or Vulkan 1.1 support, Intel Core i5-2300 2.8 GHz/AMD Phenom II X4 945 3.0 GHz or equivalent"
-    },
-    {
-      "title": "Quadrillion Carrots",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 2060 or equivalent",
-      "cpu": "AMD R5 3600X or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 or equivalent, AMD R5 3600X or equivalent"
     },
     {
       "title": "Farmer's Diary",
@@ -566,18 +566,6 @@
       "note": "Doporučená konfigurace: GeForce GTX 1660 / Radeon RX 5600, 6-core 3.0 GHz"
     },
     {
-      "title": "The Roast - Coffee Shop Simulator",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM)",
-      "cpu": "Intel i7 8700K / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM), Intel i7 8700K / AMD Ryzen 5 3600"
-    },
-    {
       "title": "Auto Mechanic Tidy Up",
       "tier": "red",
       "tiers": {
@@ -588,6 +576,18 @@
       "cpu": "Intel Core i7 8700K",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: RTX 3060, Intel Core i7 8700K"
+    },
+    {
+      "title": "The Roast - Coffee Shop Simulator",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM)",
+      "cpu": "Intel i7 8700K / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM), Intel i7 8700K / AMD Ryzen 5 3600"
     },
     {
       "title": "Split Brain Samsara",
@@ -602,18 +602,6 @@
       "note": "Doporučená konfigurace: Nvidia GTX 750ti or equivalent, Intel Core i5 2500k or equivalent"
     },
     {
-      "title": "Goobies 2",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GTX 1070",
-      "cpu": "Intel Core i5-7500",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GTX 1070, Intel Core i5-7500"
-    },
-    {
       "title": "CRYMELIGHT",
       "tier": "orange",
       "tiers": {
@@ -626,16 +614,16 @@
       "note": "Doporučená konfigurace: GeForce RTX 3060 6GB／Radeon RX 6600XT, Core i5-12500／Ryzen 5 5500"
     },
     {
-      "title": "Orion Blue",
+      "title": "Goobies 2",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "OpenGL 3.2+ Compatible",
-      "cpu": "Intel Core i5",
+      "gpu": "GTX 1070",
+      "cpu": "Intel Core i5-7500",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
+      "note": "Doporučená konfigurace: GTX 1070, Intel Core i5-7500"
     },
     {
       "title": "Paper2Galgame",
@@ -648,6 +636,18 @@
       "cpu": "Intel Core i3 / AMD Ryzen 3",
       "usedMinimum": true,
       "note": "Minimální konfigurace: DirectX 11–compatible integrated or dedicated graphics, Intel Core i3 / AMD Ryzen 3"
+    },
+    {
+      "title": "Orion Blue",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "OpenGL 3.2+ Compatible",
+      "cpu": "Intel Core i5",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
     },
     {
       "title": "Shark Mart",
@@ -746,16 +746,16 @@
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 or AMD equivalent, Intel Core i5-2500 or AMD equivalent"
     },
     {
-      "title": "Attack of the Astrals",
+      "title": "查无此人",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "Must support OpenGL 2.1 or higher. Intel HD 3000 or better.",
-      "cpu": "1.7+ GHz or better",
+      "gpu": "Intel HD Graphics 4000 or equivalent",
+      "cpu": "Intel Core i3-6100 or equivalent",
       "usedMinimum": true,
-      "note": "Minimální konfigurace: Must support OpenGL 2.1 or higher. Intel HD 3000 or better., 1.7+ GHz or better"
+      "note": "Minimální konfigurace: Intel HD Graphics 4000 or equivalent, Intel Core i3-6100 or equivalent"
     },
     {
       "title": "桜降る代に決闘を〜絢爛競演〜",
@@ -770,16 +770,16 @@
       "note": "Minimální konfigurace: Recent DirectX 11-capable GPUs (incl. Integrated Graphics), Generic Dual Core Processor"
     },
     {
-      "title": "查无此人",
+      "title": "Attack of the Astrals",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "Intel HD Graphics 4000 or equivalent",
-      "cpu": "Intel Core i3-6100 or equivalent",
+      "gpu": "Must support OpenGL 2.1 or higher. Intel HD 3000 or better.",
+      "cpu": "1.7+ GHz or better",
       "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics 4000 or equivalent, Intel Core i3-6100 or equivalent"
+      "note": "Minimální konfigurace: Must support OpenGL 2.1 or higher. Intel HD 3000 or better., 1.7+ GHz or better"
     },
     {
       "title": "Magic Kingdom",
@@ -792,6 +792,18 @@
       "cpu": "Intel Core i7-7700 or AMD FX 8320",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GTX 1060, Intel Core i7-7700 or AMD FX 8320"
+    },
+    {
+      "title": "Dirt Town",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "NVIDIA RTX 4070, AMD RX 7800 XT, or newer",
+      "cpu": "8-core 64-bit CPU with AVX2, 4 GHz or faster",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 4070, AMD RX 7800 XT, or newer, 8-core 64-bit CPU with AVX2, 4 GHz or faster"
     },
     {
       "title": "Last Bake",
@@ -866,18 +878,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 (6 GB) / AMD Radeon RX 580 (8 GB), Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
-      "title": "Your party died again",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated GPU",
-      "cpu": "Any 2012+",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Integrated GPU, Any 2012+"
-    },
-    {
       "title": "Clear the Snow",
       "tier": "red",
       "tiers": {
@@ -888,18 +888,6 @@
       "cpu": "Intel Core i5-13600K, AMD Ryzen 7 7700X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Geforce RTX 4060 Ti 8GB, Radeon RX 6700 XT 8GB, Intel Core i5-13600K, AMD Ryzen 7 7700X"
-    },
-    {
-      "title": "Tidy Up the Flower Shop: Christmas",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "The Retrospection Of Tomorrow",
@@ -914,6 +902,30 @@
       "note": "Minimální konfigurace: Integrated Graphics"
     },
     {
+      "title": "Your party died again",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated GPU",
+      "cpu": "Any 2012+",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated GPU, Any 2012+"
+    },
+    {
+      "title": "Tidy Up the Flower Shop: Christmas",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
+    },
+    {
       "title": "Ashram Online",
       "tier": "orange",
       "tiers": {
@@ -924,30 +936,6 @@
       "cpu": "Intel Core i7-8700 · AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
-    },
-    {
-      "title": "龙之传奇",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630",
-      "cpu": "Intel Core i3",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
-    },
-    {
-      "title": "1.76流派传奇",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630",
-      "cpu": "Intel Core i3",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
     }
   ]
 }
