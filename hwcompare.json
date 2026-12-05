@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:14:09.469Z",
+  "updatedAt": "2026-12-05T21:13:31.286Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -230,18 +230,6 @@
       "note": "Doporučená konfigurace: 1GB VRAM, i5 3GHz"
     },
     {
-      "title": "Kaetram",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel® HD Graphics 630",
-      "cpu": "Intel® Core™ i3-7100",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Intel® HD Graphics 630, Intel® Core™ i3-7100"
-    },
-    {
       "title": "Quadrillion Carrots",
       "tier": "orange",
       "tiers": {
@@ -252,6 +240,18 @@
       "cpu": "AMD R5 3600X or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 or equivalent, AMD R5 3600X or equivalent"
+    },
+    {
+      "title": "Kaetram",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel® HD Graphics 630",
+      "cpu": "Intel® Core™ i3-7100",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Intel® HD Graphics 630, Intel® Core™ i3-7100"
     },
     {
       "title": "Dumpster Gang",
@@ -338,18 +338,6 @@
       "note": "Doporučená konfigurace: GPU with DirectX 11 or Vulkan 1.1 support, Intel Core i5-2300 2.8 GHz/AMD Phenom II X4 945 3.0 GHz or equivalent"
     },
     {
-      "title": "Arkheron",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB",
-      "cpu": "Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB, Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core"
-    },
-    {
       "title": "Hela: of Mice & Magic",
       "tier": "red",
       "tiers": {
@@ -362,16 +350,16 @@
       "note": "Doporučená konfigurace: Nvidia GeForce RTX 3070 / AMD Radeon RX 6700 XT, Intel® Core i7-12700K / AMD Ryzen 7 7800X3D"
     },
     {
-      "title": "When Chests Rain Tons of Loot",
-      "tier": "green",
+      "title": "Arkheron",
+      "tier": "orange",
       "tiers": {
-        "allyx": "green",
+        "allyx": "orange",
         "pc": "green"
       },
-      "gpu": "Integrated Graphics (Intel HD Graphics or AMD APU)",
-      "cpu": "Intel Core 2 Duo or equivalent",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Integrated Graphics (Intel HD Graphics or AMD APU), Intel Core 2 Duo or equivalent"
+      "gpu": "NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB",
+      "cpu": "Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 8GB or AMD Radeon RX 7600 XT 16GB, Intel Core i7-9700K or AMD Ryzen 7 3700X or equivalent 8-core"
     },
     {
       "title": "Lost Bitcoin",
@@ -384,6 +372,18 @@
       "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 / GTX 1660 Super / AMD Radeon RX 5600 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
+    },
+    {
+      "title": "When Chests Rain Tons of Loot",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated Graphics (Intel HD Graphics or AMD APU)",
+      "cpu": "Intel Core 2 Duo or equivalent",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated Graphics (Intel HD Graphics or AMD APU), Intel Core 2 Duo or equivalent"
     },
     {
       "title": "Mirklurk: Every Step Matters",
@@ -422,18 +422,6 @@
       "note": "Minimální konfigurace: Support for OpenGL 3.3, 2 Ghz"
     },
     {
-      "title": "Internet Cafe 98",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD 4000 or AMD equivalent",
-      "cpu": "Intel Core i3-2100 or AMD FX-4100",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD 4000 or AMD equivalent, Intel Core i3-2100 or AMD FX-4100"
-    },
-    {
       "title": "Book Nook",
       "tier": "green",
       "tiers": {
@@ -444,6 +432,18 @@
       "cpu": "Intel Core i5-8400 | AMD Ryzen 5 2600X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia GeForce GTX 1060 | AMD Radeon RX 580, Intel Core i5-8400 | AMD Ryzen 5 2600X"
+    },
+    {
+      "title": "Internet Cafe 98",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD 4000 or AMD equivalent",
+      "cpu": "Intel Core i3-2100 or AMD FX-4100",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD 4000 or AMD equivalent, Intel Core i3-2100 or AMD FX-4100"
     },
     {
       "title": "Terminus: Day Zero",
@@ -758,6 +758,18 @@
       "note": "Minimální konfigurace: Any, Any"
     },
     {
+      "title": "LYSSA: Goddess of Rage",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1050 or equivalent",
+      "cpu": "Intel Core i5-9600K or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1050 or equivalent, Intel Core i5-9600K or equivalent"
+    },
+    {
       "title": "桜降る代に決闘を〜絢爛競演〜",
       "tier": "green",
       "tiers": {
@@ -806,6 +818,18 @@
       "note": "Minimální konfigurace: Must support OpenGL 2.1 or higher. Intel HD 3000 or better., 1.7+ GHz or better"
     },
     {
+      "title": "Horde of Distraction",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GTX 1070 / AMD RX 570",
+      "cpu": "4 Cores / 3.5 GHz+",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GTX 1070 / AMD RX 570, 4 Cores / 3.5 GHz+"
+    },
+    {
       "title": "Clear the Snow",
       "tier": "red",
       "tiers": {
@@ -830,18 +854,6 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
     },
     {
-      "title": "LYSSA: Goddess of Rage",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1050 or equivalent",
-      "cpu": "Intel Core i5-9600K or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1050 or equivalent, Intel Core i5-9600K or equivalent"
-    },
-    {
       "title": "Last Bake",
       "tier": "orange",
       "tiers": {
@@ -864,18 +876,6 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1060 3 GB / Radeon RX 470 4 GB, Intel Core i5-8400 / AMD Ryzen 5 2600"
-    },
-    {
-      "title": "Horde of Distraction",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GTX 1070 / AMD RX 570",
-      "cpu": "4 Cores / 3.5 GHz+",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GTX 1070 / AMD RX 570, 4 Cores / 3.5 GHz+"
     },
     {
       "title": "The Retrospection Of Tomorrow",
@@ -950,6 +950,18 @@
       "note": "Minimální konfigurace: Integrated GPU, Any 2012+"
     },
     {
+      "title": "Aeterna Lucis",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GTX 1070 | Radeon RX Vega 56",
+      "cpu": "Intel i7-7700 | AMD Ryzen 7 1700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GTX 1070 | Radeon RX Vega 56, Intel i7-7700 | AMD Ryzen 7 1700X"
+    },
+    {
       "title": "1.76流派传奇",
       "tier": "green",
       "tiers": {
@@ -986,18 +998,6 @@
       "note": "Doporučená konfigurace: GeForce RTX 4070 12 GB or Radeon RX 7700 XT 12 GB, AMD Ryzen 5 5600X or Intel Core i5-12400F"
     },
     {
-      "title": "Deeper...",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated Graphics",
-      "cpu": "Intel Core i3",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Integrated Graphics, Intel Core i3"
-    },
-    {
       "title": "龙之传奇",
       "tier": "green",
       "tiers": {
@@ -1010,16 +1010,16 @@
       "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
     },
     {
-      "title": "Aeterna Lucis",
+      "title": "Deeper...",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "Nvidia GTX 1070 | Radeon RX Vega 56",
-      "cpu": "Intel i7-7700 | AMD Ryzen 7 1700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GTX 1070 | Radeon RX Vega 56, Intel i7-7700 | AMD Ryzen 7 1700X"
+      "gpu": "Integrated Graphics",
+      "cpu": "Intel Core i3",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated Graphics, Intel Core i3"
     },
     {
       "title": "WE'RE ALL IN!",
@@ -1058,6 +1058,18 @@
       "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
     },
     {
+      "title": "Plink Lab",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Graphics card with DX10 (Shader Model 4.0) capabilities",
+      "cpu": "x86, x64 architecture with SSE2 instruction set support",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Graphics card with DX10 (Shader Model 4.0) capabilities, x86, x64 architecture with SSE2 instruction set support"
+    },
+    {
       "title": "Alone at  School:Christmas",
       "tier": "green",
       "tiers": {
@@ -1068,18 +1080,6 @@
       "cpu": "Intel® Core™ i7-3770 or AMD FX™-9590 or better",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA® GeForce® GTX 1060 or AMD Radeon™ RX 480 with 3GB Video RAM, Intel® Core™ i7-3770 or AMD FX™-9590 or better"
-    },
-    {
-      "title": "Going my way?",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT",
-      "cpu": "Intel i7-11700K / AMD Ryzen 7 5800X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel i7-11700K / AMD Ryzen 7 5800X"
     },
     {
       "title": "Piece and Quiet: A Stained Glass Restoration",
@@ -1094,6 +1094,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
+      "title": "Going my way?",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT",
+      "cpu": "Intel i7-11700K / AMD Ryzen 7 5800X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel i7-11700K / AMD Ryzen 7 5800X"
+    },
+    {
       "title": "Defender of Darkness",
       "tier": "green",
       "tiers": {
@@ -1104,18 +1116,6 @@
       "cpu": "Intel Core i5 2.5 GHz or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 Ti, Intel Core i5 2.5 GHz or equivalent"
-    },
-    {
-      "title": "Plink Lab",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Graphics card with DX10 (Shader Model 4.0) capabilities",
-      "cpu": "x86, x64 architecture with SSE2 instruction set support",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Graphics card with DX10 (Shader Model 4.0) capabilities, x86, x64 architecture with SSE2 instruction set support"
     },
     {
       "title": "Appulse",
