@@ -58,13 +58,13 @@
   .avatar .xpb i{display:block;height:100%;background:var(--amber)}
 
   /* ---------- hero ---------- */
-  .hero{position:relative;height:600px;overflow:hidden;background:var(--bg2)}
-  .hero.short{height:470px}
+  .hero{position:relative;min-height:600px;display:flex;flex-direction:column;justify-content:flex-end;padding-top:100px;overflow:hidden;background:var(--bg2)}  /* dlouhý název hero rozšíří dolů, ne pod navigaci */
+  .hero.short{min-height:470px}
   .hero > img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%}
   .hero > img.bg.blur{filter:blur(40px) saturate(1.3);transform:scale(1.25);opacity:.6}
   .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,15,16,.97) 0,rgba(15,15,16,.66) 42%,rgba(15,15,16,.05) 75%),linear-gradient(0deg,var(--bg) 0,transparent 45%)}
-  .hin{position:absolute;z-index:2;left:var(--gut);bottom:100px;max-width:600px}
-  .hero.short .hin{bottom:76px}
+  .hin{position:relative;z-index:2;margin:0 0 100px var(--gut);max-width:600px}
+  .hero.short .hin{margin-bottom:76px}
   .kick{display:inline-flex;gap:8px;align-items:center;font:800 12px var(--sans);letter-spacing:.14em;color:var(--amber);text-transform:uppercase}
   .hin h1{font:800 clamp(38px,5vw,64px)/1.02 var(--serif);margin:12px 0 14px;letter-spacing:-.02em}
   .hin h1 a:hover{text-decoration:underline;text-decoration-thickness:2px}
@@ -437,8 +437,8 @@
     .nav .cnt{position:absolute;top:0;left:calc(50% + 6px)}
     .avatar span{display:none}
     body{padding-bottom:70px}
-    .hero{height:520px}.hero.short{height:430px}
-    .hin{right:var(--gut);bottom:60px}.hero.short .hin{bottom:50px}
+    .hero{min-height:520px;padding-top:80px}.hero.short{min-height:430px}
+    .hin{margin-right:var(--gut);margin-bottom:60px}.hero.short .hin{margin-bottom:50px}
     .hcover{display:none}
     .p{width:132px}.w{width:260px}
     .pgrid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:22px 12px}
