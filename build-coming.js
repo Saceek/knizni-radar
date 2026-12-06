@@ -111,8 +111,8 @@ async function enrichCSFDItems(page, items) {
         if (dateMatch) premiereDate = dateMatch[1].replace(/\s/g, "");
 
         // VOD platform
-        const vodMatch = allText.match(/Na VOD od[\s\S]{0,30}?(Netflix|HBO\s*Max|Disney\+|Amazon Prime|Prime Video|Apple TV\+?|Canal\+|Voyo|SkyShowtime)/i);
-        const vod = vodMatch ? [vodMatch[1].trim()] : [];
+        const vodMatch = allText.match(/Na VOD od[\s\S]{0,30}?(Netflix|HBO\s*Max|Disney\+|Amazon Prime|Prime Video|Apple TV\+?|Canal\+|Voyo|SkyShowtime|Oneplay|Prima\s?\+)/i);
+        const vod = vodMatch ? [vodMatch[1].trim().replace(/^oneplay$/i, "Oneplay").replace(/^prima\s?\+$/i, "Prima+")] : [];
         if (!vod.length && /V kinech od/i.test(allText)) vod.push("Kino");
 
         // Get proper title from og:title

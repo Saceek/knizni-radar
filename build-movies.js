@@ -131,11 +131,11 @@ async function main() {
 
         // VOD platforms: prefer "Premiéry" section (has actual platform like HBO Max, Netflix)
         const vod = [];
-        const knownPlatforms = /Netflix|HBO|Max|Disney\+|Amazon|Prime Video|Apple TV|Canal\+|Voyo|SkyShowtime/i;
+        const knownPlatforms = /Netflix|HBO|Max|Disney\+|Amazon|Prime Video|Apple TV|Canal\+|Voyo|SkyShowtime|Oneplay|Prima\s?\+/i;
 
         // 1. Check "Premiéry" / premiere box for "Na VOD od ... PlatformName"
         const allText = document.body.innerText || "";
-        const vodPremiere = allText.match(/Na VOD od[\s\S]{0,30}?(Netflix|HBO\s*Max|Disney\+|Amazon Prime|Prime Video|Apple TV\+?|Canal\+|Voyo|SkyShowtime)/i);
+        const vodPremiere = allText.match(/Na VOD od[\s\S]{0,30}?(Netflix|HBO\s*Max|Disney\+|Amazon Prime|Prime Video|Apple TV\+?|Canal\+|Voyo|SkyShowtime|Oneplay|Prima\s?\+)/i);
         if (vodPremiere) vod.push(vodPremiere[1].trim());
 
         // Also check for "V kinech od"
@@ -157,7 +157,8 @@ async function main() {
 
       if (detail.poster && !detail.poster.includes("logo-social")) item.poster = detail.poster;
       if (detail.rating != null) item.rating = detail.rating;
-      if (detail.vod && detail.vod.length) item.vod = detail.vod.filter((v) => !/^(VOD|více|Koupit|Půjčit)$/i.test(v));
+      if (detail.vod && detail.vod.length) item.vod = detail.vod.filter((v) => !/^(VOD|více|Koupit|Půjčit)$/i.test(v))
+        .map((v) => (/^oneplay$/i.test(v) ? "Oneplay" : /^prima\s?\+$/i.test(v) ? "Prima+" : v));
 
       console.log(`  [+] ${item.title} — ${detail.rating != null ? detail.rating + "%" : "–"}, vod: ${(detail.vod || []).join(", ") || "–"}`);
     } catch (e) {
