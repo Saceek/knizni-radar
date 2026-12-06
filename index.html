@@ -289,15 +289,6 @@
   .pt{font-size:14px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .pt1{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .pplay{width:34px;height:34px;border-radius:50%;background:var(--amber);color:#111;display:grid;place-items:center;font-size:14px;flex:none}
-  .podbox{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px 20px 12px;max-width:760px}
-  .podbox-hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:4px}
-  .podbox-hd h3{font:700 19px var(--sans);margin:2px 0 6px}
-  .podbox .kick{display:flex;gap:7px;align-items:center}
-  .podbox .more{font-size:13px;color:var(--amber);font-weight:600;cursor:pointer;background:none;border:0;padding:0;white-space:nowrap}
-  .podbox .pep:first-of-type{border-top:0}
-  .podtip{display:flex;gap:12px;align-items:center;margin:8px 0 6px;padding:10px 12px;border-radius:12px;background:rgba(245,165,36,.07);font-size:13px;line-height:1.45}
-  .podtip .tx{flex:1;min-width:0}.podtip b{font-weight:700}
-  .tipk{font:800 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--amber);display:inline-flex;gap:4px;align-items:center}
   .pmv{font-size:12px;font-weight:700;white-space:nowrap;min-width:34px;text-align:right}.pmv.up{color:var(--green)}.pmv.dn{color:var(--red)}.pmv.eq{color:var(--mute)}.pmv.new{color:var(--amber);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em}
   .podsubb{display:inline-flex;gap:6px;align-items:center;font:600 12.5px var(--sans);padding:6px 11px;border-radius:9px;border:1px solid var(--line2);background:var(--bg3);color:var(--text);cursor:pointer;white-space:nowrap;flex:none}
   .podsubb:hover{background:var(--bg4)}.podsubb[disabled]{opacity:.6;cursor:wait}
@@ -312,6 +303,17 @@
   .ptile .im img{width:100%;height:100%;object-fit:cover;transition:transform .25s}.ptile .im:hover img{transform:scale(1.04)}
   .ptile .t{font-size:13.5px;font-weight:600;margin-top:9px}.ptile .s2{font-size:12px;color:var(--sub);margin-top:2px}
   .ptile .why{font-size:12px;color:var(--amber);line-height:1.35;margin:5px 0 8px;min-height:32px}
+  .ptile .s2{display:block}.ptile .s2 b{color:var(--text);font-weight:600}
+  .ptile .t2l{font-size:13.5px;font-weight:600;margin-top:3px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .ptile .t2l a:hover{text-decoration:underline}
+  .ptile > .s2:first-of-type{margin-top:9px}
+  .pplay.ov{position:absolute;right:8px;bottom:8px;width:36px;height:36px;box-shadow:0 4px 14px rgba(0,0,0,.5);opacity:.92;transition:transform .2s}
+  .ptile .im:hover .pplay.ov{transform:scale(1.08);opacity:1}
+  .pdur{position:absolute;left:8px;bottom:8px;background:rgba(0,0,0,.72);color:#fff;font:700 11px var(--sans);padding:3px 7px;border-radius:6px}
+  .ptipb{position:absolute;left:8px;top:8px;display:inline-flex;gap:5px;align-items:center;background:var(--amber);color:#111;font:800 10.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;padding:4px 8px;border-radius:6px}
+  .ptile.tip .im{box-shadow:inset 0 0 0 2px var(--amber)}
+  .ptile.tip .t{margin-top:2px}
+  .ptile.tip .why{min-height:0}
   .prk{position:absolute;left:7px;top:7px;background:rgba(0,0,0,.72);color:#fff;font:700 11px var(--sans);padding:3px 7px;border-radius:6px}
   .pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
   .pill{font:600 13px var(--sans);padding:7px 13px;border-radius:99px;background:var(--bg2);color:var(--sub);border:0;cursor:pointer}
@@ -501,8 +503,6 @@
     .pelist,.pchart{grid-template-columns:1fr;grid-auto-flow:row}
     .pelist .pep:nth-child(2){border-top:1px solid var(--line)}
     .pchart{grid-template-rows:none!important}
-    .podbox{padding:14px 14px 8px}
-    .podtip{flex-wrap:wrap}
     .ptile{width:140px}
     .p{width:132px}.w{width:260px}
     .pgrid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:22px 12px}
@@ -1820,7 +1820,7 @@ function viewNews(){
     sec("Nové knihy", "Kosmas · Dobrovský", of("book"), newsBookTile),
     sec("Nové komiksy", "CREW", of("comic"), newsComicTile),
   ].join("");
-  const podBox = podNewsBox();
+  const podBox = podNewsShelf();
   if(!active.length && (blocks || podBox) && hero) html += `<div class="pull"></div>`;
   html += podBox;
   html += blocks || (S.newsStatus==="live" ? `<div class="empty">Žádné novinky od poslední aktualizace. Všechna data jsou aktuální.</div>` : "");
@@ -1952,8 +1952,8 @@ function podRecs(){
   return out;
 }
 // tip do Novinek: kdo nejvíc poskočil (žánry, které poslouchám, mají přednost); jinak první doporučení
-function podTip(){
-  let best=null;
+function podTips(n){
+  const risers=[];
   Object.values(S.pod?.charts||{}).forEach(c=>{
     const mine = c.genreId ? podLike(c.genreId).length>0 : true;
     if(!mine) return;
@@ -1961,34 +1961,41 @@ function podTip(){
       if(isPodSub(x)) return;
       const mv = x.move==="new" ? Math.max(0, 26-x.rank) : (+x.move||0);
       if(mv<3) return;
-      const sc = mv + (c.genreId?6:0) - x.rank/4;
-      if(!best || sc>best.sc) best={...x, sc, chart:c, why:podLike(c.genreId||x.genreId)};
+      risers.push({...x, sc: mv + (c.genreId?6:0) - x.rank/4, chart:c, why:podLike(c.genreId||x.genreId)});
     });
   });
-  return best || podRecs()[0] || null;
+  const out=[], seen=new Set();
+  [...risers.sort((a,b)=>b.sc-a.sc), ...podRecs()].forEach(x=>{ if(out.length<n && !seen.has(podKey(x))){ seen.add(podKey(x)); out.push(x); } });
+  return out;
 }
 function podEpRow(e){
   return `<a class="pep" href="${esc(e.url||"#")}" target="_blank" rel="noreferrer">${imgTag(podImg(e.img,160),'class="pcv"')}<span class="pct"><span class="ps"><b>${esc(e.show)}</b> · ${podAgo(e.date)}${e.dur?" · "+fmtDur(e.dur):""}</span><span class="pt">${esc(e.title)}</span></span><span class="pplay">${icon("play")}</span></a>`;
 }
 const podSubBtn = (x, cls="") => isPodSub(x) ? `<span class="ptag on">${icon("check")} Odebíráš</span>`
   : `<button class="podsubb ${cls}" data-podsub="${esc(podKey(x))}" ${S.podBusy===podKey(x)?"disabled":""}>${icon("plus")} ${S.podBusy===podKey(x)?"Přidávám…":"Odebírat"}</button>`;
-function podTipHtml(t){
-  const why = t.why?.length ? ` – podobné jako ${t.why.map(esc).join(" a ")}` : "";
-  const where = t.chart ? (t.move==="new" ? `je nově v žebříčku ${esc(t.chart.label)} (${t.rank}. místo)` : (+t.move||0)>=3 ? `poskočil v žebříčku ${esc(t.chart.label)} na ${t.rank}. místo ${podMove(t.move)}` : `${t.rank}. v žebříčku ${esc(t.chart.label)}`) : "";
-  return `<div class="podtip">${imgTag(podImg(t.img,160),'class="pcv s"')}<span class="tx"><span class="tipk">${icon("sparkle")} Tip</span> <b>${esc(t.title)}</b> ${where}${why}</span>${podSubBtn(t,"sm")}</div>`;
+// dlaždice do pásu v Novinkách – stejný formát jako hry/filmy/knihy (čtvercová obálka)
+function podEpTile(e){
+  return `<div class="ptile"><a class="im" href="${esc(e.url||"#")}" target="_blank" rel="noreferrer">${imgTag(podImg(e.img,400))}<span class="pplay ov">${icon("play")}</span>${e.dur?`<span class="pdur">${fmtDur(e.dur)}</span>`:""}</a>
+    <div class="s2 clip"><b>${esc(e.show)}</b> · ${podAgo(e.date)}</div>
+    <div class="t2l" title="${esc(e.title)}"><a href="${esc(e.url||"#")}" target="_blank" rel="noreferrer">${esc(e.title)}</a></div></div>`;
 }
-function podNewsBox(){
+function podTipTile(t){
+  const where = t.chart ? (t.move==="new" ? `nově ${t.rank}. · ${esc(t.chart.label)}` : (+t.move||0)>=3 ? `${podMove(t.move)} na ${t.rank}. místo · ${esc(t.chart.label)}` : `${t.rank}. v žebříčku ${esc(t.chart.label)}`) : "";
+  return `<div class="ptile tip"><a class="im" href="${esc(t.url||"#")}" target="_blank" rel="noreferrer">${imgTag(podImg(t.img,400))}<span class="ptipb">${icon("sparkle")} Tip</span></a>
+    <div class="s2 clip">${where}</div>
+    <div class="t clip" title="${esc(t.title)}">${esc(t.title)}</div>
+    ${t.why?.length?`<div class="why">podobné jako ${t.why.map(esc).join(" a ")}</div>`:""}${podSubBtn(t,"sm")}</div>`;
+}
+function podNewsShelf(){
   if(!S.pod || !S.podSubs.length) return "";
   const week = Date.now()-7*864e5;
-  const eps = podEpisodes().filter(e=>Date.parse(e.date)>=week);
-  const tip = podTip();
-  if(!eps.length && !tip) return "";
-  const shows = new Set(eps.map(e=>e.pid)).size;
-  const n = eps.length;
-  const head = n ? `${n} ${n===1?"nový díl":n<5?"nové díly":"nových dílů"} z ${shows} ${shows===1?"podcastu":"podcastů"}` : "Tento týden bez nových dílů";
-  return `<section class="shelf"><div class="podbox">
-    <div class="podbox-hd"><div><div class="kick">${icon("headphones")} Podcasty tento týden</div><h3>${head}</h3></div><button class="more" data-goview="podcasts">Podcasty ›</button></div>
-    ${eps.slice(0,4).map(podEpRow).join("")}${tip?podTipHtml(tip):""}</div></section>`;
+  const eps = podEpisodes().filter(e=>Date.parse(e.date)>=week).slice(0,10);
+  const tips = podTips(2);
+  if(!eps.length && !tips.length) return "";
+  const tiles = eps.map(podEpTile);
+  // tipy zamíchat do pásu (3. a 7. pozice), ať nejsou schované až na konci
+  tips.forEach((t,i)=>tiles.splice(Math.min(tiles.length, i?6:2), 0, podTipTile(t)));
+  return shelf("Nové díly podcastů", eps.length?`${eps.length} za týden`:"tento týden nic nového", tiles.join(""), `<button class="more" data-goview="podcasts">Podcasty ›</button>`);
 }
 function podChartTabs(){
   const ch = S.pod?.charts || {};
