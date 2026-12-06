@@ -35,6 +35,10 @@ const GENRE_CZ = { "True Crime": "True crime", History: "Historie", "Video Games
   Relationships: "Vztahy", Sports: "Sport", Science: "Věda", Education: "Vzdělávání", "Health & Fitness": "Zdraví", Fiction: "Fikce",
   "Arts": "Umění", "Leisure": "Volný čas", "Kids & Family": "Děti", "Religion & Spirituality": "Víra", "Personal Journals": "Deníky", Film: "Film", "TV & Film": "Film a TV" };
 const genreCz = (g) => GENRE_CZ[g] || g || "";
+// Apple ID žánrů: Byznys 1321 a jeho podžánry (Kariéra, Investice, Management, Marketing, Podnikání, Neziskovky)
+const ALWAYS_GENRES = ["1321"];
+const GENRE_LABEL = { "1321": "Byznys" };
+const PARENT_GENRE = { "1410": "1321", "1412": "1321", "1491": "1321", "1492": "1321", "1493": "1321", "1494": "1321" };
 
 async function getJson(url) {
   const r = await fetch(url, { headers: { "User-Agent": UA } });
@@ -124,10 +128,11 @@ async function main() {
   try { out.episodes = await episodes(subs); console.log(`[podcasty] díly: ${out.episodes.length} z ${subs.length} podcastů`); }
   catch (e) { console.warn("[podcasty] díly selhaly:", e.message); }
 
-  // žebříčky: celkový + žánry odebíraných podcastů (podle počtu, max 6)
+  // žebříčky: celkový + Byznys (vždy) + žánry odebíraných podcastů (podle počtu, max 6).
+  // Podžánry (Management, Podnikání…) mají v CZ hlavně zahraniční pořady → počítají se pod nadžánr.
   const gcount = {};
-  subs.forEach((s) => { if (s.genreId) gcount[s.genreId] = (gcount[s.genreId] || 0) + 1; });
-  const genres = Object.entries(gcount).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([g]) => g);
+  subs.forEach((s) => { const g = PARENT_GENRE[s.genreId] || s.genreId; if (g) gcount[g] = (gcount[g] || 0) + 1; });
+  const genres = [...new Set([...ALWAYS_GENRES, ...Object.entries(gcount).filter(([g]) => !ALWAYS_GENRES.includes(g)).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([g]) => g)])];
   const charts = {};
   for (const g of [null, ...genres]) {
     const key = g ? "g" + g : "top";
@@ -135,8 +140,9 @@ async function main() {
       const items = await appleChart(g, g ? 25 : 50);
       if (items.length < 5) continue;
       out.rankHist[key] = withMoves(key, items, out);
-      const label = g ? genreCz(subs.find((s) => String(s.genreId) === g)?.genre) || items[0].genre : "Apple Podcasts";
-      charts[key] = { label, genreId: g, items };
+      const label = !g ? "Apple Podcasts" : GENRE_LABEL[g] || genreCz(subs.find((s) => String(s.genreId) === g)?.genre) || items[0].genre;
+      // genreIds = žánr + jeho podžánry (doporučení „protože posloucháš…“ v prohlížeči)
+      charts[key] = { label, genreId: g, genreIds: g ? [g, ...Object.keys(PARENT_GENRE).filter((k) => PARENT_GENRE[k] === g)] : [], items };
     } catch (e) { console.warn("  ! žebříček", key, e.message); if (out.charts[key]) charts[key] = out.charts[key]; }
     await sleep(300);
   }

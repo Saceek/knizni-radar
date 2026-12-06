@@ -1941,27 +1941,27 @@ function podEpisodes(){
     .sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 }
 const podMove = m => m==="new" ? `<span class="pmv new">nové</span>` : m>0 ? `<span class="pmv up">▲ ${m}</span>` : m<0 ? `<span class="pmv dn">▼ ${-m}</span>` : `<span class="pmv eq">–</span>`;
-const podLike = genreId => genreId ? S.podSubs.filter(s=>String(s.genreId)===String(genreId)).slice(0,2).map(s=>s.title) : [];
+const podLike = c => { const ids=(c?.genreIds?.length?c.genreIds:(c?.genreId?[c.genreId]:[])).map(String); return ids.length ? S.podSubs.filter(s=>ids.includes(String(s.genreId))).slice(0,2).map(s=>s.title) : []; };
 // doporučení: žánrové žebříčky žánrů, které poslouchám (víc odběrů = dřív), střídavě, bez odebíraných
 function podRecs(){
-  const lists = Object.values(S.pod?.charts||{}).filter(c=>c.genreId && podLike(c.genreId).length)
+  const lists = Object.values(S.pod?.charts||{}).filter(c=>c.genreId && podLike(c).length)
     .sort((a,b)=>S.podSubs.filter(s=>String(s.genreId)===String(b.genreId)).length - S.podSubs.filter(s=>String(s.genreId)===String(a.genreId)).length)
     .map(c=>({c, items:c.items.filter(x=>!isPodSub(x))}));
   const out=[], seen=new Set();
-  for(let i=0;i<5;i++) lists.forEach(l=>{ const x=l.items[i]; if(x && !seen.has(podKey(x))){ seen.add(podKey(x)); out.push({...x, chart:l.c, why:podLike(l.c.genreId)}); } });
+  for(let i=0;i<5;i++) lists.forEach(l=>{ const x=l.items[i]; if(x && !seen.has(podKey(x))){ seen.add(podKey(x)); out.push({...x, chart:l.c, why:podLike(l.c)}); } });
   return out;
 }
 // tip do Novinek: kdo nejvíc poskočil (žánry, které poslouchám, mají přednost); jinak první doporučení
 function podTips(n){
   const risers=[];
   Object.values(S.pod?.charts||{}).forEach(c=>{
-    const mine = c.genreId ? podLike(c.genreId).length>0 : true;
+    const mine = c.genreId ? podLike(c).length>0 : true;
     if(!mine) return;
     c.items.forEach(x=>{
       if(isPodSub(x)) return;
       const mv = x.move==="new" ? Math.max(0, 26-x.rank) : (+x.move||0);
       if(mv<3) return;
-      risers.push({...x, sc: mv + (c.genreId?6:0) - x.rank/4, chart:c, why:podLike(c.genreId||x.genreId)});
+      risers.push({...x, sc: mv + (c.genreId?6:0) - x.rank/4, chart:c, why:podLike(c)});
     });
   });
   const out=[], seen=new Set();
