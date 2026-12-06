@@ -279,6 +279,64 @@
   .cz.sm{height:18px;font-size:10px;padding:0 5px 0 3px} .cz.sm .fl{width:13px;height:9px} .cz.sm .fl:before{border-width:4.5px 0 4.5px 6.5px}
   .w .im .br{position:absolute;z-index:2;right:8px;bottom:8px;display:flex;gap:6px;align-items:center}
   .w .im .br .life{position:static}
+  /* ---------- podcasty ---------- */
+  .pcv{width:56px;height:56px;border-radius:9px;object-fit:cover;background:var(--bg3);flex:none;display:block}
+  .pcv.s{width:42px;height:42px;border-radius:7px}
+  .pep{display:flex;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+  .pep:hover .pt{text-decoration:underline}
+  .pct{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+  .ps{font-size:12.5px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ps b{color:var(--text);font-weight:600}
+  .pt{font-size:14px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .pt1{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pplay{width:34px;height:34px;border-radius:50%;background:var(--amber);color:#111;display:grid;place-items:center;font-size:14px;flex:none}
+  .podbox{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:18px 20px 12px;max-width:760px}
+  .podbox-hd{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:4px}
+  .podbox-hd h3{font:700 19px var(--sans);margin:2px 0 6px}
+  .podbox .kick{display:flex;gap:7px;align-items:center}
+  .podbox .more{font-size:13px;color:var(--amber);font-weight:600;cursor:pointer;background:none;border:0;padding:0;white-space:nowrap}
+  .podbox .pep:first-of-type{border-top:0}
+  .podtip{display:flex;gap:12px;align-items:center;margin:8px 0 6px;padding:10px 12px;border-radius:12px;background:rgba(245,165,36,.07);font-size:13px;line-height:1.45}
+  .podtip .tx{flex:1;min-width:0}.podtip b{font-weight:700}
+  .tipk{font:800 10px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--amber);display:inline-flex;gap:4px;align-items:center}
+  .pmv{font-size:12px;font-weight:700;white-space:nowrap;min-width:34px;text-align:right}.pmv.up{color:var(--green)}.pmv.dn{color:var(--red)}.pmv.eq{color:var(--mute)}.pmv.new{color:var(--amber);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em}
+  .podsubb{display:inline-flex;gap:6px;align-items:center;font:600 12.5px var(--sans);padding:6px 11px;border-radius:9px;border:1px solid var(--line2);background:var(--bg3);color:var(--text);cursor:pointer;white-space:nowrap;flex:none}
+  .podsubb:hover{background:var(--bg4)}.podsubb[disabled]{opacity:.6;cursor:wait}
+  .podsubb.ico{width:30px;height:30px;padding:0;justify-content:center;border-radius:50%;opacity:.55}.prow:hover .podsubb.ico{opacity:1}
+  .ptag{display:inline-flex;gap:5px;align-items:center;font-size:12px;font-weight:700;color:var(--amber);flex:none}
+  .hero.podh .hcover{top:120px;width:250px}.hero.podh .hcover img{aspect-ratio:1;object-fit:cover}
+  .hero.podh .hin h1{font-size:clamp(30px,3.6vw,48px)}
+  .pelist{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+  .pelist .pep:nth-child(-n+2){border-top:0}
+  .ptile{flex:none;width:168px;scroll-snap-align:start}
+  .ptile .im{display:block;position:relative;border-radius:12px;overflow:hidden;aspect-ratio:1;background:var(--bg3)}
+  .ptile .im img{width:100%;height:100%;object-fit:cover;transition:transform .25s}.ptile .im:hover img{transform:scale(1.04)}
+  .ptile .t{font-size:13.5px;font-weight:600;margin-top:9px}.ptile .s2{font-size:12px;color:var(--sub);margin-top:2px}
+  .ptile .why{font-size:12px;color:var(--amber);line-height:1.35;margin:5px 0 8px;min-height:32px}
+  .prk{position:absolute;left:7px;top:7px;background:rgba(0,0,0,.72);color:#fff;font:700 11px var(--sans);padding:3px 7px;border-radius:6px}
+  .pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+  .pill{font:600 13px var(--sans);padding:7px 13px;border-radius:99px;background:var(--bg2);color:var(--sub);border:0;cursor:pointer}
+  .pill:hover{color:var(--text)}.pill.on{background:var(--amber);color:#111}
+  .pchart{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;column-gap:28px;row-gap:2px}
+  .prow{display:flex;gap:12px;align-items:center;padding:7px 8px;border-radius:10px;min-width:0}
+  .prow.mine{background:rgba(245,165,36,.08)}
+  .prow .rk{width:24px;text-align:right;font:800 16px var(--serif);color:var(--sub);flex:none}.prow.mine .rk{color:var(--amber)}
+  .podadd{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:18px;max-width:640px}
+  .podadd-in{display:flex;gap:10px;align-items:center;background:var(--bg3);border-radius:10px;padding:0 12px;color:var(--sub)}
+  .podadd-in input{flex:1;background:none;border:0;color:var(--text);font:500 15px var(--sans);padding:11px 0;outline:none}
+  .podres{margin-top:8px}
+  .pgridm{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:16px 14px}
+  .pm{position:relative;min-width:0}
+  .pm .im{display:block;position:relative;border-radius:12px;overflow:hidden;aspect-ratio:1;background:var(--bg3)}
+  .pm .im img{width:100%;height:100%;object-fit:cover}
+  .pm .t{font-size:12.5px;color:var(--sub);margin-top:6px}
+  .pdot{position:absolute;right:7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 3px rgba(0,0,0,.55)}
+  .prm{position:absolute;left:6px;top:6px;width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.72);color:#fff;display:grid;place-items:center;font-size:13px;cursor:pointer;opacity:0;transition:opacity .2s}
+  .pm:hover .prm,.prm:focus-visible{opacity:1}
+  @media (hover:none){ .prm{opacity:.85} .podsubb.ico{opacity:1} }
+  .padd{background:none;border:0;padding:0;cursor:pointer;text-align:left;color:var(--sub)}
+  .padd .im{display:grid;place-items:center;border:1.5px dashed var(--line2);background:none;font-size:30px}
+  .padd:hover .im{color:var(--text);border-color:var(--sub)}
+  .rmm .cv.sq{height:60px}
   .rmm{max-width:400px}
   .rmm .hd{display:flex;gap:14px;align-items:center}
   .rmm .cv{width:60px;height:88px;border-radius:8px;object-fit:cover;background:var(--bg3);flex:none}
@@ -440,6 +498,12 @@
     .hero{min-height:520px;padding-top:80px}.hero.short{min-height:430px}
     .hin{margin-right:var(--gut);margin-bottom:60px}.hero.short .hin{margin-bottom:50px}
     .hcover{display:none}
+    .pelist,.pchart{grid-template-columns:1fr;grid-auto-flow:row}
+    .pelist .pep:nth-child(2){border-top:1px solid var(--line)}
+    .pchart{grid-template-rows:none!important}
+    .podbox{padding:14px 14px 8px}
+    .podtip{flex-wrap:wrap}
+    .ptile{width:140px}
     .p{width:132px}.w{width:260px}
     .pgrid{grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:22px 12px}
     .wgrid{grid-template-columns:1fr}
@@ -507,7 +571,8 @@ const ICON_SVG = {
  "trophy": "<path d=\"M200,48v63.1c0,39.7-31.75,72.6-71.45,72.9A72,72,0,0,1,56,112V48Z\" opacity=\"0.2\"/><path d=\"M232,64H208V48a8,8,0,0,0-8-8H56a8,8,0,0,0-8,8V64H24A16,16,0,0,0,8,80V96a40,40,0,0,0,40,40h3.65A80.13,80.13,0,0,0,120,191.61V216H96a8,8,0,0,0,0,16h64a8,8,0,0,0,0-16H136V191.58c31.94-3.23,58.44-25.64,68.08-55.58H208a40,40,0,0,0,40-40V80A16,16,0,0,0,232,64ZM48,120A24,24,0,0,1,24,96V80H48v32q0,4,.39,8Zm144-8.9c0,35.52-29,64.64-64,64.9a64,64,0,0,1-64-64V56H192ZM232,96a24,24,0,0,1-24,24h-.5a81.81,81.81,0,0,0,.5-8.9V80h24Z\"/>",
  "cloud": "<path d=\"M240,128a80,80,0,0,1-80,80H72A56,56,0,1,1,85.92,97.74l0,.1A80,80,0,0,1,240,128Z\" opacity=\"0.2\"/><path d=\"M160,40A88.09,88.09,0,0,0,81.29,88.67,64,64,0,1,0,72,216h88a88,88,0,0,0,0-176Zm0,160H72a48,48,0,0,1,0-96c1.1,0,2.2,0,3.29.11A88,88,0,0,0,72,128a8,8,0,0,0,16,0,72,72,0,1,1,72,72Z\"/>",
  "book": "<path d=\"M232,56V200H160a32,32,0,0,0-32,32,32,32,0,0,0-32-32H24V56H96a32,32,0,0,1,32,32,32,32,0,0,1,32-32Z\" opacity=\"0.2\"/><path d=\"M232,48H160a40,40,0,0,0-32,16A40,40,0,0,0,96,48H24a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H96a24,24,0,0,1,24,24,8,8,0,0,0,16,0,24,24,0,0,1,24-24h72a8,8,0,0,0,8-8V56A8,8,0,0,0,232,48ZM96,192H32V64H96a24,24,0,0,1,24,24V200A39.81,39.81,0,0,0,96,192Zm128,0H160a39.81,39.81,0,0,0-24,8V88a24,24,0,0,1,24-24h64Z\"/>",
- "comic": "<path d=\"M224,124h0a92,92,0,0,1-92,92H48a8,8,0,0,1-8-8V124a92,92,0,0,1,92-92h0A92,92,0,0,1,224,124Z\" opacity=\"0.2\"/><path d=\"M172,112a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h68A8,8,0,0,1,172,112Zm-8,24H96a8,8,0,0,0,0,16h68a8,8,0,0,0,0-16Zm68-12A100.11,100.11,0,0,1,132,224H48a16,16,0,0,1-16-16V124a100,100,0,0,1,200,0Zm-16,0a84,84,0,0,0-168,0v84h84A84.09,84.09,0,0,0,216,124Z\"/>"
+ "comic": "<path d=\"M224,124h0a92,92,0,0,1-92,92H48a8,8,0,0,1-8-8V124a92,92,0,0,1,92-92h0A92,92,0,0,1,224,124Z\" opacity=\"0.2\"/><path d=\"M172,112a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h68A8,8,0,0,1,172,112Zm-8,24H96a8,8,0,0,0,0,16h68a8,8,0,0,0,0-16Zm68-12A100.11,100.11,0,0,1,132,224H48a16,16,0,0,1-16-16V124a100,100,0,0,1,200,0Zm-16,0a84,84,0,0,0-168,0v84h84A84.09,84.09,0,0,0,216,124Z\"/>",
+  "headphones": "<path d=\"M80,144v40a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V128H64A16,16,0,0,1,80,144Zm112-16a16,16,0,0,0-16,16v40a16,16,0,0,0,16,16h16a16,16,0,0,0,16-16V128Z\" opacity=\"0.2\"/><path d=\"M201.89,54.66A103.43,103.43,0,0,0,128.79,24H128A104,104,0,0,0,24,128v56a24,24,0,0,0,24,24H64a24,24,0,0,0,24-24V144a24,24,0,0,0-24-24H40.36A88.12,88.12,0,0,1,190.54,65.93,87.39,87.39,0,0,1,215.65,120H192a24,24,0,0,0-24,24v40a24,24,0,0,0,24,24h16a24,24,0,0,0,24-24V128A103.41,103.41,0,0,0,201.89,54.66ZM64,136a8,8,0,0,1,8,8v40a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V136Zm152,48a8,8,0,0,1-8,8H192a8,8,0,0,1-8-8V144a8,8,0,0,1,8-8h24Z\"/>"
 };
 // Ovládací symboly bez poloprůhledné duotone vrstvy (u +, ✓, ×, − je to čtverec, který v malém kolečku ruší)
 const FLAT_ICONS = new Set(["plus","check","x","minus","arrow-up-right","pencil","search"]);
@@ -549,6 +614,12 @@ function migrateProgress(p){
   if(p && p.movie && !p.movie_solo){ p.movie_solo=p.movie; delete p.movie; }
   return p||{};
 }
+// odebírané podcasty – pole {id, title, author, img, genre, genreId, url}
+const LS_POD_KEY = "knizniRadarPodcastSubs";
+const POD_PATH = "podcast-subs.json";
+let _podSyncStatus = "off", _podSyncError = "";
+function loadPodSubs(){ try{ return JSON.parse(localStorage.getItem(LS_POD_KEY))||[]; }catch(e){ return []; } }
+function savePodSubs(a){ try{ localStorage.setItem(LS_POD_KEY, JSON.stringify(a)); }catch(e){} }
 function loadProgress(){ try{ return migrateProgress(JSON.parse(localStorage.getItem(LS_PROGRESS_KEY))||{}); }catch(e){ return {}; } }
 function saveProgress(a){ try{ localStorage.setItem(LS_PROGRESS_KEY, JSON.stringify(a)); }catch(e){} }
 
@@ -601,7 +672,7 @@ function merge3(file, remote, local, base){
     });
     return out;
   }
-  const key = file===DIARY_PATH ? diaryEntryKey : backlogKey;
+  const key = file===DIARY_PATH ? diaryEntryKey : file===POD_PATH ? (p=>String(p.id||p.title)) : backlogKey;
   const B = new Map(base.map(x=>[key(x), JSON.stringify(x)]));
   const Lm = new Map(local.map(x=>[key(x), x]));
   const out = remote.filter(x=>{ const k=key(x); return !(B.has(k) && !Lm.has(k)); });  // lokálně smazané
@@ -617,12 +688,14 @@ function merge3(file, remote, local, base){
 function setSyncState(file, status, err){
   if(file===BACKLOG_PATH){ _syncStatus=status; _syncError=err||""; }
   else if(file===DIARY_PATH){ _diarySyncStatus=status; _diarySyncError=err||""; }
+  else if(file===POD_PATH){ _podSyncStatus=status; _podSyncError=err||""; }
   else { _progressSyncStatus=status; _progressSyncError=err||""; }
 }
 const SYNC_FILES = {
   [BACKLOG_PATH]: {get:()=>S.backlog, set:a=>{ S.backlog=a; saveBacklog(a); }, load:()=>loadBacklog(), valid:isArr},
   [DIARY_PATH]:   {get:()=>S.diary,   set:a=>{ S.diary=a; saveDiary(a); },     load:()=>loadDiary(),   valid:isArr},
   [PROGRESS_PATH]:{get:()=>S.progress,set:a=>{ S.progress=migrateProgress(a); saveProgress(S.progress); }, load:()=>loadProgress(), valid:isObj},
+  [POD_PATH]:     {get:()=>S.podSubs, set:a=>{ S.podSubs=a; savePodSubs(a); },  load:()=>loadPodSubs(), valid:isArr},
 };
 // zápisy do jednoho souboru jdou za sebou (rychlé klikání +/+/+ se jinak předbíhá)
 const _syncQueue = {};
@@ -666,12 +739,14 @@ const syncProgress = () => syncFile(PROGRESS_PATH);
 const saveBacklogAndSync = a => saveFileAndSync(BACKLOG_PATH, a);
 const saveDiaryAndSync = a => saveFileAndSync(DIARY_PATH, a);
 const saveProgressAndSync = a => saveFileAndSync(PROGRESS_PATH, a);
+const syncPodSubs = () => syncFile(POD_PATH);
+const savePodSubsAndSync = a => saveFileAndSync(POD_PATH, a);
 // návrat na kartu (přepnutí aplikace na iPadu, jiné okno) → nejdřív stáhnout aktuální stav
 let _lastResync = Date.now();
 document.addEventListener("visibilitychange", ()=>{
   if(document.visibilityState!=="visible" || Date.now()-_lastResync < 15000) return;
   _lastResync = Date.now();
-  syncBacklog(); syncDiary(); syncProgress();
+  syncBacklog(); syncDiary(); syncProgress(); syncPodSubs();
 });
 
 const DIARY_MONTHS = ["Leden","Únor","Březen","Duben","Květen","Červen","Červenec","Srpen","Září","Říjen","Listopad","Prosinec"];
@@ -1058,6 +1133,7 @@ function showSyncSettings(){
     ${syncStatusRow("Backlog", _syncStatus, _syncError)}
     ${syncStatusRow("Deník", _diarySyncStatus, _diarySyncError)}
     ${syncStatusRow("Aktivní questy", _progressSyncStatus, _progressSyncError)}
+    ${syncStatusRow("Podcasty", _podSyncStatus, _podSyncError)}
     <div class="mrow" style="margin-top:10px">
       <button class="addbtn" id="sync-retry">Zkusit znovu</button>
       <button class="btn" id="sync-close">Zavřít</button>
@@ -1093,7 +1169,7 @@ const MOVIES_DEMO = [
   {title:"Rod Draka - Série 3",year:"2026",type:"seriál",rating:null,poster:null,url:"https://www.csfd.cz/film/765432",genres:["Akční","Fantasy"],country:"USA",vod:["Max"]},
 ];
 
-const VALID_VIEWS = new Set(["news","coming","list","movies","steam","metacritic","backlog","diary"]);
+const VALID_VIEWS = new Set(["news","coming","list","movies","steam","podcasts","metacritic","backlog","diary"]);
 const savedView = localStorage.getItem("knizniRadarView");
 let S = {view:VALID_VIEWS.has(savedView)?savedView:"news", filter:"Vše", bookGenre:"Vše", bookRarity:"Vše", sort:"readers", q:"", books:DEMO, status:"idle", updatedAt:null, expanded:null, backlog:loadBacklog(),
   addQ:"", addAuthor:"", addResults:[], addBusy:false, addMsg:"", addErr:"",
@@ -1106,7 +1182,8 @@ let S = {view:VALID_VIEWS.has(savedView)?savedView:"news", filter:"Vše", bookGe
   comics:[], comicsBestsellers:[], comicsStatus:"idle", comicsUpdatedAt:null,
   addCat:"Vše",
   diary:loadDiary(), diaryCat:"book", diaryQ:"", diaryDate:new Date().toISOString().slice(0,10), diaryNote:"", diarySelected:null,
-  progress:loadProgress(), progSearching:null, progQ:"", progSetting:null, progDraft:null};
+  progress:loadProgress(), progSearching:null, progQ:"", progSetting:null, progDraft:null,
+  podSubs:loadPodSubs(), pod:null, podStatus:"idle", podUpdatedAt:null, podChart:"top", podQ:"", podResults:[], podBusy:false, podMsg:"", podRm:null, podAdd:false};
 
 const esc = s => (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 // GAME HUD: rarita předmětu podle hodnocení (legendární ≥95, epický ≥85, vzácný ≥75)
@@ -1606,7 +1683,7 @@ function shelf(title, small, content, more){
 }
 function heroHtml(o){
   if(!o) return "";
-  return `<section class="hero ${o.short?"short":""}">${o.img?`<img class="bg ${o.blur?"blur":""}" src="${esc(o.img)}" alt="" ${o.fallback?`onerror="this.onerror=null;this.src='${esc(o.fallback)}'"`:`onerror="this.style.display='none'"`}>`:""}
+  return `<section class="hero ${o.short?"short":""} ${o.cls||""}">${o.img?`<img class="bg ${o.blur?"blur":""}" src="${esc(o.img)}" alt="" ${o.fallback?`onerror="this.onerror=null;this.src='${esc(o.fallback)}'"`:`onerror="this.style.display='none'"`}>`:""}
     ${o.cover?`<div class="hcover">${imgTag(o.cover)}</div>`:""}
     <div class="hin"><span class="kick">${o.kick}</span><h1>${o.href?`<a href="${esc(o.href)}" target="_blank" rel="noreferrer">${esc(o.title)}</a>`:esc(o.title)}</h1>
       ${o.meta?`<div class="hmeta">${o.meta}</div>`:""}${o.desc?`<p>${o.desc}</p>`:""}
@@ -1743,7 +1820,9 @@ function viewNews(){
     sec("Nové knihy", "Kosmas · Dobrovský", of("book"), newsBookTile),
     sec("Nové komiksy", "CREW", of("comic"), newsComicTile),
   ].join("");
-  if(!active.length && blocks && hero) html += `<div class="pull"></div>`;
+  const podBox = podNewsBox();
+  if(!active.length && (blocks || podBox) && hero) html += `<div class="pull"></div>`;
+  html += podBox;
   html += blocks || (S.newsStatus==="live" ? `<div class="empty">Žádné novinky od poslední aktualizace. Všechna data jsou aktuální.</div>` : "");
   html += czNewsShelf();
   html += mcNewsShelves();
@@ -1831,6 +1910,181 @@ function viewSteam(){
     ${sortSelect("gsort", S.gameSort, [["reviews","Nejvíc recenzí"],["released","Nejnovější"],["rating","Nejvyšší hodnocení"]])}
   </div>`;
   html += items.length ? `<div class="wgrid">${items.map(gameTile).join("")}</div>` : `<div class="empty">Žádná hra v tomto období, žánru a raritě.</div>`;
+  return html;
+}
+
+/* ================== Podcasty ==================
+ * podcasts.json (build-podcasts.js, hodinově): nové díly odebíraných podcastů, Apple žebříčky CZ
+ * (celkový + žánry, které poslouchám, s pohybem proti včerejšku), Spotify Wrapped, ČeskéPodcasty.
+ * Odběry (podcast-subs.json) se spravují tady a synchronizují jako Můj seznam. Nově přidaný podcast
+ * si díly hned dotáhne z iTunes (CORS povolen), build je pak převezme.
+ */
+async function loadPodcasts(){
+  S.podStatus="loading"; if(S.view==="podcasts") render();
+  try{ const r=await fetch(`podcasts.json?t=${Date.now()}`,{cache:"no-store"}); if(!r.ok) throw new Error(r.status); S.pod=await r.json(); S.podUpdatedAt=S.pod.updatedAt; S.podStatus="live"; }
+  catch(e){ S.podStatus="empty"; }
+  render();
+}
+const podNorm = s => String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]/g,"");
+const podKey = x => String(x.id||x.title);
+const isPodSub = x => S.podSubs.some(s=>(x.id && String(s.id)===String(x.id)) || podNorm(s.title)===podNorm(x.title));
+const podImg = (u, size=600) => (u||"").replace(/\/\d+x\d+bb\.(jpg|png)$/, `/${size}x${size}bb.$1`);
+const fmtDur = sec => { if(!sec) return ""; const h=Math.floor(sec/3600), m=Math.round(sec%3600/60); return h?`${h} h ${m} min`:`${m} min`; };
+function podAgo(iso){
+  const d=new Date(iso), t=new Date(); t.setHours(0,0,0,0); const dd=new Date(d); dd.setHours(0,0,0,0);
+  const n=Math.round((t-dd)/864e5); return n<=0?"dnes":n===1?"včera":n<5?`před ${n} dny`:`${d.getDate()}. ${d.getMonth()+1}.`;
+}
+// díly jen z podcastů, které právě odebírám (+ díly dotažené po přidání z webu)
+function podEpisodes(){
+  const ids=new Set(S.podSubs.map(s=>String(s.id))), seen=new Set();
+  return [...(S.pod?.episodes||[]), ...(S.podExtraEps||[])].filter(e=>ids.has(String(e.pid)) && !seen.has(e.url+e.title) && seen.add(e.url+e.title))
+    .sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+}
+const podMove = m => m==="new" ? `<span class="pmv new">nové</span>` : m>0 ? `<span class="pmv up">▲ ${m}</span>` : m<0 ? `<span class="pmv dn">▼ ${-m}</span>` : `<span class="pmv eq">–</span>`;
+const podLike = genreId => genreId ? S.podSubs.filter(s=>String(s.genreId)===String(genreId)).slice(0,2).map(s=>s.title) : [];
+// doporučení: žánrové žebříčky žánrů, které poslouchám (víc odběrů = dřív), střídavě, bez odebíraných
+function podRecs(){
+  const lists = Object.values(S.pod?.charts||{}).filter(c=>c.genreId && podLike(c.genreId).length)
+    .sort((a,b)=>S.podSubs.filter(s=>String(s.genreId)===String(b.genreId)).length - S.podSubs.filter(s=>String(s.genreId)===String(a.genreId)).length)
+    .map(c=>({c, items:c.items.filter(x=>!isPodSub(x))}));
+  const out=[], seen=new Set();
+  for(let i=0;i<5;i++) lists.forEach(l=>{ const x=l.items[i]; if(x && !seen.has(podKey(x))){ seen.add(podKey(x)); out.push({...x, chart:l.c, why:podLike(l.c.genreId)}); } });
+  return out;
+}
+// tip do Novinek: kdo nejvíc poskočil (žánry, které poslouchám, mají přednost); jinak první doporučení
+function podTip(){
+  let best=null;
+  Object.values(S.pod?.charts||{}).forEach(c=>{
+    const mine = c.genreId ? podLike(c.genreId).length>0 : true;
+    if(!mine) return;
+    c.items.forEach(x=>{
+      if(isPodSub(x)) return;
+      const mv = x.move==="new" ? Math.max(0, 26-x.rank) : (+x.move||0);
+      if(mv<3) return;
+      const sc = mv + (c.genreId?6:0) - x.rank/4;
+      if(!best || sc>best.sc) best={...x, sc, chart:c, why:podLike(c.genreId||x.genreId)};
+    });
+  });
+  return best || podRecs()[0] || null;
+}
+function podEpRow(e){
+  return `<a class="pep" href="${esc(e.url||"#")}" target="_blank" rel="noreferrer">${imgTag(podImg(e.img,160),'class="pcv"')}<span class="pct"><span class="ps"><b>${esc(e.show)}</b> · ${podAgo(e.date)}${e.dur?" · "+fmtDur(e.dur):""}</span><span class="pt">${esc(e.title)}</span></span><span class="pplay">${icon("play")}</span></a>`;
+}
+const podSubBtn = (x, cls="") => isPodSub(x) ? `<span class="ptag on">${icon("check")} Odebíráš</span>`
+  : `<button class="podsubb ${cls}" data-podsub="${esc(podKey(x))}" ${S.podBusy===podKey(x)?"disabled":""}>${icon("plus")} ${S.podBusy===podKey(x)?"Přidávám…":"Odebírat"}</button>`;
+function podTipHtml(t){
+  const why = t.why?.length ? ` – podobné jako ${t.why.map(esc).join(" a ")}` : "";
+  const where = t.chart ? (t.move==="new" ? `je nově v žebříčku ${esc(t.chart.label)} (${t.rank}. místo)` : (+t.move||0)>=3 ? `poskočil v žebříčku ${esc(t.chart.label)} na ${t.rank}. místo ${podMove(t.move)}` : `${t.rank}. v žebříčku ${esc(t.chart.label)}`) : "";
+  return `<div class="podtip">${imgTag(podImg(t.img,160),'class="pcv s"')}<span class="tx"><span class="tipk">${icon("sparkle")} Tip</span> <b>${esc(t.title)}</b> ${where}${why}</span>${podSubBtn(t,"sm")}</div>`;
+}
+function podNewsBox(){
+  if(!S.pod || !S.podSubs.length) return "";
+  const week = Date.now()-7*864e5;
+  const eps = podEpisodes().filter(e=>Date.parse(e.date)>=week);
+  const tip = podTip();
+  if(!eps.length && !tip) return "";
+  const shows = new Set(eps.map(e=>e.pid)).size;
+  const n = eps.length;
+  const head = n ? `${n} ${n===1?"nový díl":n<5?"nové díly":"nových dílů"} z ${shows} ${shows===1?"podcastu":"podcastů"}` : "Tento týden bez nových dílů";
+  return `<section class="shelf"><div class="podbox">
+    <div class="podbox-hd"><div><div class="kick">${icon("headphones")} Podcasty tento týden</div><h3>${head}</h3></div><button class="more" data-goview="podcasts">Podcasty ›</button></div>
+    ${eps.slice(0,4).map(podEpRow).join("")}${tip?podTipHtml(tip):""}</div></section>`;
+}
+function podChartTabs(){
+  const ch = S.pod?.charts || {};
+  const tabs = Object.entries(ch).map(([k,c])=>[k, c.label]);
+  if(S.pod?.wrapped?.items?.length) tabs.push(["wrapped", S.pod.wrapped.label]);
+  if(S.pod?.cp?.length) tabs.push(["cp", "Právě vydané · ČeskéPodcasty"]);
+  return tabs;
+}
+function podChartRows(){
+  const tabs = podChartTabs();
+  if(!tabs.some(([k])=>k===S.podChart)) S.podChart = tabs[0]?.[0] || "top";
+  const k = S.podChart;
+  const items = k==="wrapped" ? S.pod.wrapped.items : k==="cp" ? S.pod.cp : (S.pod.charts[k]?.items||[]).slice(0,20);
+  const showMove = k!=="wrapped" && k!=="cp";
+  const note = k==="wrapped" ? "Nejposlouchanější podcasty v Česku za celý rok podle Spotify." : k==="cp" ? "Podcasty s čerstvě vydaným dílem na ČeskýchPodcastech – na objevování, ne podle poslechovosti." : "Apple Podcasts Česko · aktualizace každou hodinu · pohyb proti včerejšku";
+  const rows = Math.ceil(items.length/2);
+  return `<div class="pills">${tabs.map(([t,l])=>`<button class="pill ${t===k?"on":""}" data-podchart="${esc(t)}">${esc(l)}</button>`).join("")}</div>
+    <div class="tiny" style="margin:-4px 0 10px">${note}</div>
+    <div class="pchart" style="grid-template-rows:repeat(${rows},auto)">${items.map(x=>{ const on=isPodSub(x); return `<div class="prow ${on?"mine":""}"><b class="rk">${x.rank}</b>
+      <a href="${esc(x.url||"#")}" target="_blank" rel="noreferrer">${imgTag(podImg(x.img,160),'class="pcv s"')}</a>
+      <span class="pct"><span class="pt1">${esc(x.title)}</span><span class="ps">${esc(x.author||x.genre||"")}</span></span>
+      ${on?`<span class="ptag on">${icon("check")}</span>`:`<button class="podsubb ico" title="Odebírat" data-podsub="${esc(podKey(x))}">${icon("plus")}</button>`}${showMove?podMove(x.move):""}</div>`; }).join("")}</div>`;
+}
+function podAddPanel(){
+  return `<div class="podadd"><div class="podadd-in">${icon("search")}<input id="podq" type="search" placeholder="Hledat podcast (Apple Podcasts)…" value="${esc(S.podQ)}" autocomplete="off"></div>
+    ${S.podMsg?`<div class="tiny" style="margin-top:8px">${esc(S.podMsg)}</div>`:""}
+    ${S.podResults.length?`<div class="podres">${S.podResults.map(x=>`<div class="prow"><a href="${esc(x.url||"#")}" target="_blank" rel="noreferrer">${imgTag(podImg(x.img,160),'class="pcv s"')}</a><span class="pct"><span class="pt1">${esc(x.title)}</span><span class="ps">${esc(x.author)} · ${esc(x.genre)}</span></span>${podSubBtn(x,"sm")}</div>`).join("")}</div>`:""}</div>`;
+}
+let _podSearchT=null;
+function podSearch(q){
+  clearTimeout(_podSearchT);
+  if(q.trim().length<2){ S.podResults=[]; S.podMsg=""; render(); return; }
+  _podSearchT=setTimeout(async()=>{
+    try{
+      const j=await (await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(q)}&media=podcast&country=cz&limit=8`)).json();
+      if(S.podQ!==q) return;
+      S.podResults=(j.results||[]).map(podFromItunes); S.podMsg=S.podResults.length?"":"Nic nenalezeno.";
+    }catch(e){ S.podMsg="Hledání se nepovedlo."; }
+    render();
+  }, 350);
+}
+const podFromItunes = r => ({id:String(r.collectionId), title:r.collectionName, author:r.artistName||"", img:podImg(r.artworkUrl600||r.artworkUrl100),
+  genre:r.primaryGenreName||"", genreId:(r.genreIds||[])[0]||null, url:r.collectionViewUrl||null});
+// přidání odběru: doplnit údaje z iTunes (žánr kvůli doporučením) a rovnou dotáhnout poslední díly
+async function podSubscribe(key){
+  const pool=[...Object.values(S.pod?.charts||{}).flatMap(c=>c.items), ...(S.pod?.wrapped?.items||[]), ...(S.pod?.cp||[]), ...S.podResults];
+  const x=pool.find(p=>podKey(p)===key);
+  if(!x || isPodSub(x) || S.podBusy) return;
+  S.podBusy=key; render();
+  let sub={id:x.id?String(x.id):null, title:x.title, author:x.author||"", img:x.img||null, genre:x.genre||"", genreId:x.genreId||null, url:x.url||null, added:new Date().toISOString().slice(0,10)};
+  try{
+    let id=sub.id;
+    if(!id){ const s=await (await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(x.title)}&media=podcast&country=cz&limit=5`)).json();
+      const hit=(s.results||[]).find(r=>podNorm(r.collectionName)===podNorm(x.title)) || (s.results||[])[0]; if(hit) id=String(hit.collectionId); }
+    if(id){
+      const j=await (await fetch(`https://itunes.apple.com/lookup?id=${id}&entity=podcastEpisode&limit=6&country=cz`)).json();
+      const col=(j.results||[]).find(r=>r.kind==="podcast");
+      if(col) sub={...podFromItunes(col), added:sub.added};
+      const eps=(j.results||[]).filter(r=>r.wrapperType==="podcastEpisode").map(r=>({pid:String(id), show:sub.title, img:sub.img, title:r.trackName, date:r.releaseDate, dur:r.trackTimeMillis?Math.round(r.trackTimeMillis/1000):null, url:r.trackViewUrl||sub.url}));
+      S.podExtraEps=[...(S.podExtraEps||[]), ...eps];
+    }
+  }catch(e){ /* bez iTunes se uloží jen to, co víme */ }
+  S.podBusy=false;
+  if(!isPodSub(sub)) savePodSubsAndSync([...S.podSubs, sub]); else render();
+}
+function podRmModalHtml(id){
+  const s=S.podSubs.find(x=>podKey(x)===id); if(!s) return "";
+  return `<div class="modal-overlay" data-closemodal="1"><div class="modal rmm">
+    <div class="hd">${s.img?imgTag(podImg(s.img,200),'class="cv sq"'):`<div class="cv sq" style="background:${grad(s.title)}"></div>`}<div><h2>Přestat odebírat?</h2><div class="tiny">${esc(s.title)} · podcast</div></div></div>
+    <div class="tiny" style="margin-top:12px">Nové díly se přestanou zobrazovat v Novinkách i v sekci Podcasty.</div>
+    <div class="mrow"><button class="btn" data-closemodal="1">Nechat</button><button class="btn danger" data-podrmyes="1">Přestat odebírat</button></div>
+  </div></div>`;
+}
+function viewPodcasts(){
+  const eps = podEpisodes();
+  const h = eps[0];
+  let html = h ? heroHtml({short:true, cls:"podh", img:podImg(h.img,1000), blur:true, cover:podImg(h.img,600),
+      kick:`${icon("headphones")} Nejnovější díl · ${esc(h.show)}`, title:h.title, href:h.url,
+      meta: metaJoin([podAgo(h.date), fmtDur(h.dur)]),
+      btns: heroLink(h.url, `${icon("play")} Apple Podcasts`) + heroLink(`https://open.spotify.com/search/${encodeURIComponent(h.show)}/podcasts`, "Spotify")}) : `<div class="pagetop"></div>`;
+  html += statusNote(S.podStatus, "podcasty");
+  if(!S.pod) return html;
+  const pull = h ? " pull" : "";
+  if(eps.length>1) html += `<section class="shelf${pull}"><h3>Nové díly <small>z tvých ${S.podSubs.length} podcastů</small></h3><div class="pelist">${eps.slice(1,11).map(podEpRow).join("")}</div></section>`;
+  const recs = podRecs().slice(0,14);
+  if(recs.length) html += shelf("Doporučeno pro tebe", "podle žánrů, které posloucháš", recs.map(x=>`<div class="ptile">
+      <a class="im" href="${esc(x.url||"#")}" target="_blank" rel="noreferrer">${imgTag(podImg(x.img,400))}<span class="prk">${x.rank}. ${esc(x.chart.label)}</span></a>
+      <div class="t clip" title="${esc(x.title)}">${esc(x.title)}</div><div class="s2 clip">${esc(x.author||"")}</div>
+      <div class="why">protože posloucháš ${x.why.map(esc).join(" a ")}</div>${podSubBtn(x)}</div>`).join(""));
+  html += `<section class="shelf"><h3>Žebříčky CZ</h3>${podChartRows()}</section>`;
+  const fresh = new Set(eps.filter(e=>Date.parse(e.date)>=Date.now()-7*864e5).map(e=>String(e.pid)));
+  html += `<section class="shelf"><h3>Moje podcasty <small>${S.podSubs.length}</small><button class="more" data-podaddtoggle="1">${S.podAdd?"Zavřít hledání":"+ Přidat podcast"}</button></h3>
+    ${S.podAdd?podAddPanel():""}
+    <div class="pgridm">${S.podSubs.map(s=>`<div class="pm"><a class="im" href="${esc(s.url||"#")}" target="_blank" rel="noreferrer">${imgTag(podImg(s.img,300))}${fresh.has(String(s.id))?'<i class="pdot" title="Nový díl tento týden"></i>':""}</a>
+      <button class="prm" data-podunsub="${esc(podKey(s))}" title="Přestat odebírat" aria-label="Přestat odebírat">${icon("x")}</button><div class="t clip" title="${esc(s.title)}">${esc(s.title)}</div></div>`).join("")}
+      ${S.podAdd?"":`<button class="pm padd" data-podaddtoggle="1"><span class="im">${icon("plus")}</span><span class="t">Přidat</span></button>`}</div></section>`;
   return html;
 }
 
@@ -1969,7 +2223,7 @@ function viewBacklog(){
 
 function render(){
   const xp=diaryTotalXP(), lvl=Math.floor(xp/500)+1, cur=xp%500;
-  const NAV=[["news","Novinky","bolt","Novinky"],["movies","Filmy a seriály","film","Filmy"],["steam","Hry","game","Hry"],["list","Knihy","books","Knihy"],["metacritic","Metacritic","crown","Metacritic"],["coming","Očekávané","calendar","Brzy"],["backlog","Můj seznam","sword","Seznam"]];
+  const NAV=[["news","Novinky","bolt","Novinky"],["movies","Filmy a seriály","film","Filmy"],["steam","Hry","game","Hry"],["list","Knihy","books","Knihy"],["podcasts","Podcasty","headphones","Podcasty"],["metacritic","Metacritic","crown","Metacritic"],["coming","Očekávané","calendar","Brzy"],["backlog","Můj seznam","sword","Seznam"]];
   document.getElementById("nav").innerHTML = NAV.map(([v,t,ic,short])=>`<button class="tab ${S.view===v?'on':''}" data-view="${v}" title="${t}">${icon(ic)}<span class="lb">${t}</span><span class="lbs">${short}</span>${v==="backlog"&&S.backlog.length?`<span class="cnt">${S.backlog.length}</span>`:""}</button>`).join("");
   const diaryBtnEl=document.getElementById("diary-btn");
   if(diaryBtnEl){
@@ -1977,13 +2231,13 @@ function render(){
     diaryBtnEl.innerHTML=`<b>L${lvl}</b><span><small>${cur} / 500 XP</small><span class="xpb"><i style="width:${Math.max(3,Math.round(cur/500*100))}%"></i></span></span>`;
     diaryBtnEl.title=`${greeting()}, Sáčku · Síň trofejí`;
   }
-  const allSyncStatuses=[_syncStatus,_diarySyncStatus,_progressSyncStatus];
+  const allSyncStatuses=[_syncStatus,_diarySyncStatus,_progressSyncStatus,_podSyncStatus];
   const syncBtnEl=document.getElementById("sync-btn");
   if(syncBtnEl){
     const dotCls=allSyncStatuses.includes('syncing')?'syncing':allSyncStatuses.includes('err')?'err':allSyncStatuses.includes('ok')?'ok':'';
     syncBtnEl.innerHTML=`${icon("cloud")}${dotCls?`<span class="rail-dot ${dotCls}"></span>`:""}`;
   }
-  const syncErrMsg = _syncStatus==='err' ? _syncError : _diarySyncStatus==='err' ? _diarySyncError : _progressSyncStatus==='err' ? _progressSyncError : "";
+  const syncErrMsg = _syncStatus==='err' ? _syncError : _diarySyncStatus==='err' ? _diarySyncError : _progressSyncStatus==="err" ? _progressSyncError : _podSyncStatus==="err" ? _podSyncError : "";
   document.getElementById("status").innerHTML = syncErrMsg ? `<div class="note warn">Sync chyba: ${esc(syncErrMsg)}</div>` : "";
 
   const view = document.getElementById("view");
@@ -1994,12 +2248,14 @@ function render(){
   else if(S.view==="metacritic") html = viewMetacritic();
   else if(S.view==="movies") html = viewMovies();
   else if(S.view==="steam") html = viewSteam();
+  else if(S.view==="podcasts") html = viewPodcasts();
   else if(S.view==="backlog") html = viewBacklog();
   else if(S.view==="diary") html = diaryViewHtml();
   else html = viewBooks();
   if(S.czOpen) html += czModalHtml(S.czOpen);
   if(S.rmAsk) html += rmModalHtml(S.rmAsk);
   if(S.questAsk) html += questRmModalHtml(S.questAsk);
+  if(S.podRm) html += podRmModalHtml(S.podRm);
   if(S.expanded){
     const b = allListItems().find(x=>x.title===S.expanded) || S.backlog.find(x=>x.title===S.expanded);
     if(b) html += bookModalHtml(b); else S.expanded=null;
@@ -2016,6 +2272,7 @@ function render(){
   bind("q","oninput",e=>{S.q=e.target.value; render();});
   bind("sort","onchange",e=>{S.sort=e.target.value; render();});
   bind("bgenre","onchange",e=>{S.bookGenre=e.target.value; render();});
+  bind("podq","oninput",e=>{S.podQ=e.target.value; podSearch(S.podQ);});
   if(S.view==="backlog"){ mountAddPanel(); }
   if(S.view==="backlog"||S.view==="news"){ mountProgressWidget(); }
   if(S.view==="diary"){
@@ -2029,8 +2286,8 @@ function render(){
   // zachovat fokus a kurzor ve vyhledávání při přerenderování
   if(active){ const el=document.getElementById(active.id); if(el){ el.focus(); try{ if(active.pos!=null) el.setSelectionRange(active.pos,active.pos); }catch(e){} } }
 
-  const upd = S.view==="movies"?S.moviesUpdatedAt:S.view==="steam"?S.gamesUpdatedAt:S.view==="list"?S.updatedAt:S.view==="coming"?S.comingUpdatedAt:S.view==="metacritic"?S.mcUpdatedAt:S.newsUpdatedAt;
-  document.getElementById("foot").innerHTML = `<span>Data: Kosmas · Dobrovský · CREW · databazeknih.cz · ČSFD · Steam · HowLongToBeat · Můj seznam se synchronizuje přes GitHub</span>${upd?`<span>aktualizováno ${relTime(upd)}</span>`:""}`;
+  const upd = S.view==="podcasts"?S.podUpdatedAt:S.view==="movies"?S.moviesUpdatedAt:S.view==="steam"?S.gamesUpdatedAt:S.view==="list"?S.updatedAt:S.view==="coming"?S.comingUpdatedAt:S.view==="metacritic"?S.mcUpdatedAt:S.newsUpdatedAt;
+  document.getElementById("foot").innerHTML = `<span>Data: Kosmas · Dobrovský · CREW · databazeknih.cz · ČSFD · Steam · HowLongToBeat · Apple Podcasts · ČeskéPodcasty · Můj seznam se synchronizuje přes GitHub</span>${upd?`<span>aktualizováno ${relTime(upd)}</span>`:""}`;
   enhanceRows();
   hydrateCovers();
 }
@@ -2370,7 +2627,13 @@ document.getElementById("brand").onclick=()=>goView("news");
 window.addEventListener("scroll",()=>document.getElementById("topnav").classList.toggle("solid", window.scrollY>30), {passive:true});
 document.getElementById("view").onclick=e=>{
   const czb=e.target.closest("[data-cz]"); if(czb){ e.preventDefault(); S.czOpen=czb.dataset.cz; render(); return; }
-  if(e.target.dataset.closemodal){ S.expanded=null; S.czOpen=null; S.rmAsk=null; S.questAsk=null; render(); return; }
+  if(e.target.dataset.closemodal){ S.expanded=null; S.czOpen=null; S.rmAsk=null; S.questAsk=null; S.podRm=null; render(); return; }
+  // podcasty
+  const psub=e.target.closest("[data-podsub]"); if(psub){ e.preventDefault(); podSubscribe(psub.dataset.podsub); return; }
+  const punsub=e.target.closest("[data-podunsub]"); if(punsub){ e.preventDefault(); S.podRm=punsub.dataset.podunsub; render(); return; }
+  if(e.target.dataset.podrmyes){ const id=S.podRm; S.podRm=null; savePodSubsAndSync(S.podSubs.filter(s=>podKey(s)!==id)); return; }
+  const pch=e.target.closest("[data-podchart]"); if(pch){ S.podChart=pch.dataset.podchart; render(); return; }
+  if(e.target.closest("[data-podaddtoggle]")){ S.podAdd=!S.podAdd; if(!S.podAdd){ S.podQ=""; S.podResults=[]; S.podMsg=""; } render(); if(S.podAdd) document.getElementById("podq")?.focus(); return; }
   if(e.target.dataset.questyes){ const c=S.questAsk; S.questAsk=null; if(c){ S.progress[c]=null; saveProgressAndSync(S.progress); } render(); return; }
   if(e.target.dataset.rmyes){ const a=S.rmAsk; S.rmAsk=null; if(a) removeBacklog(a.title, a.cat); else render(); return; }
   const gcz=e.target.dataset.gcz; if(gcz){ S.gameCz=gcz; render(); return; }
@@ -2413,8 +2676,10 @@ document.getElementById("view").onclick=e=>{
   if(setcatEl){ setBacklogCategory(setcatEl.dataset.setcattitle, setcatEl.dataset.setcatval); return; }
 };
 
-document.addEventListener("keydown",e=>{ if(e.key==="Escape" && (S.expanded||S.czOpen||S.rmAsk||S.questAsk)){ S.expanded=null; S.czOpen=null; S.rmAsk=null; S.questAsk=null; render(); } });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape" && (S.expanded||S.czOpen||S.rmAsk||S.questAsk||S.podRm)){ S.expanded=null; S.czOpen=null; S.rmAsk=null; S.questAsk=null; S.podRm=null; render(); } });
 loadNews();
+loadPodcasts();
+syncPodSubs();
 loadMetacritic();
 loadCzech();
 loadGamePass();

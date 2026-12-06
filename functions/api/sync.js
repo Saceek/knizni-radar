@@ -20,7 +20,7 @@
  * jako obecný zápis do repozitáře.
  */
 
-const ALLOWED_FILES = new Set(["diary.json", "backlog.json", "progress.json"]);
+const ALLOWED_FILES = new Set(["diary.json", "backlog.json", "progress.json", "podcast-subs.json"]);
 const REPO_OWNER = "Saceek";
 const REPO_NAME = "knizni-radar";
 const MIN_CLIENT = 3;
