@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T20:14:45.843Z",
+  "updatedAt": "2026-12-07T21:15:12.643Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -686,6 +686,18 @@
       "note": "Doporučená konfigurace: GTX 1070, Intel Core i5-7500"
     },
     {
+      "title": "DungeonBox",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11)",
+      "cpu": "Intel Core i3-2100 / AMD FX-4100",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11), Intel Core i3-2100 / AMD FX-4100"
+    },
+    {
       "title": "Zero Mass",
       "tier": "red",
       "tiers": {
@@ -708,18 +720,6 @@
       "cpu": "Intel i7 8700K / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM), Intel i7 8700K / AMD Ryzen 5 3600"
-    },
-    {
-      "title": "DungeonBox",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11)",
-      "cpu": "Intel Core i3-2100 / AMD FX-4100",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11), Intel Core i3-2100 / AMD FX-4100"
     },
     {
       "title": "Waltz and Jam",
@@ -746,6 +746,18 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 or AMD Radeon RX 5700 XT, AMD Ryzen 5 5600X or Intel Core i5-12400"
     },
     {
+      "title": "Jibbers",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GTX 970",
+      "cpu": "Ryzen 5 / Intel i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: GTX 970, Ryzen 5 / Intel i5"
+    },
+    {
       "title": "Paper2Galgame",
       "tier": "green",
       "tiers": {
@@ -768,18 +780,6 @@
       "cpu": "Generic Dual Core Processor",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Recent DirectX 11-capable GPUs (incl. Integrated Graphics), Generic Dual Core Processor"
-    },
-    {
-      "title": "Jibbers",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GTX 970",
-      "cpu": "Ryzen 5 / Intel i5",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: GTX 970, Ryzen 5 / Intel i5"
     },
     {
       "title": "Vibe Train",
@@ -806,18 +806,6 @@
       "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
     },
     {
-      "title": "Attack of the Astrals",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Must support OpenGL 2.1 or higher. Intel HD 3000 or better.",
-      "cpu": "1.7+ GHz or better",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Must support OpenGL 2.1 or higher. Intel HD 3000 or better., 1.7+ GHz or better"
-    },
-    {
       "title": "Clear the Snow",
       "tier": "red",
       "tiers": {
@@ -830,16 +818,16 @@
       "note": "Doporučená konfigurace: Geforce RTX 4060 Ti 8GB, Radeon RX 6700 XT 8GB, Intel Core i5-13600K, AMD Ryzen 7 7700X"
     },
     {
-      "title": "Plink Lab",
+      "title": "Attack of the Astrals",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "Graphics card with DX10 (Shader Model 4.0) capabilities",
-      "cpu": "x86, x64 architecture with SSE2 instruction set support",
+      "gpu": "Must support OpenGL 2.1 or higher. Intel HD 3000 or better.",
+      "cpu": "1.7+ GHz or better",
       "usedMinimum": true,
-      "note": "Minimální konfigurace: Graphics card with DX10 (Shader Model 4.0) capabilities, x86, x64 architecture with SSE2 instruction set support"
+      "note": "Minimální konfigurace: Must support OpenGL 2.1 or higher. Intel HD 3000 or better., 1.7+ GHz or better"
     },
     {
       "title": "Rudý prapor: Válka za osvobození",
@@ -852,6 +840,18 @@
       "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 6600 XT (8 GB VRAM), Intel Core i5-12400 / AMD Ryzen 5 5600"
+    },
+    {
+      "title": "Plink Lab",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Graphics card with DX10 (Shader Model 4.0) capabilities",
+      "cpu": "x86, x64 architecture with SSE2 instruction set support",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Graphics card with DX10 (Shader Model 4.0) capabilities, x86, x64 architecture with SSE2 instruction set support"
     },
     {
       "title": "Rekindled: Cozy Tavern Life",
@@ -1058,6 +1058,18 @@
       "note": "Minimální konfigurace: Integrated Graphics, 2.6 Ghz Quad Core"
     },
     {
+      "title": "Corner Cutters",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT",
+      "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
+    },
+    {
       "title": "Your party died again",
       "tier": "green",
       "tiers": {
@@ -1094,18 +1106,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Corner Cutters",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT",
-      "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
-    },
-    {
       "title": "Astario",
       "tier": "green",
       "tiers": {
@@ -1128,6 +1128,18 @@
       "cpu": "Intel Core i5-6500 / AMD Ryzen 3 1200 or better",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Intel HD Graphics 530 / AMD Radeon Vega 8 or better, Intel Core i5-6500 / AMD Ryzen 3 1200 or better"
+    },
+    {
+      "title": "Unharvest",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 2060 / AMD RX 5700",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 2060 / AMD RX 5700, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "Defender of Darkness",
