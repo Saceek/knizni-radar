@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:14:42.265Z",
+  "updatedAt": "2026-12-08T14:26:50.477Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -626,6 +626,18 @@
       "note": "Doporučená konfigurace: GeForce GTX 1660 / Radeon RX 5600, 6-core 3.0 GHz"
     },
     {
+      "title": "Rudý prapor: Válka za osvobození",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 6600 XT (8 GB VRAM)",
+      "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 6600 XT (8 GB VRAM), Intel Core i5-12400 / AMD Ryzen 5 5600"
+    },
+    {
       "title": "Aeterna Lucis",
       "tier": "green",
       "tiers": {
@@ -674,18 +686,6 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1060, Intel Core i7-7700 or AMD FX 8320"
     },
     {
-      "title": "Orion Blue",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "OpenGL 3.2+ Compatible",
-      "cpu": "Intel Core i5",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
-    },
-    {
       "title": "Waltz and Jam",
       "tier": "orange",
       "tiers": {
@@ -696,6 +696,18 @@
       "cpu": "Intel Core i7-6700, Ryzen 5 1500X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: RTX 2070, RX 6600, Intel Core i7-6700, Ryzen 5 1500X"
+    },
+    {
+      "title": "Orion Blue",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "OpenGL 3.2+ Compatible",
+      "cpu": "Intel Core i5",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
     },
     {
       "title": "Goobies 2",
@@ -890,18 +902,6 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
     },
     {
-      "title": "Me and You",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Any",
-      "cpu": "Any",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Any, Any"
-    },
-    {
       "title": "Put Out The Sun",
       "tier": "orange",
       "tiers": {
@@ -912,6 +912,18 @@
       "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 (8GB) / AMD RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Me and You",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Any",
+      "cpu": "Any",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Any, Any"
     },
     {
       "title": "Lucky Scoop",
