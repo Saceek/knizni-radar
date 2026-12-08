@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:14:13.958Z",
+  "updatedAt": "2026-12-08T10:13:34.578Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -302,18 +302,6 @@
       "note": "Doporučená konfigurace: GPU with DirectX 11 or Vulkan 1.1 support, Intel Core i5-2300 2.8 GHz/AMD Phenom II X4 945 3.0 GHz or equivalent"
     },
     {
-      "title": "GrimKeep",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe, 2 GB VRAM",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe, 2 GB VRAM, Intel Core i5-8400 / AMD Ryzen 5 2600"
-    },
-    {
       "title": "Unharvest",
       "tier": "orange",
       "tiers": {
@@ -324,6 +312,18 @@
       "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 / AMD RX 5700, Intel Core i5-10400 / AMD Ryzen 5 3600"
+    },
+    {
+      "title": "GrimKeep",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe, 2 GB VRAM",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe, 2 GB VRAM, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
       "title": "Zombie Apocalypse Together",
@@ -348,6 +348,18 @@
       "cpu": "2.5Ghz or better",
       "usedMinimum": true,
       "note": "Minimální konfigurace: NVIDIA GTX 960 (4GB) / AMD Radeon R9 380, 2.5Ghz or better"
+    },
+    {
+      "title": "Hela: of Mice & Magic",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GeForce RTX 3070 / AMD Radeon RX 6700 XT",
+      "cpu": "Intel® Core i7-12700K / AMD Ryzen 7 7800X3D",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GeForce RTX 3070 / AMD Radeon RX 6700 XT, Intel® Core i7-12700K / AMD Ryzen 7 7800X3D"
     },
     {
       "title": "Arkheron",
@@ -614,18 +626,6 @@
       "note": "Doporučená konfigurace: GeForce GTX 1660 / Radeon RX 5600, 6-core 3.0 GHz"
     },
     {
-      "title": "Cucumber",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 11-compatible graphics with current manufacturer drivers",
-      "cpu": "64-bit processor (x64) with SSE2",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: DirectX 11-compatible graphics with current manufacturer drivers, 64-bit processor (x64) with SSE2"
-    },
-    {
       "title": "Auto Mechanic Tidy Up",
       "tier": "red",
       "tiers": {
@@ -636,6 +636,18 @@
       "cpu": "Intel Core i7 8700K",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: RTX 3060, Intel Core i7 8700K"
+    },
+    {
+      "title": "Cucumber",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 11-compatible graphics with current manufacturer drivers",
+      "cpu": "64-bit processor (x64) with SSE2",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: DirectX 11-compatible graphics with current manufacturer drivers, 64-bit processor (x64) with SSE2"
     },
     {
       "title": "Aeterna Lucis",
@@ -830,18 +842,6 @@
       "note": "Doporučená konfigurace: Geforce RTX 4060 Ti 8GB, Radeon RX 6700 XT 8GB, Intel Core i5-13600K, AMD Ryzen 7 7700X"
     },
     {
-      "title": "Attack of the Astrals",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Must support OpenGL 2.1 or higher. Intel HD 3000 or better.",
-      "cpu": "1.7+ GHz or better",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Must support OpenGL 2.1 or higher. Intel HD 3000 or better., 1.7+ GHz or better"
-    },
-    {
       "title": "Plink Lab",
       "tier": "green",
       "tiers": {
@@ -852,6 +852,18 @@
       "cpu": "x86, x64 architecture with SSE2 instruction set support",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Graphics card with DX10 (Shader Model 4.0) capabilities, x86, x64 architecture with SSE2 instruction set support"
+    },
+    {
+      "title": "Attack of the Astrals",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Must support OpenGL 2.1 or higher. Intel HD 3000 or better.",
+      "cpu": "1.7+ GHz or better",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Must support OpenGL 2.1 or higher. Intel HD 3000 or better., 1.7+ GHz or better"
     },
     {
       "title": "Incremental RTS",
@@ -878,18 +890,6 @@
       "note": "Doporučená konfigurace: Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM, Intel i5 4650 / AMD FX-8320 or equivalent"
     },
     {
-      "title": "Me and You",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Any",
-      "cpu": "Any",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Any, Any"
-    },
-    {
       "title": "Ashram Online",
       "tier": "orange",
       "tiers": {
@@ -902,6 +902,18 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
     },
     {
+      "title": "Me and You",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Any",
+      "cpu": "Any",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Any, Any"
+    },
+    {
       "title": "Lucky Scoop",
       "tier": "green",
       "tiers": {
@@ -912,18 +924,6 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 (6 GB) / AMD Radeon RX 580 (8 GB), Intel Core i5-8400 / AMD Ryzen 5 2600"
-    },
-    {
-      "title": "RogueDiceR",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 750 or AMD equivalent",
-      "cpu": "Intel Core i5-2500 or AMD equivalent",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 or AMD equivalent, Intel Core i5-2500 or AMD equivalent"
     },
     {
       "title": "The Retrospection Of Tomorrow",
@@ -950,6 +950,18 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 (8GB) / AMD RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
+      "title": "RogueDiceR",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 750 or AMD equivalent",
+      "cpu": "Intel Core i5-2500 or AMD equivalent",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 or AMD equivalent, Intel Core i5-2500 or AMD equivalent"
+    },
+    {
       "title": "Going my way?",
       "tier": "orange",
       "tiers": {
@@ -962,18 +974,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel i7-11700K / AMD Ryzen 7 5800X"
     },
     {
-      "title": "BORE",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660 SUPER (6 GB) / AMD Radeon RX 5600 XT (6 GB)",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 SUPER (6 GB) / AMD Radeon RX 5600 XT (6 GB), Intel Core i5-10400 / AMD Ryzen 5 3600"
-    },
-    {
       "title": "AMEN: The Quiet Exodus",
       "tier": "green",
       "tiers": {
@@ -984,6 +984,18 @@
       "cpu": "2.6 Ghz Quad Core",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Integrated Graphics, 2.6 Ghz Quad Core"
+    },
+    {
+      "title": "BORE",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660 SUPER (6 GB) / AMD Radeon RX 5600 XT (6 GB)",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 SUPER (6 GB) / AMD Radeon RX 5600 XT (6 GB), Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "Amber Eyes",
