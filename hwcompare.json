@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:15:00.712Z",
+  "updatedAt": "2026-12-09T04:14:03.823Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -50,18 +50,6 @@
       "note": "Minimální konfigurace: Intel HD Graphics Family, i3–4150 CPU"
     },
     {
-      "title": "No Asteroids",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 1660 / Radeon RX 5600 XT, 4 GB VRAM",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce GTX 1660 / Radeon RX 5600 XT, 4 GB VRAM, Intel Core i5-10400 / AMD Ryzen 5 3600"
-    },
-    {
       "title": "PUKEY GODDESS SHOT TRICK",
       "tier": "green",
       "tiers": {
@@ -72,6 +60,18 @@
       "cpu": "Core i5-9400",
       "usedMinimum": true,
       "note": "Minimální konfigurace: GeForce GTX1050 Ti 4GB, Core i5-9400"
+    },
+    {
+      "title": "No Asteroids",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 1660 / Radeon RX 5600 XT, 4 GB VRAM",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce GTX 1660 / Radeon RX 5600 XT, 4 GB VRAM, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "HUNGER",
@@ -434,18 +434,6 @@
       "note": "Minimální konfigurace: GTX 970, Ryzen 5 / Intel i5"
     },
     {
-      "title": "Horse Racing Manager",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Support for OpenGL 3.3",
-      "cpu": "2 Ghz",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Support for OpenGL 3.3, 2 Ghz"
-    },
-    {
       "title": "Horde of Distraction",
       "tier": "green",
       "tiers": {
@@ -456,6 +444,18 @@
       "cpu": "4 Cores / 3.5 GHz+",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia GTX 1070 / AMD RX 570, 4 Cores / 3.5 GHz+"
+    },
+    {
+      "title": "Horse Racing Manager",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Support for OpenGL 3.3",
+      "cpu": "2 Ghz",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Support for OpenGL 3.3, 2 Ghz"
     },
     {
       "title": "Mirklurk: Every Step Matters",
@@ -866,6 +866,18 @@
       "note": "Doporučená konfigurace: Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM, Intel i5 4650 / AMD FX-8320 or equivalent"
     },
     {
+      "title": "TROLLHEIM: GNOMES",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDA GeForce RTX 3060 or AMD Radeon RX 6700",
+      "cpu": "Intel Core i7-10700K or AMD Ryzen 7 5800X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700, Intel Core i7-10700K or AMD Ryzen 7 5800X"
+    },
+    {
       "title": "Ashram Online",
       "tier": "orange",
       "tiers": {
@@ -888,18 +900,6 @@
       "cpu": "Any",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Any, Any"
-    },
-    {
-      "title": "TROLLHEIM: GNOMES",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "NVIDA GeForce RTX 3060 or AMD Radeon RX 6700",
-      "cpu": "Intel Core i7-10700K or AMD Ryzen 7 5800X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700, Intel Core i7-10700K or AMD Ryzen 7 5800X"
     },
     {
       "title": "The Retrospection Of Tomorrow",
@@ -998,6 +998,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 SUPER (6 GB) / AMD Radeon RX 5600 XT (6 GB), Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
+      "title": "Muri: Wildwoods",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5",
+      "cpu": "Intel Core i5 7400 or AMD Ryzen 5 1400",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5, Intel Core i5 7400 or AMD Ryzen 5 1400"
+    },
+    {
       "title": "Alone at  School:Christmas",
       "tier": "green",
       "tiers": {
@@ -1058,18 +1070,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Muri: Wildwoods",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5",
-      "cpu": "Intel Core i5 7400 or AMD Ryzen 5 1400",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5, Intel Core i5 7400 or AMD Ryzen 5 1400"
-    },
-    {
       "title": "龙之传奇",
       "tier": "green",
       "tiers": {
@@ -1080,6 +1080,18 @@
       "cpu": "Intel Core i3",
       "usedMinimum": true,
       "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
+    },
+    {
+      "title": "Mik",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GeForce GTX 1060",
+      "cpu": "Intel i5-6600k",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Nvidia GeForce GTX 1060, Intel i5-6600k"
     },
     {
       "title": "Flak Simulator",
@@ -1176,18 +1188,6 @@
       "cpu": "Intel Core i5 2.5 GHz or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 Ti, Intel Core i5 2.5 GHz or equivalent"
-    },
-    {
-      "title": "Mik",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GeForce GTX 1060",
-      "cpu": "Intel i5-6600k",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Nvidia GeForce GTX 1060, Intel i5-6600k"
     },
     {
       "title": "草莓味儿Strawberry Flavor Sci-Fi",
