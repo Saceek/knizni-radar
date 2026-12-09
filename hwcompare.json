@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:14:52.450Z",
+  "updatedAt": "2026-12-09T09:15:03.976Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -806,18 +806,6 @@
       "note": "Minimální konfigurace: DirectX 11–compatible integrated or dedicated graphics, Intel Core i3 / AMD Ryzen 3"
     },
     {
-      "title": "Put Out The Sun",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 3060 (8GB) / AMD RX 6600",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 3060 (8GB) / AMD RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
-    },
-    {
       "title": "TROLLHEIM: GNOMES",
       "tier": "red",
       "tiers": {
@@ -828,6 +816,18 @@
       "cpu": "Intel Core i7-10700K or AMD Ryzen 7 5800X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700, Intel Core i7-10700K or AMD Ryzen 7 5800X"
+    },
+    {
+      "title": "Put Out The Sun",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 3060 (8GB) / AMD RX 6600",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 3060 (8GB) / AMD RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "Attack of the Astrals",
@@ -1130,6 +1130,18 @@
       "note": "Doporučená konfigurace: OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550), Quad-core 2.5 GHz"
     },
     {
+      "title": "Blood of Rome",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1050 Ti, 4 GB / AMD Radeon RX 560, 4 GB",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 Ti, 4 GB / AMD Radeon RX 560, 4 GB, Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
       "title": "Infinite Loop: Incremental",
       "tier": "green",
       "tiers": {
@@ -1166,18 +1178,6 @@
       "note": "Doporučená konfigurace: RX 6700 XT / RTX 2080, Ryzen 5 5600 / i5-11600K"
     },
     {
-      "title": "Blood of Rome",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1050 Ti, 4 GB / AMD Radeon RX 560, 4 GB",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 Ti, 4 GB / AMD Radeon RX 560, 4 GB, Intel Core i5-8400 / AMD Ryzen 5 2600"
-    },
-    {
       "title": "Defender of Darkness",
       "tier": "green",
       "tiers": {
@@ -1188,18 +1188,6 @@
       "cpu": "Intel Core i5 2.5 GHz or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 Ti, Intel Core i5 2.5 GHz or equivalent"
-    },
-    {
-      "title": "草莓味儿Strawberry Flavor Sci-Fi",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel® HD Graphics 3000",
-      "cpu": "Intel Core i3 2.00 GHz 或 AMD A10",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Intel® HD Graphics 3000, Intel Core i3 2.00 GHz 或 AMD A10"
     },
     {
       "title": "胡来！文字麻将",
@@ -1214,6 +1202,18 @@
       "note": "Minimální konfigurace: Intel® HD Graphics 620, 7th Gen Intel® Core™ i5-7300U"
     },
     {
+      "title": "草莓味儿Strawberry Flavor Sci-Fi",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel® HD Graphics 3000",
+      "cpu": "Intel Core i3 2.00 GHz 或 AMD A10",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Intel® HD Graphics 3000, Intel Core i3 2.00 GHz 或 AMD A10"
+    },
+    {
       "title": "MeowFactory",
       "tier": "orange",
       "tiers": {
@@ -1226,18 +1226,6 @@
       "note": "Doporučená konfigurace: Nvidia RTX 2060 6GB, Intel Core i5-10400f 2.90GHz"
     },
     {
-      "title": "The Temple",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Video Card Shader model 3.0. NVidia 7600, ATI X1600 or better",
-      "cpu": "Pentium 4 3.0GHz",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Video Card Shader model 3.0. NVidia 7600, ATI X1600 or better, Pentium 4 3.0GHz"
-    },
-    {
       "title": "Night Lab",
       "tier": "orange",
       "tiers": {
@@ -1248,6 +1236,18 @@
       "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
+    },
+    {
+      "title": "SuperReap",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1050 / AMD Radeon RX 560",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 3 1200",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1050 / AMD Radeon RX 560, Intel Core i5-8400 / AMD Ryzen 3 1200"
     },
     {
       "title": "The Incident at Galley House",
