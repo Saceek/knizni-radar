@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:14:03.823Z",
+  "updatedAt": "2026-12-09T05:14:13.769Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -578,6 +578,18 @@
       "note": "Doporučená konfigurace: Nvidia GTX 1070 | Radeon RX Vega 56, Intel i7-7700 | AMD Ryzen 7 1700X"
     },
     {
+      "title": "Waltz and Jam",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "RTX 2070, RX 6600",
+      "cpu": "Intel Core i7-6700, Ryzen 5 1500X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: RTX 2070, RX 6600, Intel Core i7-6700, Ryzen 5 1500X"
+    },
+    {
       "title": "Split Brain Samsara",
       "tier": "green",
       "tiers": {
@@ -600,18 +612,6 @@
       "cpu": "Intel Core i5 or AMD Ryzen 5",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 / Intel Iris Xe Graphics or better, Intel Core i5 or AMD Ryzen 5"
-    },
-    {
-      "title": "Waltz and Jam",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "RTX 2070, RX 6600",
-      "cpu": "Intel Core i7-6700, Ryzen 5 1500X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX 2070, RX 6600, Intel Core i7-6700, Ryzen 5 1500X"
     },
     {
       "title": "Auto Mechanic Tidy Up",
@@ -662,18 +662,6 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1060, Intel Core i7-7700 or AMD FX 8320"
     },
     {
-      "title": "Orion Blue",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "OpenGL 3.2+ Compatible",
-      "cpu": "Intel Core i5",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
-    },
-    {
       "title": "Guns of Eschaton",
       "tier": "red",
       "tiers": {
@@ -684,6 +672,18 @@
       "cpu": "Intel Core i7-9700K, AMD Ryzen 7 3700X, or higher",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce RTX 3070 8GB, AMD Radeon RX 6700 XT 12GB, or higher, Intel Core i7-9700K, AMD Ryzen 7 3700X, or higher"
+    },
+    {
+      "title": "Orion Blue",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "OpenGL 3.2+ Compatible",
+      "cpu": "Intel Core i5",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
     },
     {
       "title": "DungeonBox",
@@ -842,30 +842,6 @@
       "note": "Minimální konfigurace: Graphics card with DX10 (Shader Model 4.0) capabilities, x86, x64 architecture with SSE2 instruction set support"
     },
     {
-      "title": "Incremental RTS",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD 4000",
-      "cpu": "Dual Core 2.5 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Intel HD 4000, Dual Core 2.5 GHz"
-    },
-    {
-      "title": "Rekindled: Cozy Tavern Life",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM",
-      "cpu": "Intel i5 4650 / AMD FX-8320 or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM, Intel i5 4650 / AMD FX-8320 or equivalent"
-    },
-    {
       "title": "TROLLHEIM: GNOMES",
       "tier": "red",
       "tiers": {
@@ -888,6 +864,30 @@
       "cpu": "Intel Core i7-8700 · AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Incremental RTS",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD 4000",
+      "cpu": "Dual Core 2.5 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Intel HD 4000, Dual Core 2.5 GHz"
+    },
+    {
+      "title": "Rekindled: Cozy Tavern Life",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM",
+      "cpu": "Intel i5 4650 / AMD FX-8320 or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM, Intel i5 4650 / AMD FX-8320 or equivalent"
     },
     {
       "title": "Me and You",
@@ -962,6 +962,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
     },
     {
+      "title": "Muri: Wildwoods",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5",
+      "cpu": "Intel Core i5 7400 or AMD Ryzen 5 1400",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5, Intel Core i5 7400 or AMD Ryzen 5 1400"
+    },
+    {
       "title": "AMEN: The Quiet Exodus",
       "tier": "green",
       "tiers": {
@@ -998,18 +1010,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 SUPER (6 GB) / AMD Radeon RX 5600 XT (6 GB), Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Muri: Wildwoods",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5",
-      "cpu": "Intel Core i5 7400 or AMD Ryzen 5 1400",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5, Intel Core i5 7400 or AMD Ryzen 5 1400"
-    },
-    {
       "title": "Alone at  School:Christmas",
       "tier": "green",
       "tiers": {
@@ -1032,6 +1032,18 @@
       "cpu": "1 GHz or faster",
       "usedMinimum": true,
       "note": "Minimální konfigurace: DirectX 9 or better with WDDM 1.0 driver, 1 GHz or faster"
+    },
+    {
+      "title": "Mik",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GeForce GTX 1060",
+      "cpu": "Intel i5-6600k",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Nvidia GeForce GTX 1060, Intel i5-6600k"
     },
     {
       "title": "Chronocracy",
@@ -1080,18 +1092,6 @@
       "cpu": "Intel Core i3",
       "usedMinimum": true,
       "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
-    },
-    {
-      "title": "Mik",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GeForce GTX 1060",
-      "cpu": "Intel i5-6600k",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Nvidia GeForce GTX 1060, Intel i5-6600k"
     },
     {
       "title": "Flak Simulator",
