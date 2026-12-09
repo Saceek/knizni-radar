@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:14:24.316Z",
+  "updatedAt": "2026-12-09T11:13:36.380Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -14,18 +14,6 @@
       "note": "Doporučená konfigurace: Nvidia GeForce RTX 3060 Ti, AMD Radeon RX 9060, (&gt;8GB VRAM), Intel Core i7-12700, AMD Ryzen 5 7600X"
     },
     {
-      "title": "SHRED A BILLION",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700 XT",
-      "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700 XT, Intel Core i7-8700 / AMD Ryzen 5 3600"
-    },
-    {
       "title": "PUKEY GODDESS SHOT TRICK",
       "tier": "green",
       "tiers": {
@@ -36,6 +24,18 @@
       "cpu": "Core i5-9400",
       "usedMinimum": true,
       "note": "Minimální konfigurace: GeForce GTX1050 Ti 4GB, Core i5-9400"
+    },
+    {
+      "title": "SHRED A BILLION",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700 XT",
+      "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1080 / AMD Radeon RX 5700 XT, Intel Core i7-8700 / AMD Ryzen 5 3600"
     },
     {
       "title": "SCRAPSCRAP",
@@ -482,18 +482,6 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 or AMD Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent"
     },
     {
-      "title": "Arctic Drive",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 or equivalent",
-      "cpu": "Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 or equivalent, Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz"
-    },
-    {
       "title": "Rudý prapor: Válka za osvobození",
       "tier": "orange",
       "tiers": {
@@ -504,6 +492,18 @@
       "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 6600 XT (8 GB VRAM), Intel Core i5-12400 / AMD Ryzen 5 5600"
+    },
+    {
+      "title": "Arctic Drive",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 or equivalent",
+      "cpu": "Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 or equivalent, Intel Core i5 10400 3.1 GHz or AMD Ryzen 5 2600x 3.1 GHz"
     },
     {
       "title": "LYSSA: Goddess of Rage",
@@ -542,28 +542,16 @@
       "note": "Doporučená konfigurace: GeForce RTX 3060 6GB／Radeon RX 6600XT, Core i5-12500／Ryzen 5 5500"
     },
     {
-      "title": "Zkoušky v čínském stylu",
-      "tier": "green",
+      "title": "Waltz and Jam",
+      "tier": "orange",
       "tiers": {
-        "allyx": "green",
+        "allyx": "orange",
         "pc": "green"
       },
-      "gpu": "Intel HD Graphics 4400",
-      "cpu": "i5",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics 4400, i5"
-    },
-    {
-      "title": "Aeterna Lucis",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GTX 1070 | Radeon RX Vega 56",
-      "cpu": "Intel i7-7700 | AMD Ryzen 7 1700X",
+      "gpu": "RTX 2070, RX 6600",
+      "cpu": "Intel Core i7-6700, Ryzen 5 1500X",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GTX 1070 | Radeon RX Vega 56, Intel i7-7700 | AMD Ryzen 7 1700X"
+      "note": "Doporučená konfigurace: RTX 2070, RX 6600, Intel Core i7-6700, Ryzen 5 1500X"
     },
     {
       "title": "A Real Life Party",
@@ -578,16 +566,16 @@
       "note": "Doporučená konfigurace: NVIDIA® GeForce® GTX 1060, Intel® Core™ i7-4770 or AMD Ryzen™ 5 1400"
     },
     {
-      "title": "Waltz and Jam",
-      "tier": "orange",
+      "title": "Aeterna Lucis",
+      "tier": "green",
       "tiers": {
-        "allyx": "orange",
+        "allyx": "green",
         "pc": "green"
       },
-      "gpu": "RTX 2070, RX 6600",
-      "cpu": "Intel Core i7-6700, Ryzen 5 1500X",
+      "gpu": "Nvidia GTX 1070 | Radeon RX Vega 56",
+      "cpu": "Intel i7-7700 | AMD Ryzen 7 1700X",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX 2070, RX 6600, Intel Core i7-6700, Ryzen 5 1500X"
+      "note": "Doporučená konfigurace: Nvidia GTX 1070 | Radeon RX Vega 56, Intel i7-7700 | AMD Ryzen 7 1700X"
     },
     {
       "title": "Split Brain Samsara",
@@ -614,6 +602,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 / Intel Iris Xe Graphics or better, Intel Core i5 or AMD Ryzen 5"
     },
     {
+      "title": "Guns of Eschaton",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "GeForce RTX 3070 8GB, AMD Radeon RX 6700 XT 12GB, or higher",
+      "cpu": "Intel Core i7-9700K, AMD Ryzen 7 3700X, or higher",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce RTX 3070 8GB, AMD Radeon RX 6700 XT 12GB, or higher, Intel Core i7-9700K, AMD Ryzen 7 3700X, or higher"
+    },
+    {
       "title": "Auto Mechanic Tidy Up",
       "tier": "red",
       "tiers": {
@@ -636,18 +636,6 @@
       "cpu": "6-core 3.0 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1660 / Radeon RX 5600, 6-core 3.0 GHz"
-    },
-    {
-      "title": "Guns of Eschaton",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "GeForce RTX 3070 8GB, AMD Radeon RX 6700 XT 12GB, or higher",
-      "cpu": "Intel Core i7-9700K, AMD Ryzen 7 3700X, or higher",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce RTX 3070 8GB, AMD Radeon RX 6700 XT 12GB, or higher, Intel Core i7-9700K, AMD Ryzen 7 3700X, or higher"
     },
     {
       "title": "Cucumber",
@@ -734,6 +722,18 @@
       "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
     },
     {
+      "title": "The Roast - Coffee Shop Simulator",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM)",
+      "cpu": "Intel i7 8700K / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM), Intel i7 8700K / AMD Ryzen 5 3600"
+    },
+    {
       "title": "Shark Mart",
       "tier": "orange",
       "tiers": {
@@ -758,18 +758,6 @@
       "note": "Minimální konfigurace: Recent DirectX 11-capable GPUs (incl. Integrated Graphics), Generic Dual Core Processor"
     },
     {
-      "title": "Clear the Snow",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "Geforce RTX 4060 Ti 8GB, Radeon RX 6700 XT 8GB",
-      "cpu": "Intel Core i5-13600K, AMD Ryzen 7 7700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Geforce RTX 4060 Ti 8GB, Radeon RX 6700 XT 8GB, Intel Core i5-13600K, AMD Ryzen 7 7700X"
-    },
-    {
       "title": "Vibe Train",
       "tier": "green",
       "tiers": {
@@ -792,6 +780,18 @@
       "cpu": "Intel Core i7-10700K or AMD Ryzen 7 5800X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700, Intel Core i7-10700K or AMD Ryzen 7 5800X"
+    },
+    {
+      "title": "Clear the Snow",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "Geforce RTX 4060 Ti 8GB, Radeon RX 6700 XT 8GB",
+      "cpu": "Intel Core i5-13600K, AMD Ryzen 7 7700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Geforce RTX 4060 Ti 8GB, Radeon RX 6700 XT 8GB, Intel Core i5-13600K, AMD Ryzen 7 7700X"
     },
     {
       "title": "Paper2Galgame",
@@ -852,18 +852,6 @@
       "cpu": "Intel Core i7-8700 · AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
-    },
-    {
-      "title": "Rekindled: Cozy Tavern Life",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM",
-      "cpu": "Intel i5 4650 / AMD FX-8320 or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia 2070 / AMD equivalent with 4GB+ of Video RAM, Intel i5 4650 / AMD FX-8320 or equivalent"
     },
     {
       "title": "Me and You",
@@ -998,6 +986,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 SUPER (6 GB) / AMD Radeon RX 5600 XT (6 GB), Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
+      "title": "Planet No More",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics",
+      "cpu": "Intel Celeron",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics, Intel Celeron"
+    },
+    {
       "title": "Piece and Quiet: A Stained Glass Restoration",
       "tier": "orange",
       "tiers": {
@@ -1032,18 +1032,6 @@
       "cpu": "1 GHz or faster",
       "usedMinimum": true,
       "note": "Minimální konfigurace: DirectX 9 or better with WDDM 1.0 driver, 1 GHz or faster"
-    },
-    {
-      "title": "Planet No More",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD Graphics",
-      "cpu": "Intel Celeron",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics, Intel Celeron"
     },
     {
       "title": "Aksun",
@@ -1106,18 +1094,6 @@
       "note": "Doporučená konfigurace: GeForce RTX 4070 12 GB or Radeon RX 7700 XT 12 GB, AMD Ryzen 5 5600X or Intel Core i5-12400F"
     },
     {
-      "title": "Astario",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1660 Super",
-      "cpu": "AMD Ryzen 3 4100",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1660 Super, AMD Ryzen 3 4100"
-    },
-    {
       "title": "RIP ME!",
       "tier": "green",
       "tiers": {
@@ -1128,6 +1104,18 @@
       "cpu": "Quad-core 2.5 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550), Quad-core 2.5 GHz"
+    },
+    {
+      "title": "Astario",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1660 Super",
+      "cpu": "AMD Ryzen 3 4100",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1660 Super, AMD Ryzen 3 4100"
     },
     {
       "title": "Infinite Loop: Incremental",
