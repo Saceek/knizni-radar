@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T05:11:12.781Z",
+  "updatedAt": "2026-12-10T06:10:25.906Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -746,18 +746,6 @@
       "note": "Minimální konfigurace: DirectX 11–compatible integrated or dedicated graphics, Intel Core i3 / AMD Ryzen 3"
     },
     {
-      "title": "Plink Lab",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Graphics card with DX10 (Shader Model 4.0) capabilities",
-      "cpu": "x86, x64 architecture with SSE2 instruction set support",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Graphics card with DX10 (Shader Model 4.0) capabilities, x86, x64 architecture with SSE2 instruction set support"
-    },
-    {
       "title": "Muri: Wildwoods",
       "tier": "green",
       "tiers": {
@@ -770,16 +758,16 @@
       "note": "Minimální konfigurace: Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5, Intel Core i5 7400 or AMD Ryzen 5 1400"
     },
     {
-      "title": "Ashram Online",
-      "tier": "orange",
+      "title": "Plink Lab",
+      "tier": "green",
       "tiers": {
-        "allyx": "orange",
+        "allyx": "green",
         "pc": "green"
       },
-      "gpu": "NVIDIA RTX 2060 · AMD RX 5700 (6 GB)",
-      "cpu": "Intel Core i7-8700 · AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
+      "gpu": "Graphics card with DX10 (Shader Model 4.0) capabilities",
+      "cpu": "x86, x64 architecture with SSE2 instruction set support",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Graphics card with DX10 (Shader Model 4.0) capabilities, x86, x64 architecture with SSE2 instruction set support"
     },
     {
       "title": "少女三国志",
@@ -792,6 +780,18 @@
       "cpu": "2Ghz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Integrated, 2Ghz"
+    },
+    {
+      "title": "Ashram Online",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 2060 · AMD RX 5700 (6 GB)",
+      "cpu": "Intel Core i7-8700 · AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
     },
     {
       "title": "The Retrospection Of Tomorrow",
@@ -830,18 +830,6 @@
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 or AMD equivalent, Intel Core i5-2500 or AMD equivalent"
     },
     {
-      "title": "Corner Cutters",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT",
-      "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
-    },
-    {
       "title": "Professor Layton and the New World of Steam",
       "tier": "orange",
       "tiers": {
@@ -852,6 +840,18 @@
       "cpu": "Intel(R) Core(TM) i7-10700K CPU @ 3.80GHz / AMD Ryzen 7 3800X 8-Core Prosessor",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 5700 XT, Intel(R) Core(TM) i7-10700K CPU @ 3.80GHz / AMD Ryzen 7 3800X 8-Core Prosessor"
+    },
+    {
+      "title": "Corner Cutters",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT",
+      "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
     },
     {
       "title": "AMEN: The Quiet Exodus",
@@ -914,18 +914,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Chronocracy",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 9 Compatible GPU",
-      "cpu": "2.0 Ghz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: DirectX 9 Compatible GPU, 2.0 Ghz"
-    },
-    {
       "title": "RIP ME!",
       "tier": "green",
       "tiers": {
@@ -936,6 +924,18 @@
       "cpu": "Quad-core 2.5 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550), Quad-core 2.5 GHz"
+    },
+    {
+      "title": "Chronocracy",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 9 Compatible GPU",
+      "cpu": "2.0 Ghz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: DirectX 9 Compatible GPU, 2.0 Ghz"
     },
     {
       "title": "Infinite Loop: Incremental",
@@ -1022,6 +1022,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 Ti / AMD Radeon RX 550 or equivalent, Intel Core i5-6500 / AMD Ryzen 5 1600"
     },
     {
+      "title": "领航员计划 Navigator Project",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1060 6GB",
+      "cpu": "Intel Core i7-10700",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1060 6GB, Intel Core i7-10700"
+    },
+    {
       "title": "My Otaku Girlfriend",
       "tier": "green",
       "tiers": {
@@ -1104,18 +1116,6 @@
       "cpu": "Intel Core i3 2.00 GHz 或 AMD A10",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Intel® HD Graphics 3000, Intel Core i3 2.00 GHz 或 AMD A10"
-    },
-    {
-      "title": "领航员计划 Navigator Project",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1060 6GB",
-      "cpu": "Intel Core i7-10700",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1060 6GB, Intel Core i7-10700"
     },
     {
       "title": "The Incident at Galley House",
