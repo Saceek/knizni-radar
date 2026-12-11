@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:10:53.423Z",
+  "updatedAt": "2026-12-11T13:11:11.257Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -410,6 +410,18 @@
       "note": "Doporučená konfigurace: Nvidia GTX 1070 / AMD RX 570, 4 Cores / 3.5 GHz+"
     },
     {
+      "title": "10 Million Pixels",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630",
+      "cpu": "Intel Core i5 or AMD equivalent",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630, Intel Core i5 or AMD equivalent"
+    },
+    {
       "title": "Waltz and Jam",
       "tier": "orange",
       "tiers": {
@@ -456,18 +468,6 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 Ti, 4 GB / AMD Radeon RX 560, 4 GB, Intel Core i5-8400 / AMD Ryzen 5 2600"
-    },
-    {
-      "title": "10 Million Pixels",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630",
-      "cpu": "Intel Core i5 or AMD equivalent",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630, Intel Core i5 or AMD equivalent"
     },
     {
       "title": "Citystate Metropolis",
@@ -638,6 +638,18 @@
       "note": "Minimální konfigurace: Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5, Intel Core i5 7400 or AMD Ryzen 5 1400"
     },
     {
+      "title": "Navigator Project",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1060 6GB",
+      "cpu": "Intel Core i7-10700",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1060 6GB, Intel Core i7-10700"
+    },
+    {
       "title": "Dinghai: The Ocean Pillar",
       "tier": "red",
       "tiers": {
@@ -650,16 +662,16 @@
       "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
     },
     {
-      "title": "Navigator Project",
+      "title": "World League Football",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "NVIDIA GTX 1060 6GB",
-      "cpu": "Intel Core i7-10700",
+      "gpu": "NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe (2 GB+ VRAM)",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600 (or equivalent)",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1060 6GB, Intel Core i7-10700"
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe (2 GB+ VRAM), Intel Core i5-10400 / AMD Ryzen 5 3600 (or equivalent)"
     },
     {
       "title": "Goobies 2",
@@ -684,18 +696,6 @@
       "cpu": "Intel Core i5-13600K, AMD Ryzen 7 7700X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Geforce RTX 4060 Ti 8GB, Radeon RX 6700 XT 8GB, Intel Core i5-13600K, AMD Ryzen 7 7700X"
-    },
-    {
-      "title": "World League Football",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe (2 GB+ VRAM)",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600 (or equivalent)",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe (2 GB+ VRAM), Intel Core i5-10400 / AMD Ryzen 5 3600 (or equivalent)"
     },
     {
       "title": "BE@RBRICK HEROES",
@@ -888,114 +888,6 @@
       "cpu": "Intel Core i7-6700K (4*4000) / AMD Ryzen 5 1500X (4*3500)",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 970 (2048 MB) / Radeon R9 Fury (4096 MB), Intel Core i7-6700K (4*4000) / AMD Ryzen 5 1500X (4*3500)"
-    },
-    {
-      "title": "Oomi’s Nook",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1060 / AMD Radeon RX 580",
-      "cpu": "Intel Core i5-9400 or AMD Ryzen 5 2600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580, Intel Core i5-9400 or AMD Ryzen 5 2600"
-    },
-    {
-      "title": "龙之传奇",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630",
-      "cpu": "Intel Core i3",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
-    },
-    {
-      "title": "Defender of Darkness",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 750 Ti",
-      "cpu": "Intel Core i5 2.5 GHz or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 Ti, Intel Core i5 2.5 GHz or equivalent"
-    },
-    {
-      "title": "胡来！文字麻将",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel® HD Graphics 620",
-      "cpu": "7th Gen Intel® Core™ i5-7300U",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel® HD Graphics 620, 7th Gen Intel® Core™ i5-7300U"
-    },
-    {
-      "title": "My Otaku Girlfriend",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GTX750TI",
-      "cpu": "Intel Core i3",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: GTX750TI, Intel Core i3"
-    },
-    {
-      "title": "President FC: Football Club Owner",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 11 compatible graphics",
-      "cpu": "Intel Core i3-6100 / AMD Ryzen 3 1200",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: DirectX 11 compatible graphics, Intel Core i3-6100 / AMD Ryzen 3 1200"
-    },
-    {
-      "title": "Night Lab",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 / AMD Radeon RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
-    },
-    {
-      "title": "Survivor Town",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 750 Ti / AMD Radeon RX 550 or equivalent",
-      "cpu": "Intel Core i5-6500 / AMD Ryzen 5 1600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 Ti / AMD Radeon RX 550 or equivalent, Intel Core i5-6500 / AMD Ryzen 5 1600"
-    },
-    {
-      "title": "SuperReap",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1050 / AMD Radeon RX 560",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 3 1200",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1050 / AMD Radeon RX 560, Intel Core i5-8400 / AMD Ryzen 3 1200"
     }
   ]
 }
