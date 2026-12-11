@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:10:42.356Z",
+  "updatedAt": "2026-12-11T06:11:33.613Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -230,18 +230,6 @@
       "note": "Doporučená konfigurace: NVIDIA® GeForce® RTX 2070 or AMD Radeon™ RX 5700, Intel® i5-12400 or AMD Ryzen™ 5 5600"
     },
     {
-      "title": "Terracards",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Dedicated GPU with OpenGL 3.3+ support",
-      "cpu": "3 GHz dual-core or better",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Dedicated GPU with OpenGL 3.3+ support, 3 GHz dual-core or better"
-    },
-    {
       "title": "Attack on Titan 3 / A.O.T. 3",
       "tier": "red",
       "tiers": {
@@ -252,6 +240,18 @@
       "cpu": "Intel Core i7-10700K or higher, AMD Ryzen7 5700X or higher",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA: GeForce RTX 3060 Ti　VRAM 8GB or higher, AMD: Radeon RX 7700 XT VRAM 12GB or higher, Intel Core i7-10700K or higher, AMD Ryzen7 5700X or higher"
+    },
+    {
+      "title": "Terracards",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Dedicated GPU with OpenGL 3.3+ support",
+      "cpu": "3 GHz dual-core or better",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Dedicated GPU with OpenGL 3.3+ support, 3 GHz dual-core or better"
     },
     {
       "title": "Cinema Simulator 2027",
@@ -506,6 +506,18 @@
       "note": "Doporučená konfigurace: GeForce RTX 3060 6GB／Radeon RX 6600XT, Core i5-12500／Ryzen 5 5500"
     },
     {
+      "title": "Citystate Metropolis",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB)",
+      "cpu": "Intel i5-12400 / AMD Ryzen 5 7600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB), Intel i5-12400 / AMD Ryzen 5 7600"
+    },
+    {
       "title": "Paint the Town",
       "tier": "green",
       "tiers": {
@@ -530,18 +542,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 5700 XT, Intel(R) Core(TM) i7-10700K CPU @ 3.80GHz / AMD Ryzen 7 3800X 8-Core Prosessor"
     },
     {
-      "title": "Citystate Metropolis",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB)",
-      "cpu": "Intel i5-12400 / AMD Ryzen 5 7600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB), Intel i5-12400 / AMD Ryzen 5 7600"
-    },
-    {
       "title": "Abyssal Lapidary",
       "tier": "red",
       "tiers": {
@@ -564,6 +564,18 @@
       "cpu": "Intel i5-6600k",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Nvidia GeForce GTX 1050, Intel i5-6600k"
+    },
+    {
+      "title": "10 Million Pixels",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630",
+      "cpu": "Intel Core i5 or AMD equivalent",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630, Intel Core i5 or AMD equivalent"
     },
     {
       "title": "DungeonBox",
@@ -614,18 +626,6 @@
       "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
     },
     {
-      "title": "10 Million Pixels",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630",
-      "cpu": "Intel Core i5 or AMD equivalent",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630, Intel Core i5 or AMD equivalent"
-    },
-    {
       "title": "Muri: Wildwoods",
       "tier": "green",
       "tiers": {
@@ -638,18 +638,6 @@
       "note": "Minimální konfigurace: Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5, Intel Core i5 7400 or AMD Ryzen 5 1400"
     },
     {
-      "title": "Dinghai: The Ocean Pillar",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060",
-      "cpu": "AMD Ryzen 5 5600 or Intel Core i5-12400",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
-    },
-    {
       "title": "Goobies 2",
       "tier": "green",
       "tiers": {
@@ -660,6 +648,18 @@
       "cpu": "Intel Core i5-7500",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GTX 1070, Intel Core i5-7500"
+    },
+    {
+      "title": "Dinghai: The Ocean Pillar",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060",
+      "cpu": "AMD Ryzen 5 5600 or Intel Core i5-12400",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
     },
     {
       "title": "Clear the Snow",
@@ -696,18 +696,6 @@
       "cpu": "Generic Dual Core Processor",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Recent DirectX 11-capable GPUs (incl. Integrated Graphics), Generic Dual Core Processor"
-    },
-    {
-      "title": "Vibe Train",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1050 Ti / AMD Radeon RX 560 or better",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1050 Ti / AMD Radeon RX 560 or better, Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent"
     },
     {
       "title": "The Roast - Coffee Shop Simulator",
@@ -852,6 +840,18 @@
       "cpu": "Intel Celeron",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Intel HD Graphics, Intel Celeron"
+    },
+    {
+      "title": "Idle Pixel Battle",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "AMD Radeon Vega 8",
+      "cpu": "Intel i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: AMD Radeon Vega 8, Intel i5"
     }
   ]
 }
