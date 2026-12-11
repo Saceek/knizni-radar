@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:11:18.078Z",
+  "updatedAt": "2026-12-11T05:10:42.356Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -458,18 +458,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 Ti, 4 GB / AMD Radeon RX 560, 4 GB, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
-      "title": "LYSSA: Goddess of Rage",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1050 or equivalent",
-      "cpu": "Intel Core i5-9600K or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1050 or equivalent, Intel Core i5-9600K or equivalent"
-    },
-    {
       "title": "TROLLHEIM: GNOMES",
       "tier": "red",
       "tiers": {
@@ -480,6 +468,18 @@
       "cpu": "Intel Core i7-10700K or AMD Ryzen 7 5800X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700, Intel Core i7-10700K or AMD Ryzen 7 5800X"
+    },
+    {
+      "title": "LYSSA: Goddess of Rage",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1050 or equivalent",
+      "cpu": "Intel Core i5-9600K or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1050 or equivalent, Intel Core i5-9600K or equivalent"
     },
     {
       "title": "Aeterna Lucis",
@@ -566,18 +566,6 @@
       "note": "Minimální konfigurace: Nvidia GeForce GTX 1050, Intel i5-6600k"
     },
     {
-      "title": "Magic Kingdom",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1060",
-      "cpu": "Intel Core i7-7700 or AMD FX 8320",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1060, Intel Core i7-7700 or AMD FX 8320"
-    },
-    {
       "title": "DungeonBox",
       "tier": "green",
       "tiers": {
@@ -588,6 +576,18 @@
       "cpu": "Intel Core i3-2100 / AMD FX-4100",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11), Intel Core i3-2100 / AMD FX-4100"
+    },
+    {
+      "title": "Magic Kingdom",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1060",
+      "cpu": "Intel Core i7-7700 or AMD FX 8320",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1060, Intel Core i7-7700 or AMD FX 8320"
     },
     {
       "title": "Put Out The Sun",
@@ -734,18 +734,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 / Intel Iris Xe (2 GB+ VRAM), Intel Core i5-10400 / AMD Ryzen 5 3600 (or equivalent)"
     },
     {
-      "title": "Paper2Galgame",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 11–compatible integrated or dedicated graphics",
-      "cpu": "Intel Core i3 / AMD Ryzen 3",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: DirectX 11–compatible integrated or dedicated graphics, Intel Core i3 / AMD Ryzen 3"
-    },
-    {
       "title": "Navigator Project",
       "tier": "green",
       "tiers": {
@@ -840,6 +828,30 @@
       "cpu": "Intel Core i5-4460",
       "usedMinimum": true,
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 Ti, Intel Core i5-4460"
+    },
+    {
+      "title": "AMEN: The Quiet Exodus",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated Graphics",
+      "cpu": "2.6 Ghz Quad Core",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated Graphics, 2.6 Ghz Quad Core"
+    },
+    {
+      "title": "Planet No More",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics",
+      "cpu": "Intel Celeron",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics, Intel Celeron"
     }
   ]
 }
