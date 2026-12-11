@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:11:11.257Z",
+  "updatedAt": "2026-12-11T14:11:39.993Z",
   "games": [
     {
       "title": "Warhammer 40,000: Dawn of War IV",
@@ -86,18 +86,6 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 4070, AMD RX 7800 XT, or newer, 8-core 64-bit CPU with AVX2, 4 GHz or faster"
     },
     {
-      "title": "Rayman Legends Retold",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "RTX-2060 S, RX-5700, Arc A750",
-      "cpu": "i5-8400, Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX-2060 S, RX-5700, Arc A750, i5-8400, Ryzen 5 3600"
-    },
-    {
       "title": "Quadrillion Carrots",
       "tier": "orange",
       "tiers": {
@@ -108,6 +96,18 @@
       "cpu": "AMD R5 3600X or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 or equivalent, AMD R5 3600X or equivalent"
+    },
+    {
+      "title": "Rayman Legends Retold",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "RTX-2060 S, RX-5700, Arc A750",
+      "cpu": "i5-8400, Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: RTX-2060 S, RX-5700, Arc A750, i5-8400, Ryzen 5 3600"
     },
     {
       "title": "Lost Bitcoin",
@@ -206,18 +206,6 @@
       "note": "Minimální konfigurace: DX10, DX11, and DX12-capable GPUs., X64 architecture with SSE2 instruction set support."
     },
     {
-      "title": "Epic Auto Towers",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "512 mb",
-      "cpu": "2 GHc +",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: 512 mb, 2 GHc +"
-    },
-    {
       "title": "Attack on Titan 3 / A.O.T. 3",
       "tier": "red",
       "tiers": {
@@ -228,6 +216,18 @@
       "cpu": "Intel Core i7-10700K or higher, AMD Ryzen7 5700X or higher",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA: GeForce RTX 3060 Ti　VRAM 8GB or higher, AMD: Radeon RX 7700 XT VRAM 12GB or higher, Intel Core i7-10700K or higher, AMD Ryzen7 5700X or higher"
+    },
+    {
+      "title": "Epic Auto Towers",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "512 mb",
+      "cpu": "2 GHc +",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: 512 mb, 2 GHc +"
     },
     {
       "title": "FreeStyle Football 2",
@@ -434,6 +434,18 @@
       "note": "Doporučená konfigurace: RTX 2070, RX 6600, Intel Core i7-6700, Ryzen 5 1500X"
     },
     {
+      "title": "Citystate Metropolis",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB)",
+      "cpu": "Intel i5-12400 / AMD Ryzen 5 7600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB), Intel i5-12400 / AMD Ryzen 5 7600"
+    },
+    {
       "title": "Horse Racing Manager",
       "tier": "green",
       "tiers": {
@@ -470,16 +482,16 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 Ti, 4 GB / AMD Radeon RX 560, 4 GB, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
-      "title": "Citystate Metropolis",
-      "tier": "orange",
+      "title": "Abyssal Lapidary",
+      "tier": "red",
       "tiers": {
-        "allyx": "orange",
-        "pc": "green"
+        "allyx": "red",
+        "pc": "orange"
       },
-      "gpu": "NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB)",
-      "cpu": "Intel i5-12400 / AMD Ryzen 5 7600",
+      "gpu": "NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB), Intel i5-12400 / AMD Ryzen 5 7600"
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "TROLLHEIM: GNOMES",
@@ -492,18 +504,6 @@
       "cpu": "Intel Core i7-10700K or AMD Ryzen 7 5800X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700, Intel Core i7-10700K or AMD Ryzen 7 5800X"
-    },
-    {
-      "title": "Abyssal Lapidary",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "orange"
-      },
-      "gpu": "NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "LYSSA: Goddess of Rage",
@@ -698,18 +698,6 @@
       "note": "Doporučená konfigurace: Geforce RTX 4060 Ti 8GB, Radeon RX 6700 XT 8GB, Intel Core i5-13600K, AMD Ryzen 7 7700X"
     },
     {
-      "title": "BE@RBRICK HEROES",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "RTX 3060",
-      "cpu": "Intel i7 9th Gen, Ryzen 5 3000 Series",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX 3060, Intel i7 9th Gen, Ryzen 5 3000 Series"
-    },
-    {
       "title": "桜降る代に決闘を〜絢爛競演〜",
       "tier": "green",
       "tiers": {
@@ -720,6 +708,18 @@
       "cpu": "Generic Dual Core Processor",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Recent DirectX 11-capable GPUs (incl. Integrated Graphics), Generic Dual Core Processor"
+    },
+    {
+      "title": "BE@RBRICK HEROES",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "RTX 3060",
+      "cpu": "Intel i7 9th Gen, Ryzen 5 3000 Series",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: RTX 3060, Intel i7 9th Gen, Ryzen 5 3000 Series"
     },
     {
       "title": "The Roast - Coffee Shop Simulator",
@@ -878,16 +878,16 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Aksun",
+      "title": "Oomi’s Nook",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "GeForce GTX 970 (2048 MB) / Radeon R9 Fury (4096 MB)",
-      "cpu": "Intel Core i7-6700K (4*4000) / AMD Ryzen 5 1500X (4*3500)",
+      "gpu": "NVIDIA GeForce GTX 1060 / AMD Radeon RX 580",
+      "cpu": "Intel Core i5-9400 or AMD Ryzen 5 2600",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce GTX 970 (2048 MB) / Radeon R9 Fury (4096 MB), Intel Core i7-6700K (4*4000) / AMD Ryzen 5 1500X (4*3500)"
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580, Intel Core i5-9400 or AMD Ryzen 5 2600"
     }
   ]
 }
