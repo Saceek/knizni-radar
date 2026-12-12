@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T13:11:29.454Z",
+  "updatedAt": "2026-12-12T14:11:17.987Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -374,18 +374,6 @@
       "note": "Doporučená konfigurace: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700, Intel Core i7-10700K or AMD Ryzen 7 5800X"
     },
     {
-      "title": "Wizdom Academy",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GTX 1660 Super / RTX 2060, 6 Go",
-      "cpu": "i5-10400 / Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GTX 1660 Super / RTX 2060, 6 Go, i5-10400 / Ryzen 5 3600"
-    },
-    {
       "title": "Blood of Rome",
       "tier": "green",
       "tiers": {
@@ -396,6 +384,18 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 Ti, 4 GB / AMD Radeon RX 560, 4 GB, Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
+      "title": "Wizdom Academy",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GTX 1660 Super / RTX 2060, 6 Go",
+      "cpu": "i5-10400 / Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GTX 1660 Super / RTX 2060, 6 Go, i5-10400 / Ryzen 5 3600"
     },
     {
       "title": "Horde of Distraction",
@@ -566,16 +566,16 @@
       "note": "Minimální konfigurace: Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11), Intel Core i3-2100 / AMD FX-4100"
     },
     {
-      "title": "Magic Kingdom",
+      "title": "Navigator Project",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "NVIDIA GTX 1060",
-      "cpu": "Intel Core i7-7700 or AMD FX 8320",
+      "gpu": "NVIDIA GTX 1060 6GB",
+      "cpu": "Intel Core i7-10700",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1060, Intel Core i7-7700 or AMD FX 8320"
+      "note": "Doporučená konfigurace: NVIDIA GTX 1060 6GB, Intel Core i7-10700"
     },
     {
       "title": "Orion Blue",
@@ -590,16 +590,16 @@
       "note": "Doporučená konfigurace: OpenGL 3.2+ Compatible, Intel Core i5"
     },
     {
-      "title": "Navigator Project",
+      "title": "Magic Kingdom",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "NVIDIA GTX 1060 6GB",
-      "cpu": "Intel Core i7-10700",
+      "gpu": "NVIDIA GTX 1060",
+      "cpu": "Intel Core i7-7700 or AMD FX 8320",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1060 6GB, Intel Core i7-10700"
+      "note": "Doporučená konfigurace: NVIDIA GTX 1060, Intel Core i7-7700 or AMD FX 8320"
     },
     {
       "title": "MAR: Millions Are Rising",
@@ -734,18 +734,6 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
     },
     {
-      "title": "Corner Cutters",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT",
-      "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
-    },
-    {
       "title": "Oomi’s Nook",
       "tier": "green",
       "tiers": {
@@ -756,6 +744,18 @@
       "cpu": "Intel Core i5-9400 or AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580, Intel Core i5-9400 or AMD Ryzen 5 2600"
+    },
+    {
+      "title": "Corner Cutters",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT",
+      "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
     },
     {
       "title": "Planet No More",
@@ -806,18 +806,6 @@
       "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580 or better, Quad-core 64-bit CPU, 3 GHz"
     },
     {
-      "title": "京门之下",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD Graphics 530 / AMD Radeon Vega 8 or better",
-      "cpu": "Intel Core i5-6500 / AMD Ryzen 3 1200 or better",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Intel HD Graphics 530 / AMD Radeon Vega 8 or better, Intel Core i5-6500 / AMD Ryzen 3 1200 or better"
-    },
-    {
       "title": "DataCenter Tycoon",
       "tier": "red",
       "tiers": {
@@ -828,6 +816,18 @@
       "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM), Intel Core i7-10700 / AMD Ryzen 7 3700X"
+    },
+    {
+      "title": "京门之下",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics 530 / AMD Radeon Vega 8 or better",
+      "cpu": "Intel Core i5-6500 / AMD Ryzen 3 1200 or better",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Intel HD Graphics 530 / AMD Radeon Vega 8 or better, Intel Core i5-6500 / AMD Ryzen 3 1200 or better"
     },
     {
       "title": "Tiny Fortress",
@@ -912,6 +912,162 @@
       "cpu": "Intel Core i3",
       "usedMinimum": true,
       "note": "Minimální konfigurace: GTX750TI, Intel Core i3"
+    },
+    {
+      "title": "SuperReap",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1050 / AMD Radeon RX 560",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 3 1200",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1050 / AMD Radeon RX 560, Intel Core i5-8400 / AMD Ryzen 3 1200"
+    },
+    {
+      "title": "Survivor Town",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 750 Ti / AMD Radeon RX 550 or equivalent",
+      "cpu": "Intel Core i5-6500 / AMD Ryzen 5 1600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 750 Ti / AMD Radeon RX 550 or equivalent, Intel Core i5-6500 / AMD Ryzen 5 1600"
+    },
+    {
+      "title": "Roll for Order: Sort Every Set!",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GTX 1060 or better",
+      "cpu": "Intel Core i5-8400 or better",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GTX 1060 or better, Intel Core i5-8400 or better"
+    },
+    {
+      "title": "重返校园2：首富上学",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "1060 6gb/Rx 580",
+      "cpu": "Intel Core i5 3470 @ 3.2GHZ (4 个 CPU) / AMD X8 FX-8350 @ 4GHZ",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: 1060 6gb/Rx 580, Intel Core i5 3470 @ 3.2GHZ (4 个 CPU) / AMD X8 FX-8350 @ 4GHZ"
+    },
+    {
+      "title": "草莓味儿Strawberry Flavor Sci-Fi",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel® HD Graphics 3000",
+      "cpu": "Intel Core i3 2.00 GHz 或 AMD A10",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Intel® HD Graphics 3000, Intel Core i3 2.00 GHz 或 AMD A10"
+    },
+    {
+      "title": "Barnburners",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT",
+      "cpu": "Intel Core i5-9400F / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT, Intel Core i5-9400F / AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Elements Destiny",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated Graphics Card",
+      "cpu": "Dual Core Processor 2 Ghz",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated Graphics Card, Dual Core Processor 2 Ghz"
+    },
+    {
+      "title": "Steel Wolverines: Modern Armored Combat",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 960 / AMD Radeon RX 560",
+      "cpu": "Intel Core i5-4570 / AMD Ryzen 3 1200",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 960 / AMD Radeon RX 560, Intel Core i5-4570 / AMD Ryzen 3 1200"
+    },
+    {
+      "title": "The Incident at Galley House",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics 510",
+      "cpu": "2.0Ghz Dual Core",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics 510, 2.0Ghz Dual Core"
+    },
+    {
+      "title": "Gurei",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "2GB VRAM / DirectX 10+ support",
+      "cpu": "Dual Core 3.0 GHz+",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: 2GB VRAM / DirectX 10+ support, Dual Core 3.0 GHz+"
+    },
+    {
+      "title": "DIVE or DIE - Children of Rain",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GTX 1050 / RX VEGA-56",
+      "cpu": "Intel Core i5 4690 @ 3.5 GHz | AMD Ryzen 5 1600x @ 3.6 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GTX 1050 / RX VEGA-56, Intel Core i5 4690 @ 3.5 GHz | AMD Ryzen 5 1600x @ 3.6 GHz"
+    },
+    {
+      "title": "Scarlet Deer Inn",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 11-compatible GPU",
+      "cpu": "2 GHz Intel i5 or better",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: DirectX 11-compatible GPU, 2 GHz Intel i5 or better"
+    },
+    {
+      "title": "Kill The Shadow",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 / AMD RX 6600 XT",
+      "cpu": "Intel Core i5-12600K / AMD Ryzen 5 7600X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD RX 6600 XT, Intel Core i5-12600K / AMD Ryzen 5 7600X"
     }
   ]
 }
