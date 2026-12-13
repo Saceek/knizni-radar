@@ -16,6 +16,9 @@ async function fetchPalmknihyMatch(page, title, author) {
   await page.waitForTimeout(PALMKNIHY_WAIT);
   const html = await page.content();
   const $ = cheerio.load(html);
+  // Když stránku zablokuje Anubis (nebo se nenačte), nesmí to vypadat jako „nenalezeno“ -
+  // to by se uložilo natrvalo. Chyba = příští běh to zkusí znovu.
+  if (!/Výsledky vyhledávání/i.test($("title").text())) throw new Error(`katalog se nenačetl (${$("title").text().trim() || "bez titulku"})`);
   // Titul a autora se musí ověřovat zvlášť, ne jako jeden pytel slov - dvě různé knihy s
   // podobným názvem (např. "Tohle nikdo nečekal" vs. "Tak tohle nikdo nečekal") jinak snadno
   // překročí práh shody i s úplně jiným autorem, protože název sám dodá většinu slov.
@@ -41,4 +44,20 @@ async function fetchPalmknihyMatch(page, title, author) {
   return { url: `https://katalog.rokyknih.cz/Record/${best}` };
 }
 
-module.exports = { fetchPalmknihyMatch };
+// Kdy (znovu) ověřit dostupnost: nikdy neověřené hned, „nenalezeno“ znovu po RECHECK_DAYS dnech
+// (knihovna e-knihy průběžně přidává - např. Živé terče přibyly až po prvním ověření).
+const RECHECK_DAYS = 7;
+const todayStr = () => new Date().toISOString().slice(0, 10);
+function needsPalmknihyCheck(item) {
+  if (item.palmknihy === undefined) return true;
+  if (item.palmknihy !== null) return false;
+  if (!item.palmknihyAt) return true;
+  return (Date.parse(todayStr()) - Date.parse(item.palmknihyAt)) / 864e5 >= RECHECK_DAYS;
+}
+// Zapíše výsledek ověření; u „nenalezeno“ si pamatuje datum kvůli pozdějšímu přeověření
+function setPalmknihy(item, match) {
+  item.palmknihy = match;
+  if (match) delete item.palmknihyAt; else item.palmknihyAt = todayStr();
+}
+
+module.exports = { fetchPalmknihyMatch, needsPalmknihyCheck, setPalmknihy };

@@ -10,7 +10,7 @@
 
 const fs = require("fs");
 const path = require("path");
-const { fetchPalmknihyMatch } = require("./lib-palmknihy");
+const { fetchPalmknihyMatch, needsPalmknihyCheck, setPalmknihy } = require("./lib-palmknihy");
 
 const BOOKS_FILE = path.join(__dirname, "books.json");
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36";
@@ -27,7 +27,8 @@ async function main() {
     return;
   }
   const books = data.books || data;
-  const toCheck = books.filter((b) => b.palmknihy === undefined);
+  // přeověření „nenalezeno“ rozložené do víc běhů, ať jeden běh netrvá dlouho
+  const toCheck = books.filter(needsPalmknihyCheck).slice(0, 8);
   if (!toCheck.length) { console.log("[library] vše ověřeno, nic k dělání"); return; }
 
   console.log(`[library] ${toCheck.length} knih k ověření dostupnosti v knihovně (Palmknihy)`);
@@ -39,7 +40,7 @@ async function main() {
   for (const b of toCheck) {
     try {
       const match = await fetchPalmknihyMatch(page, b.title, b.author);
-      b.palmknihy = match;
+      setPalmknihy(b, match);
       changed++;
       console.log(`  → ${b.title}: ${match ? "✓ k dispozici" : "✗ nenalezeno"}`);
     } catch (e) {

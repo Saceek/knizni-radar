@@ -321,7 +321,7 @@ async function fetchPagesFromDatabazeknih(page, link, expectedTitle) {
 
 // Dostupnost e-knihy k půjčení přes Palmknihy v katalogu Městské knihovny Rokycany
 // (katalog.rokyknih.cz - VuFind, chráněný Anubis JS výzvou jako ČSFD, proto Playwright).
-const { fetchPalmknihyMatch } = require("./lib-palmknihy");
+const { fetchPalmknihyMatch, needsPalmknihyCheck, setPalmknihy } = require("./lib-palmknihy");
 
 async function main() {
   console.log("[enrich] start", new Date().toISOString());
@@ -387,7 +387,7 @@ async function main() {
   const toEnrichPages = backlog.filter((item) => (item._category === "book" || !item._category) && (!item.pages || item.pagesSource !== "databazeknih.cz"));
 
   const toEnrichMovies = backlog.filter((item) => item._category === "movie" && item.rating == null);
-  const toEnrichPalmknihy = backlog.filter((item) => (item._category === "book" || !item._category) && item.palmknihy === undefined);
+  const toEnrichPalmknihy = backlog.filter((item) => (item._category === "book" || !item._category) && needsPalmknihyCheck(item));
 
   const needPoster = backlog.some((x) => x._category === "movie" && badPoster(x.poster));
   if (!toEnrich.length && !toEnrichMovies.length && !toEnrichPalmknihy.length && !toEnrichPages.length && !changed && !needPoster) { console.log("[enrich] vše obohaceno, nic k dělání"); return; }
@@ -467,7 +467,7 @@ async function main() {
       for (const item of toEnrichPalmknihy) {
         try {
           const match = await fetchPalmknihyMatch(page, item.title, item.author);
-          item.palmknihy = match;
+          setPalmknihy(item, match);
           changed++;
           console.log(`  → ${item.title}: ${match ? "✓ k dispozici" : "✗ nenalezeno"}`);
         } catch (e) {
