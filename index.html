@@ -165,6 +165,8 @@
   .demo-ribbon,.lib-ribbon{position:absolute;z-index:2;top:9px;left:-32px;transform:rotate(-45deg);font:900 9px var(--sans);padding:3px 34px;letter-spacing:.08em;pointer-events:none}
   .demo-ribbon{background:var(--green);color:#0a2712}
   .lib-ribbon{background:var(--coral);color:#3a1200}
+  .libpop{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 var(--gut);margin:-10px 0 20px}
+  .libpop .tier.on{background:var(--text);color:#111}
   .librk{position:absolute;z-index:2;bottom:8px;right:8px;min-width:26px;height:26px;padding:0 6px;border-radius:7px;background:rgba(0,0,0,.8);color:var(--text);font:800 13px var(--sans);display:grid;place-items:center}
   .lib-pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:rgba(255,138,76,.16);color:var(--coral);white-space:nowrap}
   .vod{font-size:11px;font-weight:600;color:var(--sub)}
@@ -2240,6 +2242,8 @@ function viewPodcasts(){
 // E-knihovna: nově vydané e-knihy, které jde půjčit přes Palmknihy v Městské knihovně Rokycany,
 // seřazené podle hodnocení na databazeknih (data: knihovna-novinky.json)
 const LIB_DAYS = [30, 90, 180, 360];
+// rychlé žánrové filtry nad seznamem (štítek → přesný žánr z databazeknih)
+const LIB_POP = [["Detektivky a krimi","Detektivky, krimi"],["Biografie a memoáry","Biografie a memoáry"],["Osobní rozvoj a styl","Osobní rozvoj a styl"],["Sci-fi","Sci-fi"],["Fantasy","Fantasy"]];
 const LIB_MIN = [[10,"10+ hodnocení"],[3,"3+"],[1,"vše hodnocené"]];
 function libLoad(){
   if(S.libNew!==undefined) return;
@@ -2273,7 +2277,9 @@ function libNewHtml(){
     below:`<div class="qa"><span class="tag">vyšlo ${fmtD(b.date)}</span><span class="tiny">${b.readers} hodn.</span></div>
       <div class="qa"><a class="lib-pill" href="${esc(b.palmknihy)}" target="_blank" rel="noreferrer">${icon("books")} Vypůjčit</a></div>`});
   const upd = S.libNew.updatedAt ? new Date(S.libNew.updatedAt).toLocaleDateString("cs-CZ") : "";
-  return `<section class="shelf"><h3>E-knihy k vypůjčení <small>Městská knihovna Rokycany · Palmknihy · vydané za posledních ${S.libDays||90} dní · ${list.length} z ${per.length} e-knih${upd?` · data ${upd}`:""}</small></h3></section>
+  const gs = S.libGenre||"Vše";
+  const pop = `<div class="libpop"><span class="tiny">Populární:</span>${[["Vše","Vše"],...LIB_POP].map(([l,v])=>`<button class="tier ${gs===v?"on":""}" data-libpop="${esc(v)}">${esc(l)}</button>`).join("")}</div>`;
+  return `${pop}<section class="shelf"><h3>E-knihy k vypůjčení <small>Městská knihovna Rokycany · Palmknihy · vydané za posledních ${S.libDays||90} dní · ${list.length} z ${per.length} e-knih${upd?` · data ${upd}`:""}</small></h3></section>
     ${list.length ? `<div class="pgrid">${list.map(tile).join("")}</div>` : `<div class="empty">V tomhle období nic s dostatkem hodnocení. Zkus delší období nebo méně hodnocení.</div>`}`;
 }
 
@@ -2838,6 +2844,7 @@ document.getElementById("view").onclick=e=>{
   const pre=e.target.dataset.prebk; if(pre){ if(inBacklog(pre,"book")){ askRemove(pre,"book"); return; } const b=(S.coming?.books||[]).find(x=>x.title===pre); if(b){ S.backlog.push({title:b.title, author:b.author||null, cover:b.cover||null, link:null, cat:["Kosmas"], prices:b.price?[{shop:"Kosmas", price:b.price, url:b.url}]:[], _category:"book"}); saveBacklogAndSync(S.backlog); render(); } return; }
   const f=e.target.closest("[data-filter]")?.dataset.filter; if(f){S.filter=f; render(); return;}
   const ld=e.target.closest("[data-libdays]")?.dataset.libdays; if(ld){S.libDays=+ld; render(); return;}
+  const lp=e.target.closest("[data-libpop]")?.dataset.libpop; if(lp){S.libGenre=lp; render(); return;}
   const lm=e.target.closest("[data-libmin]")?.dataset.libmin; if(lm){S.libMin=+lm; render(); return;}
   const bg=e.target.dataset.bgenre; if(bg){S.bookGenre=bg; render(); return;}
   const br=e.target.dataset.brarity; if(br){S.bookRarity=br; render(); return;}
