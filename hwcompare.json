@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:11:52.639Z",
+  "updatedAt": "2026-12-13T20:12:10.110Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -566,6 +566,18 @@
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 Ti, Intel Core i5-4460"
     },
     {
+      "title": "DataCenter Tycoon",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM)",
+      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM), Intel Core i7-10700 / AMD Ryzen 7 3700X"
+    },
+    {
       "title": "Navigator Project",
       "tier": "green",
       "tiers": {
@@ -588,18 +600,6 @@
       "cpu": "Intel Core i3-2100 / AMD FX-4100",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11), Intel Core i3-2100 / AMD FX-4100"
-    },
-    {
-      "title": "DataCenter Tycoon",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM)",
-      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM), Intel Core i7-10700 / AMD Ryzen 7 3700X"
     },
     {
       "title": "Orion Blue",
@@ -686,18 +686,6 @@
       "note": "Doporučená konfigurace: GTX 1660 or RX 5600 X, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
-      "title": "BE@RBRICK HEROES",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "RTX 3060",
-      "cpu": "Intel i7 9th Gen, Ryzen 5 3000 Series",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX 3060, Intel i7 9th Gen, Ryzen 5 3000 Series"
-    },
-    {
       "title": "Oomi’s Nook",
       "tier": "green",
       "tiers": {
@@ -710,30 +698,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580, Intel Core i5-9400 or AMD Ryzen 5 2600"
     },
     {
-      "title": "Going my way?",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT",
-      "cpu": "Intel i7-11700K / AMD Ryzen 7 5800X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel i7-11700K / AMD Ryzen 7 5800X"
-    },
-    {
-      "title": "The Roast - Coffee Shop Simulator",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM)",
-      "cpu": "Intel i7 8700K / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM), Intel i7 8700K / AMD Ryzen 5 3600"
-    },
-    {
       "title": "DeCube",
       "tier": "red",
       "tiers": {
@@ -744,6 +708,42 @@
       "cpu": "Intel i5-13500",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia RTX 4060, Intel i5-13500"
+    },
+    {
+      "title": "BE@RBRICK HEROES",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "RTX 3060",
+      "cpu": "Intel i7 9th Gen, Ryzen 5 3000 Series",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: RTX 3060, Intel i7 9th Gen, Ryzen 5 3000 Series"
+    },
+    {
+      "title": "HITLER BACKROOMS",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 11 GPU or better, 2GB VRAM",
+      "cpu": "Intel or AMD Quad Core or better",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: DirectX 11 GPU or better, 2GB VRAM, Intel or AMD Quad Core or better"
+    },
+    {
+      "title": "Going my way?",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT",
+      "cpu": "Intel i7-11700K / AMD Ryzen 7 5800X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel i7-11700K / AMD Ryzen 7 5800X"
     }
   ]
 }
