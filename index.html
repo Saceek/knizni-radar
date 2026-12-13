@@ -165,6 +165,7 @@
   .demo-ribbon,.lib-ribbon{position:absolute;z-index:2;top:9px;left:-32px;transform:rotate(-45deg);font:900 9px var(--sans);padding:3px 34px;letter-spacing:.08em;pointer-events:none}
   .demo-ribbon{background:var(--green);color:#0a2712}
   .lib-ribbon{background:var(--coral);color:#3a1200}
+  .librk{position:absolute;z-index:2;bottom:8px;right:8px;min-width:26px;height:26px;padding:0 6px;border-radius:7px;background:rgba(0,0,0,.8);color:var(--text);font:800 13px var(--sans);display:grid;place-items:center}
   .lib-pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:rgba(255,138,76,.16);color:var(--coral);white-space:nowrap}
   .vod{font-size:11px;font-weight:600;color:var(--sub)}
   .vod.vod-netflix{color:#ff4b55} .vod.vod-hbo,.vod.vod-max{color:#a77dff} .vod.vod-disney{color:#7aa8ff} .vod.vod-prime{color:#4cd07d} .vod.vod-kino{color:var(--amber)} .vod.vod-apple{color:#c9c9c9} .vod.vod-sledovanitv{color:#ef8a3a} .vod.vod-oneplay{color:#f2e14c} .vod.vod-prima{color:#ff7eb6}
@@ -2236,6 +2237,46 @@ function viewPodcasts(){
   return html;
 }
 
+// E-knihovna: nově vydané e-knihy, které jde půjčit přes Palmknihy v Městské knihovně Rokycany,
+// seřazené podle hodnocení na databazeknih (data: knihovna-novinky.json)
+const LIB_DAYS = [30, 90, 180, 360];
+const LIB_MIN = [[10,"10+ hodnocení"],[3,"3+"],[1,"vše hodnocené"]];
+function libLoad(){
+  if(S.libNew!==undefined) return;
+  S.libNew = null;
+  fetch("knihovna-novinky.json?"+Date.now()).then(r=>r.ok?r.json():null).then(d=>{ S.libNew=d||{books:[]}; render(); }).catch(()=>{ S.libNew={books:[]}; render(); });
+}
+function libInPeriod(){
+  const from = ymd(Date.now()-(S.libDays||90)*864e5), to = todayYmd();
+  return (S.libNew?.books||[]).filter(b=>b.date && b.date>=from && b.date<=to);
+}
+function libGenres(){
+  const c={}; libInPeriod().forEach(b=>(b.genres||[]).forEach(g=>c[g]=(c[g]||0)+1));
+  return Object.keys(c).sort((a,b)=>c[b]-c[a]||a.localeCompare(b,"cs"));
+}
+function libBarHtml(){
+  libLoad();
+  const gl = libGenres(); if(S.libGenre && S.libGenre!=="Vše" && !gl.includes(S.libGenre)) S.libGenre="Vše";
+  return `<div class="seg">${LIB_DAYS.map(d=>`<button class="${(S.libDays||90)===d?"on":""}" data-libdays="${d}">${d} dní</button>`).join("")}</div>
+    ${gl.length?filterSelect("libgenre", S.libGenre||"Vše", gl, `Všechny žánry (${gl.length})`):""}
+    <div class="seg">${LIB_MIN.map(([n,l])=>`<button class="${(S.libMin??10)===n?"on":""}" data-libmin="${n}">${l}</button>`).join("")}</div>`;
+}
+function libNewHtml(){
+  if(!S.libNew) return `<div class="empty">Načítám e-knihy z knihovny…</div>`;
+  const per = libInPeriod();
+  const g = S.libGenre||"Vše", minR = S.libMin??10;
+  const list = per.filter(b=>b.rating!=null && b.readers>=minR && (g==="Vše"||(b.genres||[]).includes(g)))
+    .sort((a,b)=>b.rating-a.rating || b.readers-a.readers);
+  const fmtD = d => { const x=new Date(d+"T00:00:00"); return `${x.getDate()}. ${x.getMonth()+1}.${x.getFullYear()!==new Date().getFullYear()?" "+x.getFullYear():""}`; };
+  const tile = (b,i) => pTile({title:b.title, img:b.cover, rating:b.rating, ratingTitle:"databazeknih.cz", href:b.link,
+    tag:`<span class="librk">${i+1}</span>`, sub:esc(b.author||""), bk:bkBtn("libbk", b.title, inBacklog(b.title,"book")),
+    below:`<div class="qa"><span class="tag">vyšlo ${fmtD(b.date)}</span><span class="tiny">${b.readers} hodn.</span></div>
+      <div class="qa"><a class="lib-pill" href="${esc(b.palmknihy)}" target="_blank" rel="noreferrer">${icon("books")} Vypůjčit</a></div>`});
+  const upd = S.libNew.updatedAt ? new Date(S.libNew.updatedAt).toLocaleDateString("cs-CZ") : "";
+  return `<section class="shelf"><h3>E-knihy k vypůjčení <small>Městská knihovna Rokycany · Palmknihy · vydané za posledních ${S.libDays||90} dní · ${list.length} z ${per.length} e-knih${upd?` · data ${upd}`:""}</small></h3></section>
+    ${list.length ? `<div class="pgrid">${list.map(tile).join("")}</div>` : `<div class="empty">V tomhle období nic s dostatkem hodnocení. Zkus delší období nebo méně hodnocení.</div>`}`;
+}
+
 function viewBooks(){
   const bgenreList = bookGenres();
   if(S.bookGenre!=="Vše" && !bgenreList.includes(S.bookGenre)) S.bookGenre="Vše";
@@ -2248,12 +2289,13 @@ function viewBooks(){
       btns: heroBkBtn("bk", hero.title, inBacklog(hero.title, heroCat)) + (hvp.length?`<button class="b2" data-more="${esc(hero.title)}">${icon("bag")} Ceny v obchodech</button>`:"")}) : `<div class="pagetop"></div>`;
   html += statusNote(S.status, "knihy") + (S.comicsStatus==="demo" ? `<div class="note warn">crew.json se nepodařilo načíst.</div>` : "");
   html += `<div class="fbar">
-    <div class="seg">${["Vše",...filterChips()].map(c=>`<button class="${S.filter===c?"on":""}" data-filter="${esc(c)}">${esc(c==="CREW"?"Komiksy CREW":c)}</button>`).join("")}</div>
-    ${bgenreList.length?filterSelect("bgenre", S.bookGenre, bgenreList, `Všechny žánry (${bgenreList.length})`):""}
+    <div class="seg">${["Vše",...filterChips()].map(c=>`<button class="${S.filter===c?"on":""}" data-filter="${esc(c)}">${esc(c==="CREW"?"Komiksy CREW":c)}</button>`).join("")}<button class="${S.filter==="__lib"?"on":""}" data-filter="__lib">${icon("books")} E-knihovna</button></div>
+    ${S.filter==="__lib" ? libBarHtml() : `${bgenreList.length?filterSelect("bgenre", S.bookGenre, bgenreList, `Všechny žánry (${bgenreList.length})`):""}
     <label class="fsearch">${icon("search")}<input id="q" placeholder="Hledat titul nebo autora…" value="${esc(S.q)}"></label>
     ${tierPills(listFilteredByShopGenre(), S.bookRarity, "data-brarity")}
-    ${sortSelect("sort", S.sort, [["readers","Popularita"],["rating","Hodnocení"],["price","Nejnižší cena"]])}
+    ${sortSelect("sort", S.sort, [["readers","Popularita"],["rating","Hodnocení"],["price","Nejnižší cena"]])}`}
   </div>`;
+  if(S.filter==="__lib") return html + libNewHtml();
   const defaultView = S.filter==="Vše" && S.bookGenre==="Vše" && S.bookRarity==="Vše" && !S.q.trim();
   if(defaultView && items.length){
     const top = bookGenres().filter(g=>g!=="Komiksy" && allListItems().filter(x=>(x.genres||[]).includes(g) && !(x.cat||[]).includes("CREW")).length>=4).slice(0,3);
@@ -2420,6 +2462,7 @@ function render(){
   bind("q","oninput",e=>{S.q=e.target.value; render();});
   bind("sort","onchange",e=>{S.sort=e.target.value; render();});
   bind("bgenre","onchange",e=>{S.bookGenre=e.target.value; render();});
+  bind("libgenre","onchange",e=>{S.libGenre=e.target.value; render();});
   bind("podq","oninput",e=>{S.podQ=e.target.value; podSearch(S.podQ);});
   if(S.view==="backlog"){ mountAddPanel(); }
   if(S.view==="backlog"||S.view==="news"){ mountProgressWidget(); }
@@ -2793,7 +2836,9 @@ document.getElementById("view").onclick=e=>{
   const mcb=e.target.dataset.mcbk; if(mcb){ addFromMetacritic(mcb); return; }
   const cf=e.target.dataset.comingf; if(cf){ S.comingFilter=cf; render(); if(e.target.classList.contains("more")) window.scrollTo(0,0); return; }
   const pre=e.target.dataset.prebk; if(pre){ if(inBacklog(pre,"book")){ askRemove(pre,"book"); return; } const b=(S.coming?.books||[]).find(x=>x.title===pre); if(b){ S.backlog.push({title:b.title, author:b.author||null, cover:b.cover||null, link:null, cat:["Kosmas"], prices:b.price?[{shop:"Kosmas", price:b.price, url:b.url}]:[], _category:"book"}); saveBacklogAndSync(S.backlog); render(); } return; }
-  const f=e.target.dataset.filter; if(f){S.filter=f; render(); return;}
+  const f=e.target.closest("[data-filter]")?.dataset.filter; if(f){S.filter=f; render(); return;}
+  const ld=e.target.closest("[data-libdays]")?.dataset.libdays; if(ld){S.libDays=+ld; render(); return;}
+  const lm=e.target.closest("[data-libmin]")?.dataset.libmin; if(lm){S.libMin=+lm; render(); return;}
   const bg=e.target.dataset.bgenre; if(bg){S.bookGenre=bg; render(); return;}
   const br=e.target.dataset.brarity; if(br){S.bookRarity=br; render(); return;}
   const m=e.target.dataset.more; if(m){S.expanded=S.expanded===m?null:m; render(); return;}
@@ -2804,6 +2849,13 @@ document.getElementById("view").onclick=e=>{
   const mr=e.target.dataset.mrarity; if(mr){S.movieRarity=mr; render(); return;}
   const mbk=e.target.dataset.mbk; if(mbk){toggleMovieBacklog(mbk); return;}
   const gbk=e.target.dataset.gbk; if(gbk){toggleGameBacklog(gbk); return;}
+  // E-knihovna: přidání do Mého seznamu (i s odkazem na výpůjčku), opakovaný klik = odebrat
+  const lbk=e.target.closest("[data-libbk]")?.dataset.libbk; if(lbk){
+    if(inBacklog(lbk,"book")){ askRemove(lbk,"book"); return; }
+    const b=(S.libNew?.books||[]).find(x=>x.title===lbk);
+    if(b){ S.backlog.push({title:b.title, author:b.author||null, rating:b.rating, ratingSource:"databazeknih.cz", readers:b.readers, cover:b.cover, link:b.link,
+      genres:b.genres||[], cat:["E-knihovna"], prices:[], palmknihy:{url:b.palmknihy}, _category:"book"}); saveBacklogAndSync(S.backlog); render(); }
+    return; }
   const nbk=e.target.dataset.newsbk; if(nbk){ if(!inBacklog(nbk,"book")){ const item=(S.news?.items||[]).find(i=>i.title===nbk); if(item){S.backlog.push(normalizeNewsBook(item)); saveBacklogAndSync(S.backlog); render();}} return;}
   const nmbk=e.target.dataset.newsmbk; if(nmbk){ if(!inBacklog(nmbk,"movie")){
     const item=(S.news?.items||[]).find(i=>i.title===nmbk)||(S.coming?.films||[]).find(i=>i.title===nmbk)||(S.coming?.series||[]).find(i=>i.title===nmbk);
