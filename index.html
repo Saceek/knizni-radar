@@ -448,6 +448,26 @@
   .tr .d{font:700 11px var(--sans);color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
   .tr .diary-rm{position:absolute;right:8px;bottom:8px;background:none;border:0;color:var(--mute);cursor:pointer;font-size:16px;padding:4px;border-radius:6px;display:grid;place-items:center}
   .tr .diary-rm:hover{color:var(--red);background:rgba(229,72,77,.12)}
+  .tr .xpb2{position:absolute;top:30px;right:12px;display:flex;gap:3px;color:var(--mute)} .tr .xpb2 .ic{font-size:13px}
+  .tr.crit{box-shadow:inset 0 0 0 1px rgba(255,195,77,.45)} .tr.crit .xp{color:var(--gold)}
+  /* Bonusy (dynamické XP) */
+  .bon{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px;padding:0 var(--gut);margin:0 0 34px}
+  .bon .bx{background:var(--bg2);border-radius:12px;padding:14px 16px;min-width:0;position:relative}
+  .bon .bx h4{margin:0 0 10px;font:700 11px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--sub);display:flex;align-items:center;gap:6px}
+  .bon .bx h4 .ic{font-size:15px;color:var(--bc,var(--amber))}
+  .bon .chl{display:flex;gap:12px;align-items:center}
+  .bon .chl .th{width:52px;height:74px;border-radius:6px;flex:none;background-size:cover;background-position:center;background-color:var(--bg3)}
+  .bon .chl b{display:block;font-size:16px} .bon small{display:block;color:var(--sub);font-size:12.5px;margin-top:3px}
+  .bon .big{font:800 26px var(--serif);color:var(--bc,var(--amber))}
+  .hung{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px}
+  .hung div{display:flex;justify-content:space-between;gap:8px;font-size:13px} .hung b{color:var(--amber)} .hung b.no{color:var(--mute);font-weight:600}
+  .polyc{display:flex;gap:8px;margin:2px 0 6px} .polyc span{width:34px;height:34px;border-radius:9px;display:grid;place-items:center;background:var(--bg3);color:var(--mute);font-size:17px}
+  .polyc span.on{background:rgba(70,196,106,.16);color:var(--green)}
+  .qxp{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 12px 8px;font-size:11.5px;color:var(--sub)}
+  .qxp .xp{font-size:12px} .qxp .chg{color:var(--gold);font-weight:800;font-size:10px;letter-spacing:.08em;text-transform:uppercase;display:inline-flex;align-items:center;gap:3px}
+  .xp.boost{color:var(--gold)}
+  .ach-toast .bl2{font-size:11px;color:var(--sub);margin-top:3px} .ach-toast.crit{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold),0 12px 30px rgba(0,0,0,.6)}
+  @media (max-width:900px){ .bon{grid-template-columns:1fr} }
 
   /* modály */
   .modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);z-index:100;display:flex;align-items:center;justify-content:center;padding:16px}
@@ -609,9 +629,13 @@ let _progressSyncStatus = "off";
 let _progressSyncError = "";
 // Migrace ze staršího jednoho "game" slotu (před rozdělením na platformy) na game_pc -
 // starý slot byl vždy ze Steam backlogu, tedy PC.
+const PROG_START_BACKFILL = {"Osamělý vlk":"2026-11-07", "REPLACED":"2026-08-08", "MOUSE: P.I. For Hire":"2026-08-08", "Shaun White: The Last Run":"2026-12-01", "Gears of War: E-Day":"2026-10-23"};
 function migrateProgress(p){
   if(p && p.game && !p.game_pc){ p.game_pc=p.game; delete p.game; }
   if(p && p.movie && !p.movie_solo){ p.movie_solo=p.movie; delete p.movie; }
+  // startedAt (kvůli bonusu „Prach na questu“) – questy rozjeté před jeho zavedením dostanou
+  // datum dohledané z historie progress.json, ostatní dnešek
+  Object.values(p||{}).forEach(it=>{ if(it && it.title && !it.startedAt) it.startedAt = PROG_START_BACKFILL[it.title] || new Date().toISOString().slice(0,10); });
   return p||{};
 }
 // odebírané podcasty – pole {id, title, author, img, genre, genreId, url}
@@ -820,9 +844,16 @@ function progressSlotHtml(cat){
     <div class="pb"><i style="width:${pct}%"></i></div>
     <div class="cb"><div class="ttl"><b class="clip" title="${esc(item.title)}">${esc(item.title)}</b><small>${fmtNum(item.current)} / ${item.total} ${cfg.unit} · ${pct} %</small></div><span class="pl"><span class="prog-ic-c">${cfg.icon}</span>${PROG_SHORT[cat]}</span></div>
     ${isGame && ptBadge(item.title, item.url) ? `<div class="ptl">${ptBadge(item.title, item.url)}</div>` : ""}
+    ${questXpLine(cat, item)}
     <div class="ctl"><button class="qb ico" data-progdelta="${cat}:-1" title="−${cfg.step} ${cfg.unit}">${icon("minus")}</button><button class="qb go" data-progdelta="${cat}:1" title="+${cfg.step} ${cfg.unit}">${icon("plus")} ${cfg.step} ${cfg.unit}</button><span class="sp"></span>
       <button class="qb ico" data-progedit="${cat}" title="Upravit">${icon("pencil")}</button><button class="qb ico rm" data-progremove="${cat}" title="Zrušit sledování">${icon("x")}</button></div>
   </div>`;
+}
+// Řádek „za dokončení +X XP“ na kartě rozjetého questu, s ikonkami aktivních bonusů
+function questXpLine(slot, item){
+  const r = xpCalc(progCat(slot), {quest:item});
+  const isChl = r.B.some(b=>b.k==="challenge");
+  return `<div class="qxp">${isChl?`<span class="chg">${icon("crown")} Výzva týdne</span>`:""}<span>za dokončení</span><span class="xp${r.B.length?" boost":""}" title="${esc(xpTitle(r))}">+${r.xp} XP</span>${r.B.filter(b=>b.k!=="challenge").map(b=>`<span title="${esc(b.t)}" style="display:inline-flex">${icon(XP_B_IC[b.k])}</span>`).join("")}</div>`;
 }
 function progressWidgetHtml(){
   const order = ["book","comic","movie_solo","movie_duo","game_pc","game_ps5","game_nsw2"];
@@ -858,7 +889,7 @@ function progressFinish(cat){
   render();
   if(item){
     const diaryCat = cat.startsWith("game") ? "game" : cat.startsWith("movie") ? "movie" : cat;
-    showDiaryModal({title:item.title, image:item.image||null, url:item.url||null, sub:item.sub||null, cat:diaryCat});
+    showDiaryModal({title:item.title, image:item.image||null, url:item.url||null, sub:item.sub||null, cat:diaryCat, quest:item});
   }
 }
 // Přímý start questu z karty v Backlogu - obchází ruční hledání, položka se dohledá podle názvu
@@ -923,7 +954,7 @@ function mountProgressWidget(){
     const current=Math.max(0, parseInt(curEl?.value,10)||0);
     const total=cat.startsWith("movie")?100:Math.max(1, parseInt(totEl?.value,10)||1);
     const d=S.progDraft||{};
-    S.progress[cat]={title:d.title, image:d.image||null, url:d.url||null, sub:d.sub||null, current:Math.min(current,total), total};
+    S.progress[cat]={title:d.title, image:d.image||null, url:d.url||null, sub:d.sub||null, current:Math.min(current,total), total, startedAt:(d.title===S.progress[cat]?.title && S.progress[cat]?.startedAt) || d.startedAt || todayYmd()};
     S.progSetting=null; S.progDraft=null;
     saveProgressAndSync(S.progress);
     render();
@@ -955,21 +986,46 @@ function diaryFallback(e){
   if(e._category==="game"){ const x=(S.games||[]).find(v=>v.name===e.title); if(x) return {image:x.image||null, url:x.url||null}; }
   return {image:null, url:null};
 }
+// Panel „Bonusy“ v Síni trofejí: výzva týdne, šťastný den + hladové kategorie, polyhistor
+function bonusPanelHtml(){
+  const ch = weeklyChallenge();
+  const lc = luckyCat();
+  const endD = ch ? new Date(ch.end+"T12:00:00") : null;
+  const daysLeft = ch ? dayDiff(todayYmd(), ch.end) : 0;
+  const chBody = !ch ? `<small>Rozjeď nějaký quest v Pokračovat – každé pondělí se z rozjetých losuje výzva (starší quest = větší šance).</small>`
+    : ch.done ? `<div class="chl">${ch.image?`<div class="th" style="background-image:url('${esc(ch.image)}')"></div>`:""}<div><b>${esc(ch.title)}</b><small style="color:var(--green)">${icon("check")} Splněno! Další výzva v pondělí.</small></div></div>`
+    : (()=>{ const it=S.progress[ch.slot]; const r=xpCalc(ch.cat,{quest:it}); const pct=it.total?Math.round(it.current/it.total*100):0;
+        return `<div class="chl">${ch.image?`<div class="th" style="background-image:url('${esc(ch.image)}')"></div>`:""}<div style="min-width:0"><b class="clip">${esc(ch.title)}</b>
+          <small>${pct} % hotovo · do neděle ${endD.getDate()}. ${endD.getMonth()+1}. (${daysLeft===0?"dnes poslední den":daysLeft===1?"zbývá 1 den":daysLeft<5?`zbývají ${daysLeft} dny`:`zbývá ${daysLeft} dní`})</small>
+          <div class="big" style="margin-top:4px" title="${esc(xpTitle(r))}">+${r.xp} XP</div></div></div>`; })();
+  const hung = XP_CATS.map(c=>{ const m=hungerMult(c), l=lastWin(c);
+    return `<div title="${l?`Poslední úspěch ${dayDiff(l)} dní zpět`:"Zatím žádný úspěch"}"><span>${XP_CAT_LBL[c]}${c===lc?` <span style="color:var(--gold)">${icon("sparkle")}</span>`:""}</span><b class="${m>1?"":"no"}">${m>1?"×"+fmtX(m):"–"}</b></div>`; }).join("");
+  const p = polyState(); const pDays = p.claimed ? 30-dayDiff(p.claimed) : 0;
+  return `<div class="bon">
+    <div class="bx" style="--bc:var(--gold)"><h4>${icon("crown")} Výzva týdne · ×1,5</h4>${chBody}</div>
+    <div class="bx"><h4>${icon("fire")} Hladové kategorie</h4><div class="hung">${hung}</div>
+      <small style="margin-top:8px">${icon("sparkle")} Šťastný den: dnes <b style="color:var(--gold)">${XP_CAT_LBL[lc]} ×1,5</b> · rozjeté questy +10 XP za týden ${icon("clock")} · kritický zásah 1 : 8 ${icon("bolt")}</small></div>
+    <div class="bx" style="--bc:var(--green)"><h4>${icon("star")} Polyhistor · +200 XP</h4>
+      <div class="polyc">${XP_CATS.map(c=>`<span class="${p.have.has(c)?"on":""}" title="${XP_CAT_LBL[c]}">${icon(XP_CAT_IC[c])}</span>`).join("")}</div>
+      <small>${p.claimed?`Získáno ${new Date(p.claimed+"T12:00:00").getDate()}. ${new Date(p.claimed+"T12:00:00").getMonth()+1}. – znovu za ${pDays} dní`:`Všechny 4 kategorie během 30 dní · máš ${XP_CATS.filter(c=>p.have.has(c)).length} / 4`}</small></div>
+  </div>`;
+}
 function diaryViewHtml(){
   const sorted = [...S.diary].sort((a,b)=> b.date.localeCompare(a.date));
   const n = S.diary.length;
   const cnt = cat => S.diary.filter(e=>e._category===cat).length;
-  const totalXp = diaryTotalXP(), lvl = Math.floor(totalXp/500)+1, curXp = totalXp%500;
-  const pct = Math.round(curXp/500*100);
+  const {lvl, cur:curXp, need} = levelInfo(diaryTotalXP());
+  const pct = Math.round(curXp/need*100);
   let html = `<div class="prof">
     <div class="ring" style="background:conic-gradient(var(--amber) 0 ${pct}%,rgba(255,255,255,.08) 0)"><div><div><small>LEVEL</small><b>${lvl}</b></div></div></div>
-    <div><h1>Síň trofejí</h1><p>${curXp} / 500 XP · ještě ${500-curXp} XP do levelu ${lvl+1} · ${n} splněn${n===1?"á mise":(n>=2&&n<=4?"é mise":"ých misí")}</p>
+    <div><h1>Síň trofejí</h1><p>${curXp} / ${need} XP · ještě ${need-curXp} XP do levelu ${lvl+1} · ${n} splněn${n===1?"á mise":(n>=2&&n<=4?"é mise":"ých misí")}</p>
       <button class="b1" id="diary-add-btn">${icon("plus")} Zapsat misi</button></div>
     <div class="medals">
       <div class="medal" style="--mc:var(--green)">${icon("game")}<b>${cnt("game")}</b><small>hry</small></div>
       <div class="medal" style="--mc:var(--violet)">${icon("books")}<b>${cnt("book")+cnt("comic")}</b><small>knihy a komiksy</small></div>
       <div class="medal" style="--mc:var(--blue)">${icon("film")}<b>${cnt("movie")}</b><small>filmy a seriály</small></div>
     </div></div>`;
+  html += bonusPanelHtml();
   if(!sorted.length) return html + `<div class="empty">Síň trofejí je zatím prázdná. Zapiš první splněnou misi.</div>`;
 
   const groups = [];
@@ -991,10 +1047,10 @@ function diaryViewHtml(){
     const idx = S.diary.indexOf(e);
     const d = new Date(e.date+"T00:00:00");
     const sub = (e._category==="book"||e._category==="comic") ? esc(e.author||"") : e.year ? esc(e.year) : "";
-    return `<div class="tr"><div class="th" style="${e.image?`background-image:url('${esc(e.image)}')`:`background:${grad(e.title)}`}"></div>
+    const eb=e.xpB||[]; return `<div class="tr${eb.some(b=>b.k==="crit")?" crit":""}"><div class="th" style="${e.image?`background-image:url('${esc(e.image)}')`:`background:${grad(e.title)}`}"></div>
       <div class="tb"><span class="d">${d.getDate()}. ${d.getMonth()+1}. · ${CAT[e._category]||""}</span>
         <b>${e.url?`<a href="${esc(e.url)}" target="_blank" rel="noreferrer">${esc(e.title)}</a>`:esc(e.title)}</b>${sub?`<small>${sub}</small>`:""}${e.note?`<q>${esc(e.note)}</q>`:""}</div>
-      <span class="xp">+${entryXP(e)} XP</span>
+      <span class="xp" title="${esc(eb.length?[`Základ ${XP_VALUES[e._category]||50} XP`,...eb.map(b=>b.t)].join(" · "):"Základ")}">+${entryXP(e)} XP</span>${eb.length?`<span class="xpb2">${eb.map(b=>`<span title="${esc(b.t)}" style="display:inline-flex">${icon(XP_B_IC[b.k]||"star")}</span>`).join("")}</span>`:""}
       <button class="diary-rm" data-diary-rm="${idx}" title="Odebrat ze Síně trofejí">${icon("trash")}</button></div>`;
   }).join("")}</div></section>`).join("")}</div>`;
   return html;
@@ -1102,12 +1158,18 @@ function mountDiaryModal(div){
       date:S.diaryDate,
       note:(S.diaryNote||"").trim()||null,
     };
+    // XP se počítá ještě před přidáním záznamu (hladová kategorie = čas od posledního úspěchu)
+    const quest = (sel?.quest && sel.quest.title===entry.title) ? sel.quest
+      : Object.entries(S.progress).find(([k,p])=>p && PROG_CFG[k] && p.title===entry.title && progCat(k)===entry._category)?.[1] || null;
+    const xr = xpCalc(entry._category, {quest, date:entry.date, roll:true});
+    entry.xp = xr.xp;
+    if(xr.B.length) entry.xpB = xr.B;
     S.diary.push(entry);
     saveDiaryAndSync(S.diary);
     if(inBacklog(entry.title,entry._category)) removeBacklog(entry.title,entry._category);
     div.remove();
     render();
-    achToast(entry.title, entryXP(entry));
+    achToast(entry.title, entry.xp, entry.xpB||[]);
   };
 }
 function refreshDiaryModal(div){ div.innerHTML=diaryModalHtml(); mountDiaryModal(div); }
@@ -1206,14 +1268,89 @@ const rarity = r => r==null?null: r>=95?"leg": r>=85?"epic": r>=75?"rare": null;
 // Řazení napříč celým webem: Legendární → Epický → Vzácný → Common vždy jako primární
 // kritérium, zvolený sort (hodnocení/cena/popularita...) rozhoduje jen uvnitř skupiny.
 const rarityRank = r => {const k=rarity(r); return k==="leg"?4:k==="epic"?3:k==="rare"?2:1;};
-// XP za dokončené mise v Deníku; level = 500 XP
+/* ================== XP za dokončené mise (level 1→2 = 500 XP, každý další o 100 XP víc) ==================
+ * Základ podle kategorie + dynamické bonusy, které tlačí k dokončování:
+ *  - Hladová kategorie: +10 % za každý další celý týden bez úspěchu v kategorii (max ×2)
+ *  - Prach na questu: rozjetý quest +10 XP za každý týden od startu (max +150)
+ *  - Výzva týdne: jeden rozjetý quest na týden ×1,5 (los váženě podle stáří questu)
+ *  - Šťastný den: každý den jedna (náhodná) kategorie ×1,5
+ *  - Polyhistor: všechny 4 kategorie během 30 dní → jednorázově +200 XP
+ *  - Kritický zásah: při zápisu šance 1 : 8 na dvojnásobek
+ * Skutečně získané XP se při zápisu zafixuje do záznamu (e.xp, e.xpB) – historie ani
+ * level se tak se změnou bonusů zpětně nepřepočítávají. Starší záznamy mají základ.
+ */
 const XP_VALUES = {game:120, book:80, movie:50, comic:60};
-const entryXP = e => XP_VALUES[e._category]||50;
+const XP_CATS = ["book","comic","movie","game"];
+const XP_CAT_LBL = {book:"Knihy", comic:"Komiksy", movie:"Filmy", game:"Hry"};
+const XP_CAT_IC = {book:"book", comic:"comic", movie:"film", game:"game"};
+const XP_B_IC = {hunger:"fire", dust:"clock", challenge:"crown", lucky:"sparkle", poly:"star", crit:"bolt"};
+const entryXP = e => e.xp ?? (XP_VALUES[e._category]||50);
 const diaryTotalXP = () => S.diary.reduce((s,e)=>s+entryXP(e),0);
-function achToast(title,xp){
-  const d=document.createElement("div"); d.className="ach-toast";
-  d.innerHTML=`<span style="font-size:22px;color:var(--amber);display:inline-flex">${icon("trophy")}</span><div><div style="font-family:var(--mono);font-size:9px;color:var(--emerald);font-weight:700;letter-spacing:.1em">MISE SPLNĚNA · +${xp} XP</div><div style="font-size:12px;font-weight:700">${esc(title)}</div></div>`;
-  document.body.appendChild(d); setTimeout(()=>d.remove(),4600);
+// level N → N+1 stojí 500 + 100·(N−1) XP (500, 600, 700…)
+function levelInfo(total){
+  let lvl=1, need=500, rest=total;
+  while(rest>=need){ rest-=need; lvl++; need+=100; }
+  return {lvl, cur:rest, need};
+}
+const ymd = t => { const x=new Date(t); return `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,"0")}-${String(x.getDate()).padStart(2,"0")}`; };
+const todayYmd = () => ymd(Date.now());
+const dayDiff = (from, to=todayYmd()) => Math.max(0, Math.round((Date.parse(to)-Date.parse(from))/864e5));
+const fmtX = n => (Math.round(n*10)/10).toString().replace(".",",");
+const seedRand = s => { let h=2166136261; for(const c of String(s)){ h^=c.charCodeAt(0); h=Math.imul(h,16777619); } h^=h>>>13; h=Math.imul(h,1274126177); return ((h^(h>>>16))>>>0)/4294967296; };
+const progCat = slot => slot.startsWith("game")?"game":slot.startsWith("movie")?"movie":slot;
+const weekStart = (t=Date.now()) => { const x=new Date(t); x.setHours(12,0,0,0); x.setDate(x.getDate()-((x.getDay()+6)%7)); return ymd(x); };
+const lastWin = cat => S.diary.filter(e=>e._category===cat).map(e=>e.date).sort().pop()||null;
+function hungerMult(cat){ const l=lastWin(cat); const w=l?Math.floor(dayDiff(l)/7):10; return Math.min(2, 1+0.1*Math.max(0,w-1)); }
+const dustXP = q => q?.startedAt ? Math.min(150, 10*Math.floor(dayDiff(q.startedAt)/7)) : 0;
+const luckyCat = (day=todayYmd()) => XP_CATS[Math.floor(seedRand("lucky"+day)*4)];
+function weeklyChallenge(){
+  const wk = weekStart();
+  const end = ymd(Date.parse(wk+"T12:00:00")+6*864e5);
+  const done = S.diary.find(e=>e.date>=wk && (e.xpB||[]).some(b=>b.k==="challenge"));
+  if(done) return {week:wk, end, title:done.title, image:done.image, cat:done._category, done:true};
+  const slots = Object.keys(PROG_CFG).filter(k=>S.progress[k]?.title).sort();
+  if(!slots.length) return null;
+  // váha = 1 + počet celých týdnů od startu questu k pondělí (los je tak celý týden stejný)
+  const w = slots.map(k=>{ const s=S.progress[k].startedAt; return 1 + (s ? Math.floor(Math.max(0,Date.parse(wk)-Date.parse(s))/864e5/7) : 0); });
+  let r = seedRand("chl"+wk) * w.reduce((a,b)=>a+b,0);
+  let i = w.findIndex(x=>(r-=x)<0); if(i<0) i=slots.length-1;
+  const it = S.progress[slots[i]];
+  return {week:wk, end, slot:slots[i], title:it.title, image:it.image, cat:progCat(slots[i]), done:false};
+}
+function polyState(date=todayYmd()){
+  const from = ymd(Date.parse(date+"T12:00:00")-29*864e5);
+  const rec = S.diary.filter(e=>e.date>=from && e.date<=date);
+  const claimedE = rec.find(e=>(e.xpB||[]).some(b=>b.k==="poly"));
+  return {have:new Set(rec.map(e=>e._category)), claimed:claimedE?claimedE.date:null};
+}
+// quest = rozjetá položka z Aktivních questů (kvůli prachu a výzvě), roll = skutečný zápis (polyhistor, kritický zásah)
+function xpCalc(cat, {quest=null, date=todayYmd(), roll=false}={}){
+  const base = XP_VALUES[cat]||50, B=[];
+  let mult = 1;
+  const h = hungerMult(cat);
+  if(h>1){ mult*=h; B.push({k:"hunger", t:`Hladová kategorie ×${fmtX(h)}`}); }
+  if(luckyCat(date)===cat){ mult*=1.5; B.push({k:"lucky", t:"Šťastný den ×1,5"}); }
+  const ch = weeklyChallenge();
+  if(quest && ch && !ch.done && ch.title===quest.title && date>=ch.week){ mult*=1.5; B.push({k:"challenge", t:"Výzva týdne ×1,5"}); }
+  // kritický zásah zdvojí násobenou část (ne prach a polyhistor, ať to neulítne)
+  if(roll && Math.random()<1/8){ mult*=2; B.push({k:"crit", t:"Kritický zásah ×2"}); }
+  let xp = Math.round(base*mult);
+  const d = dustXP(quest);
+  if(d){ xp+=d; B.push({k:"dust", t:`Prach na questu +${d}`}); }
+  if(roll){
+    const p = polyState(date); p.have.add(cat);
+    if(!p.claimed && XP_CATS.every(c=>p.have.has(c))){ xp+=200; B.push({k:"poly", t:"Polyhistor +200"}); }
+  }
+  return {xp, base, B};
+}
+const xpTitle = r => [`Základ ${r.base} XP`, ...r.B.map(b=>b.t)].join(" · ");
+const xpTag = (cat, quest) => { const r=xpCalc(cat,{quest}); return `<span class="xp${r.B.length?" boost":""}" title="${esc(xpTitle(r))}">+${r.xp} XP</span>`; };
+function achToast(title, xp, B=[]){
+  const crit = B.some(b=>b.k==="crit");
+  const d=document.createElement("div"); d.className="ach-toast"+(crit?" crit":"");
+  d.innerHTML=`<span style="font-size:22px;color:var(--${crit?"gold":"amber"});display:inline-flex">${icon(crit?"bolt":"trophy")}</span><div><div style="font-family:var(--mono);font-size:9px;color:var(--${crit?"gold":"emerald"});font-weight:700;letter-spacing:.1em">${crit?"KRITICKÝ ZÁSAH":"MISE SPLNĚNA"} · +${xp} XP</div><div style="font-size:12px;font-weight:700">${esc(title)}</div>${B.length?`<div class="bl2">${B.map(b=>esc(b.t)).join(" · ")}</div>`:""}</div>`;
+  if(B.length) d.style.animationDuration="6.5s";
+  document.body.appendChild(d); setTimeout(()=>d.remove(), B.length?6600:4600);
 }
 // Brandová barva VOD platformy → CSS třída (sdílené všemi kartami/dlaždicemi)
 const vodClass = v => {const k=(v||"").toLowerCase().replace(/[^a-z]/g,''); return k.includes('netflix')?'vod-netflix':k.includes('disney')?'vod-disney':k.includes('prime')?'vod-prime':k.includes('sledovani')?'vod-sledovanitv':k.includes('oneplay')?'vod-oneplay':k.includes('prima')?'vod-prima':k.includes('hbo')||k==='max'?'vod-hbo':k.includes('apple')?'vod-apple':k==='kino'?'vod-kino':'';};
@@ -1752,7 +1889,6 @@ function bookModalHtml(b){
 }
 
 /* ---- Můj seznam: dlaždice s akcemi ---- */
-const xpTag = n => `<span class="xp" title="XP za dokončení">+${n} XP</span>`;
 const rmBtn = (title, cat) => `<button class="qb rm ico" data-rm="${esc(title)}" data-rmcat="${cat}" title="Odebrat z Mého seznamu">${icon("x")}</button>`;
 function startBtn(cat, title){
   return questStartOrActive(cat, title) || `<button class="qb go" data-qscat="${cat}" data-qstitle="${esc(title)}">${icon("play")} Začít</button>`;
@@ -1761,22 +1897,22 @@ function backlogBookTile(b){
   const vp=vPrices(b); const min=vp.length?Math.min(...vp.map(p=>p.price)):null;
   return pTile({title:b.title, img:b.cover, pending:(b.title||"")+" "+(b.author||""), rating:b.rating, href:b.link, ribbon:libraryRibbon(b),
     sub:`${esc(b.author||"")}${b.pages?` · ${b.pages} str.`:""}`,
-    below:`<div class="qa">${startBtn("book", b.title)}<button class="qb ico" data-setcatval="comic" data-setcattitle="${esc(b.title)}" title="Přeřadit do komiksů">${icon("comic")}</button>${rmBtn(b.title,"book")}${xpTag(80)}</div>
+    below:`<div class="qa">${startBtn("book", b.title)}<button class="qb ico" data-setcatval="comic" data-setcattitle="${esc(b.title)}" title="Přeřadit do komiksů">${icon("comic")}</button>${rmBtn(b.title,"book")}${xpTag("book")}</div>
       ${min!=null||b.palmknihy?`<div class="qa">${min!=null?`<button class="lnk" data-more="${esc(b.title)}">od ${min} Kč ›</button>`:""}${libraryPill(b)}</div>`:""}`});
 }
 function backlogComicTile(c){
   const price = c.discount ? `<span class="disc">-${c.discount}%</span> ${esc(c.price||"")} Kč` : c.price ? `${esc(c.price)} Kč` : "";
   return pTile({title:c.title, img:c.cover, rating:c.rating, href:c.link||c.url, sub:[esc(c.author||""), price].filter(Boolean).join(" · "),
-    below:`<div class="qa">${startBtn("comic", c.title)}<button class="qb ico" data-setcatval="book" data-setcattitle="${esc(c.title)}" title="Přeřadit do knih">${icon("book")}</button>${rmBtn(c.title,"comic")}${xpTag(60)}</div>`});
+    below:`<div class="qa">${startBtn("comic", c.title)}<button class="qb ico" data-setcatval="book" data-setcattitle="${esc(c.title)}" title="Přeřadit do knih">${icon("book")}</button>${rmBtn(c.title,"comic")}${xpTag("comic")}</div>`});
 }
 function backlogMovieTile(m){
   return pTile({title:m.title, img:badImg(m.poster)?null:m.poster, rating:m.rating, ratingTitle:"ČSFD", href:m.url,
     sub:`${m.type==="seriál"?"Seriál":"Film"}${(m.vod||[])[0]?` · <span class="vod ${vodClass(m.vod[0])}">${esc(m.vod[0])}</span>`:m.year?` · ${esc(m.year)}`:""}`,
-    below:`<div class="qa">${questPlatBtn("movie_solo",m.title,icon("film"),"Začít sám")}${questPlatBtn("movie_duo",m.title,icon("heart"),"Začít s manželkou")}${rmBtn(m.title,"movie")}${xpTag(50)}</div>`});
+    below:`<div class="qa">${questPlatBtn("movie_solo",m.title,icon("film"),"Začít sám")}${questPlatBtn("movie_duo",m.title,icon("heart"),"Začít s manželkou")}${rmBtn(m.title,"movie")}${xpTag("movie")}</div>`});
 }
 function backlogGameTile(g){
   const pt = ptBadge(g.title, g.url);
-  return wTile(g, {below:`${pt?`<div class="ptl" style="padding:2px 0 4px">${pt}</div>`:""}<div class="qa">${questPlatBtn("game_pc",g.title,icon("monitor"),"Začít na PC")}${questPlatBtn("game_ps5",g.title,icon("game"),"Začít na PS5")}${questPlatBtn("game_nsw2",g.title,icon("joystick"),"Začít na Switch 2")}${rmBtn(g.title,"game")}${xpTag(120)}</div>`});
+  return wTile(g, {below:`${pt?`<div class="ptl" style="padding:2px 0 4px">${pt}</div>`:""}<div class="qa">${questPlatBtn("game_pc",g.title,icon("monitor"),"Začít na PC")}${questPlatBtn("game_ps5",g.title,icon("game"),"Začít na PS5")}${questPlatBtn("game_nsw2",g.title,icon("joystick"),"Začít na Switch 2")}${rmBtn(g.title,"game")}${xpTag("game")}</div>`});
 }
 
 /* ---- jednotlivé stránky ---- */
@@ -2206,7 +2342,7 @@ function viewMetacritic(){
 function viewBacklog(){
   const byRarity=(a,b)=>rarityRank(b.rating)-rarityRank(a.rating) || (b.rating??-1)-(a.rating??-1);
   const books=backlogByCategory("book").sort(byRarity), comics=backlogByCategory("comic").sort(byRarity), movies=backlogByCategory("movie").sort(byRarity), games=backlogByCategory("game").sort(byRarity);
-  const questXP = books.length*80 + comics.length*60 + movies.length*50 + games.length*120;
+  const questXP = books.length*xpCalc("book").xp + comics.length*xpCalc("comic").xp + movies.length*xpCalc("movie").xp + games.length*xpCalc("game").xp;
   const hours = Math.round(games.reduce((s,g)=>s+(hltbFor(g.title)?.hours||0),0));
   const activeN = Object.values(S.progress).filter(Boolean).length;
   let html = `<div class="pagetop"></div><div class="pagehead"><h1>Můj seznam</h1><p>${S.backlog.length} questů čeká · <b>+${questXP} XP</b> k zisku</p></div>`;
@@ -2229,13 +2365,13 @@ function viewBacklog(){
 }
 
 function render(){
-  const xp=diaryTotalXP(), lvl=Math.floor(xp/500)+1, cur=xp%500;
+  const {lvl, cur, need} = levelInfo(diaryTotalXP());
   const NAV=[["news","Novinky","bolt","Novinky"],["movies","Filmy a seriály","film","Filmy"],["steam","Hry","game","Hry"],["list","Knihy","books","Knihy"],["podcasts","Podcasty","headphones","Podcasty"],["metacritic","Metacritic","crown","Metacritic"],["coming","Očekávané","calendar","Brzy"],["backlog","Můj seznam","sword","Seznam"]];
   document.getElementById("nav").innerHTML = NAV.map(([v,t,ic,short])=>`<button class="tab ${S.view===v?'on':''}" data-view="${v}" title="${t}">${icon(ic)}<span class="lb">${t}</span><span class="lbs">${short}</span>${v==="backlog"&&S.backlog.length?`<span class="cnt">${S.backlog.length}</span>`:""}</button>`).join("");
   const diaryBtnEl=document.getElementById("diary-btn");
   if(diaryBtnEl){
     diaryBtnEl.classList.toggle("on", S.view==="diary");
-    diaryBtnEl.innerHTML=`<b>L${lvl}</b><span><small>${cur} / 500 XP</small><span class="xpb"><i style="width:${Math.max(3,Math.round(cur/500*100))}%"></i></span></span>`;
+    diaryBtnEl.innerHTML=`<b>L${lvl}</b><span><small>${cur} / ${need} XP</small><span class="xpb"><i style="width:${Math.max(3,Math.round(cur/need*100))}%"></i></span></span>`;
     diaryBtnEl.title=`${greeting()}, Sáčku · Síň trofejí`;
   }
   const allSyncStatuses=[_syncStatus,_diarySyncStatus,_progressSyncStatus,_podSyncStatus];
