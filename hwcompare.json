@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T17:11:43.346Z",
+  "updatedAt": "2026-12-13T17:38:23.189Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -254,18 +254,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Cinema Simulator 2027",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1060 / AMD RX 480",
-      "cpu": "i5 7600K / Ryzen 5 2600x",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1060 / AMD RX 480, i5 7600K / Ryzen 5 2600x"
-    },
-    {
       "title": "Jibbers",
       "tier": "green",
       "tiers": {
@@ -276,6 +264,18 @@
       "cpu": "Ryzen 5 / Intel i5",
       "usedMinimum": true,
       "note": "Minimální konfigurace: GTX 970, Ryzen 5 / Intel i5"
+    },
+    {
+      "title": "Cinema Simulator 2027",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1060 / AMD RX 480",
+      "cpu": "i5 7600K / Ryzen 5 2600x",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1060 / AMD RX 480, i5 7600K / Ryzen 5 2600x"
     },
     {
       "title": "Jeffrey Eggstein",
@@ -638,6 +638,18 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1060, Intel Core i7-7700 or AMD FX 8320"
     },
     {
+      "title": "Quickdrive",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 1060 / Radeon RX 580 or better",
+      "cpu": "Quad-core 64-bit CPU, 3 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580 or better, Quad-core 64-bit CPU, 3 GHz"
+    },
+    {
       "title": "Dinghai: The Ocean Pillar",
       "tier": "red",
       "tiers": {
@@ -660,18 +672,6 @@
       "cpu": "Intel i5 (2.0+ GHz) or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Integrated graphics with OpenGL 3.3 support, Intel i5 (2.0+ GHz) or equivalent"
-    },
-    {
-      "title": "Quickdrive",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 1060 / Radeon RX 580 or better",
-      "cpu": "Quad-core 64-bit CPU, 3 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580 or better, Quad-core 64-bit CPU, 3 GHz"
     },
     {
       "title": "The Regreening",
@@ -780,6 +780,66 @@
       "cpu": "Intel Core i7-8700 · AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 · AMD RX 5700 (6 GB), Intel Core i7-8700 · AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Corner Cutters",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT",
+      "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
+    },
+    {
+      "title": "Planet No More",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics",
+      "cpu": "Intel Celeron",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics, Intel Celeron"
+    },
+    {
+      "title": "RIP ME!",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550)",
+      "cpu": "Quad-core 2.5 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550), Quad-core 2.5 GHz"
+    },
+    {
+      "title": "AMEN: The Quiet Exodus",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated Graphics",
+      "cpu": "2.6 Ghz Quad Core",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated Graphics, 2.6 Ghz Quad Core"
+    },
+    {
+      "title": "Idle Pixel Battle",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "AMD Radeon Vega 8",
+      "cpu": "Intel i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: AMD Radeon Vega 8, Intel i5"
     }
   ]
 }
