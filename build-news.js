@@ -115,6 +115,22 @@ function diffGamePass(current, previous, steamGames) {
   });
 }
 
+// Playdate: nové hry podle firstSeen z build-playdate.js (Catalog neuvádí datum vydání, radar si
+// pamatuje, kdy hru poprvé uviděl). Z itch.io jen placené – zdarma her tam přibývá moc.
+function diffPlaydate(pd) {
+  const today = new Date().toISOString().slice(0, 10);
+  return (pd?.games || []).filter((g) => g.firstSeen === today && (g.src === "catalog" || !g.free)).map((g) => ({
+    type: "game",
+    title: g.title,
+    image: g.img,
+    url: g.url,
+    price: g.price || null,
+    tags: g.genres || [],
+    dev: g.dev || null,
+    playdate: true,
+  }));
+}
+
 function diffMovies(current, previous) {
   const cur = (current?.movies || current || []);
   const prevUrls = new Set((previous?.movies || previous || []).map((m) => m.url));
@@ -145,13 +161,15 @@ function main() {
   const prevMovies = loadJson("previous-movies.json");
   const gamepass = loadJson("gamepass.json");
   const prevGamepass = loadJson("previous-gamepass.json");
+  const playdate = loadJson("playdate.json");
 
   const newBooksRaw = books ? diffBooks(books, prevBooks) : [];
   const newComicsRaw = comics ? diffComics(comics, prevComics) : [];
   const newGamesRaw = games ? diffGames(games, prevGames) : [];
   const newMoviesRaw = movies ? diffMovies(movies, prevMovies) : [];
   const newGamePassRaw = gamepass ? diffGamePass(gamepass, prevGamepass, games?.games) : [];
-  const todaysItemsRaw = [...newBooksRaw, ...newComicsRaw, ...newMoviesRaw, ...newGamesRaw, ...newGamePassRaw];
+  const newPlaydateRaw = diffPlaydate(playdate);
+  const todaysItemsRaw = [...newBooksRaw, ...newComicsRaw, ...newMoviesRaw, ...newGamesRaw, ...newGamePassRaw, ...newPlaydateRaw];
 
   // Trvalá paměť "tohle už jsme jednou v Novinkách ukázali" - odděleně od 3denní rolling
   // historie, protože jinak titul, co na den vypadne z žebříčku/seznamu a pak se vrátí
@@ -174,6 +192,7 @@ function main() {
   const newGames = newGamesRaw.filter((i) => todaysItems.includes(i));
   const newMovies = newMoviesRaw.filter((i) => todaysItems.includes(i));
   const newGamePass = newGamePassRaw.filter((i) => todaysItems.includes(i));
+  const newPlaydate = newPlaydateRaw.filter((i) => todaysItems.includes(i));
   const skipped = todaysItemsRaw.length - todaysItems.length;
 
   // Load rolling history, append today's genuinely-new items, prune entries older than RETAIN_DAYS
@@ -218,7 +237,7 @@ function main() {
   fs.writeFileSync(OUT, JSON.stringify(news, null, 2));
   fs.writeFileSync(HISTORY, JSON.stringify(history, null, 2));
   fs.writeFileSync(SEEN, JSON.stringify(seen, null, 2));
-  console.log(`[news] dnes nově: ${newBooks.length} knih, ${newComics.length} komiksů, ${newMovies.length} filmů/seriálů, ${newGames.length} her, ${newGamePass.length} přírůstků do Game Passu (${skipped} přeskočeno - už dřív viděno) | celkem v okně ${RETAIN_DAYS} dnů: ${itemsWithAge.length} → news.json`);
+  console.log(`[news] dnes nově: ${newBooks.length} knih, ${newComics.length} komiksů, ${newMovies.length} filmů/seriálů, ${newGames.length} her, ${newGamePass.length} přírůstků do Game Passu, ${newPlaydate.length} Playdate her (${skipped} přeskočeno - už dřív viděno) | celkem v okně ${RETAIN_DAYS} dnů: ${itemsWithAge.length} → news.json`);
 
   // Archive current data for next comparison
   if (books) fs.writeFileSync(path.join(DIR, "previous-books.json"), JSON.stringify(books));
