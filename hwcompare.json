@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:11:43.947Z",
+  "updatedAt": "2026-12-15T03:12:09.175Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -302,6 +302,18 @@
       "note": "Doporučená konfigurace: GeForce RTX 3070 8GB, AMD Radeon RX 6700 XT 12GB, or higher, Intel Core i7-9700K, AMD Ryzen 7 3700X, or higher"
     },
     {
+      "title": "Standard Procedures",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 970",
+      "cpu": "Intel Core i5-1135G7 @ 2.40GHZ",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 970, Intel Core i5-1135G7 @ 2.40GHZ"
+    },
+    {
       "title": "World League Football",
       "tier": "green",
       "tiers": {
@@ -336,18 +348,6 @@
       "cpu": "Intel Core i7-10700K or AMD Ryzen 7 5800X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700, Intel Core i7-10700K or AMD Ryzen 7 5800X"
-    },
-    {
-      "title": "Standard Procedures",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 970",
-      "cpu": "Intel Core i5-1135G7 @ 2.40GHZ",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 970, Intel Core i5-1135G7 @ 2.40GHZ"
     },
     {
       "title": "Blood of Rome",
@@ -470,6 +470,18 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 or AMD Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent"
     },
     {
+      "title": "Put Out The Sun",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 3060 (8GB) / AMD RX 6600",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 3060 (8GB) / AMD RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
+    },
+    {
       "title": "Aeterna Lucis",
       "tier": "green",
       "tiers": {
@@ -492,18 +504,6 @@
       "cpu": "2 Ghz",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Support for OpenGL 3.3, 2 Ghz"
-    },
-    {
-      "title": "Put Out The Sun",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 3060 (8GB) / AMD RX 6600",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 3060 (8GB) / AMD RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "CRYMELIGHT",
@@ -756,102 +756,6 @@
       "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
-    },
-    {
-      "title": "A Wasteland Full of Cats",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "512 MB display memory",
-      "cpu": "Requires a 64-bit processor and operating system",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: 512 MB display memory, Requires a 64-bit processor and operating system"
-    },
-    {
-      "title": "One Billion Ducks",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 560 Or Equivalent",
-      "cpu": "2.5 Ghz or better",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: GeForce GTX 560 Or Equivalent, 2.5 Ghz or better"
-    },
-    {
-      "title": "Drink the Ocean",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 1060 / Radeon RX 580",
-      "cpu": "Quad-core 3.0 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580, Quad-core 3.0 GHz"
-    },
-    {
-      "title": "SEND MORE MEN",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1060 or AMD RX 580 class graphics card",
-      "cpu": "6-core CPU, Intel Core i5 10th gen or AMD Ryzen 5 3600 or better",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1060 or AMD RX 580 class graphics card, 6-core CPU, Intel Core i5 10th gen or AMD Ryzen 5 3600 or better"
-    },
-    {
-      "title": "MMOS: MMO Simulator",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated",
-      "cpu": "Any",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Integrated, Any"
-    },
-    {
-      "title": "RIP ME!",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550)",
-      "cpu": "Quad-core 2.5 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550), Quad-core 2.5 GHz"
-    },
-    {
-      "title": "Planet No More",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD Graphics",
-      "cpu": "Intel Celeron",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics, Intel Celeron"
-    },
-    {
-      "title": "AMEN: The Quiet Exodus",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated Graphics",
-      "cpu": "2.6 Ghz Quad Core",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Integrated Graphics, 2.6 Ghz Quad Core"
     }
   ]
 }
