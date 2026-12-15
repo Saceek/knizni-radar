@@ -1824,8 +1824,9 @@ function wTile(g, o={}){
   const sub = [ (g.tags||g.genres||[]).slice(0,2).map(esc).join(" · "),
     h?`<a class="hltb" href="${esc(h.url)}" target="_blank" rel="noreferrer" title="Doba dohrání (HowLongToBeat)">${icon("clock")} ${h.hours} h</a>`:"",
     hwMini(name), recIconsHtml(g) ].filter(Boolean).join(" ");
-  return `<div class="w ${o.cls||""}"><a class="im" href="${esc(href)}" style="background:${grad(name)}">${img}${demoRibbon(g)}${crownHtml(g.rating)}${g.gamePass?'<span class="tagr gp">GAME PASS</span>':""}${g.playdate && !(o.cls||"").includes("pdg")?'<span class="tagr pd">PLAYDATE</span>':""}${scoreBadge(g.rating, g.scoreDesc)}<span class="br">${o.tag||""}${czBadge(name)}</span></a>${o.bk||""}
-    <div class="t"><span class="clip" title="${esc(name)}"><a href="${esc(href)}">${esc(name)}</a></span>${price?`<span class="pr">${price}</span>`:""}</div>
+  const tgt = g.playdate ? ' target="_blank" rel="noreferrer"' : "";   // Playdate odkazy vždy na nové kartě
+  return `<div class="w ${o.cls||""}"><a class="im" href="${esc(href)}"${tgt} style="background:${grad(name)}">${img}${demoRibbon(g)}${crownHtml(g.rating)}${g.gamePass?'<span class="tagr gp">GAME PASS</span>':""}${g.playdate && !(o.cls||"").includes("pdg")?'<span class="tagr pd">PLAYDATE</span>':""}${scoreBadge(g.rating, g.scoreDesc)}<span class="br">${o.tag||""}${czBadge(name)}</span></a>${o.bk||""}
+    <div class="t"><span class="clip" title="${esc(name)}"><a href="${esc(href)}"${tgt}>${esc(name)}</a></span>${price?`<span class="pr">${price}</span>`:""}</div>
     <div class="s2">${o.sub!=null?o.sub:sub}</div>${o.below||""}</div>`;
 }
 function hwMini(name){
