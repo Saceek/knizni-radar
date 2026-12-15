@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:11:59.492Z",
+  "updatedAt": "2026-12-15T18:12:20.385Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -120,6 +120,18 @@
       "cpu": "Intel Core i5-10600K (6 * 4100) \t AMD Ryzen 5 2600 (6 * 3400)",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1660 Ti (6144 MB) \t Radeon RX 5700 (8192 MB), Intel Core i5-10600K (6 * 4100) \t AMD Ryzen 5 2600 (6 * 3400)"
+    },
+    {
+      "title": "Beatblock",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "OpenGL 3.3+",
+      "cpu": "Intel Core i3 / AMD (or equivalent)",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: OpenGL 3.3+, Intel Core i3 / AMD (or equivalent)"
     },
     {
       "title": "10 Million Pixels",
@@ -386,18 +398,6 @@
       "note": "Doporučená konfigurace: RTX 2070, RX 6600, Intel Core i7-6700, Ryzen 5 1500X"
     },
     {
-      "title": "Mayday Airways",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600 (6 cores / 12 threads)",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600 (6 cores / 12 threads)"
-    },
-    {
       "title": "Horde of Distraction",
       "tier": "green",
       "tiers": {
@@ -446,18 +446,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent, Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent"
     },
     {
-      "title": "Fantasy Blacksmith Simulator",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 2060 or AMD Radeon RX 5600 XT",
-      "cpu": "AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 2060 or AMD Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent"
-    },
-    {
       "title": "Put Out The Sun",
       "tier": "orange",
       "tiers": {
@@ -468,6 +456,18 @@
       "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 (8GB) / AMD RX 6600, Intel Core i5-10400 / AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Fantasy Blacksmith Simulator",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 2060 or AMD Radeon RX 5600 XT",
+      "cpu": "AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 2060 or AMD Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent"
     },
     {
       "title": "Aeterna Lucis",
@@ -492,18 +492,6 @@
       "cpu": "2 Ghz",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Support for OpenGL 3.3, 2 Ghz"
-    },
-    {
-      "title": "CRYMELIGHT",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "GeForce RTX 3060 6GB／Radeon RX 6600XT",
-      "cpu": "Core i5-12500／Ryzen 5 5500",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce RTX 3060 6GB／Radeon RX 6600XT, Core i5-12500／Ryzen 5 5500"
     },
     {
       "title": "Muri: Wildwoods",
@@ -564,6 +552,18 @@
       "cpu": "Intel i5 (2.0+ GHz) or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Integrated graphics with OpenGL 3.3 support, Intel i5 (2.0+ GHz) or equivalent"
+    },
+    {
+      "title": "Defilade",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 3060 / AMD RX 6700 XT, 8 GB",
+      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 5800X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6700 XT, 8 GB, Intel Core i7-10700 / AMD Ryzen 7 5800X"
     },
     {
       "title": "DeCube",
@@ -662,18 +662,6 @@
       "note": "Doporučená konfigurace: GeForce GTX 750 / Radeon R7 260X or better, Quad-core 3.0 GHz"
     },
     {
-      "title": "Going my way?",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT",
-      "cpu": "Intel i7-11700K / AMD Ryzen 7 5800X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, Intel i7-11700K / AMD Ryzen 7 5800X"
-    },
-    {
       "title": "Ashram Online",
       "tier": "orange",
       "tiers": {
@@ -698,16 +686,64 @@
       "note": "Minimální konfigurace: Graphics card with DX10 (Shader Model 4.0) capabilities, x86, x64 architecture with SSE2 instruction set support"
     },
     {
-      "title": "The Roast - Coffee Shop Simulator",
-      "tier": "red",
+      "title": "MMOS: MMO Simulator",
+      "tier": "green",
       "tiers": {
-        "allyx": "red",
+        "allyx": "green",
         "pc": "green"
       },
-      "gpu": "Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM)",
-      "cpu": "Intel i7 8700K / AMD Ryzen 5 3600",
+      "gpu": "Integrated",
+      "cpu": "Any",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated, Any"
+    },
+    {
+      "title": "A Wasteland Full of Cats",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "512 MB display memory",
+      "cpu": "Requires a 64-bit processor and operating system",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: 512 MB display memory, Requires a 64-bit processor and operating system"
+    },
+    {
+      "title": "One Billion Ducks",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 560 Or Equivalent",
+      "cpu": "2.5 Ghz or better",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: GeForce GTX 560 Or Equivalent, 2.5 Ghz or better"
+    },
+    {
+      "title": "Drink the Ocean",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 1060 / Radeon RX 580",
+      "cpu": "Quad-core 3.0 GHz",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM), Intel i7 8700K / AMD Ryzen 5 3600"
+      "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580, Quad-core 3.0 GHz"
+    },
+    {
+      "title": "SEND MORE MEN",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1060 or AMD RX 580 class graphics card",
+      "cpu": "6-core CPU, Intel Core i5 10th gen or AMD Ryzen 5 3600 or better",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1060 or AMD RX 580 class graphics card, 6-core CPU, Intel Core i5 10th gen or AMD Ryzen 5 3600 or better"
     }
   ]
 }
