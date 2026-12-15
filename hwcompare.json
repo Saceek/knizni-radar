@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:11:19.064Z",
+  "updatedAt": "2026-12-15T01:11:35.149Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -362,6 +362,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 5700 XT, Intel(R) Core(TM) i7-10700K CPU @ 3.80GHz / AMD Ryzen 7 3800X 8-Core Prosessor"
     },
     {
+      "title": "Standard Procedures",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 970",
+      "cpu": "Intel Core i5-1135G7 @ 2.40GHZ",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 970, Intel Core i5-1135G7 @ 2.40GHZ"
+    },
+    {
       "title": "Book Nook",
       "tier": "green",
       "tiers": {
@@ -410,18 +422,6 @@
       "note": "Doporučená konfigurace: Nvidia GTX 1070 / AMD RX 570, 4 Cores / 3.5 GHz+"
     },
     {
-      "title": "Standard Procedures",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 970",
-      "cpu": "Intel Core i5-1135G7 @ 2.40GHZ",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 970, Intel Core i5-1135G7 @ 2.40GHZ"
-    },
-    {
       "title": "Mik",
       "tier": "green",
       "tiers": {
@@ -456,6 +456,18 @@
       "cpu": "AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 or AMD Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent"
+    },
+    {
+      "title": "Meltdown Crew",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent, Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent"
     },
     {
       "title": "Aeterna Lucis",
@@ -504,18 +516,6 @@
       "cpu": "Core i5-12500／Ryzen 5 5500",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce RTX 3060 6GB／Radeon RX 6600XT, Core i5-12500／Ryzen 5 5500"
-    },
-    {
-      "title": "Meltdown Crew",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent, Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent"
     },
     {
       "title": "Muri: Wildwoods",
@@ -590,18 +590,6 @@
       "note": "Doporučená konfigurace: Integrated graphics with OpenGL 3.3 support, Intel i5 (2.0+ GHz) or equivalent"
     },
     {
-      "title": "DungeonBox",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11)",
-      "cpu": "Intel Core i3-2100 / AMD FX-4100",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11), Intel Core i3-2100 / AMD FX-4100"
-    },
-    {
       "title": "DeCube",
       "tier": "red",
       "tiers": {
@@ -612,6 +600,18 @@
       "cpu": "Intel i5-13500",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia RTX 4060, Intel i5-13500"
+    },
+    {
+      "title": "DungeonBox",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11)",
+      "cpu": "Intel Core i3-2100 / AMD FX-4100",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11), Intel Core i3-2100 / AMD FX-4100"
     },
     {
       "title": "HITLER BACKROOMS",
@@ -756,18 +756,6 @@
       "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
-    },
-    {
-      "title": "One Billion Ducks",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 560 Or Equivalent",
-      "cpu": "2.5 Ghz or better",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: GeForce GTX 560 Or Equivalent, 2.5 Ghz or better"
     }
   ]
 }
