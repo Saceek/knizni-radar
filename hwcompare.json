@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:11:39.496Z",
+  "updatedAt": "2026-12-15T17:11:59.492Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -182,18 +182,6 @@
       "note": "Doporučená konfigurace: 2 GB dedicated graphics with OpenGL 3.3 (AMD Radeon RX 6500M / NVIDIA GeForce GTX 1650 or better), 6-core 3.0 GHz (AMD Ryzen 5 5600H / Intel Core i5-10400 or better)"
     },
     {
-      "title": "Citystate Metropolis",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB)",
-      "cpu": "Intel i5-12400 / AMD Ryzen 5 7600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB), Intel i5-12400 / AMD Ryzen 5 7600"
-    },
-    {
       "title": "Standard Procedures",
       "tier": "green",
       "tiers": {
@@ -204,6 +192,18 @@
       "cpu": "Intel Core i5-1135G7 @ 2.40GHZ",
       "usedMinimum": true,
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 970, Intel Core i5-1135G7 @ 2.40GHZ"
+    },
+    {
+      "title": "Citystate Metropolis",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB)",
+      "cpu": "Intel i5-12400 / AMD Ryzen 5 7600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB), Intel i5-12400 / AMD Ryzen 5 7600"
     },
     {
       "title": "Abyssal Lapidary",
@@ -614,18 +614,6 @@
       "note": "Doporučená konfigurace: DirectX 11 GPU or better, 2GB VRAM, Intel or AMD Quad Core or better"
     },
     {
-      "title": "Dinghai: The Ocean Pillar",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060",
-      "cpu": "AMD Ryzen 5 5600 or Intel Core i5-12400",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
-    },
-    {
       "title": "The Regreening",
       "tier": "green",
       "tiers": {
@@ -636,6 +624,18 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GTX 1660 or RX 5600 X, Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
+      "title": "Dinghai: The Ocean Pillar",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060",
+      "cpu": "AMD Ryzen 5 5600 or Intel Core i5-12400",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
     },
     {
       "title": "Oomi’s Nook",
@@ -708,18 +708,6 @@
       "cpu": "Intel i7 8700K / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia RTX 3060 / RX 6700 (8GB+ of VRAM), Intel i7 8700K / AMD Ryzen 5 3600"
-    },
-    {
-      "title": "A Wasteland Full of Cats",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "512 MB display memory",
-      "cpu": "Requires a 64-bit processor and operating system",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: 512 MB display memory, Requires a 64-bit processor and operating system"
     }
   ]
 }
