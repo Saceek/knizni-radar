@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:11:16.805Z",
+  "updatedAt": "2026-12-16T21:10:59.993Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -62,18 +62,6 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 4070, AMD RX 7800 XT, or newer, 8-core 64-bit CPU with AVX2, 4 GHz or faster"
     },
     {
-      "title": "Sailwind",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 1050",
-      "cpu": null,
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: GeForce GTX 1050"
-    },
-    {
       "title": "Defilade",
       "tier": "red",
       "tiers": {
@@ -84,6 +72,18 @@
       "cpu": "Intel Core i7-10700 / AMD Ryzen 7 5800X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6700 XT, 8 GB, Intel Core i7-10700 / AMD Ryzen 7 5800X"
+    },
+    {
+      "title": "Sailwind",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 1050",
+      "cpu": null,
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: GeForce GTX 1050"
     },
     {
       "title": "Lost Bitcoin",
@@ -194,18 +194,6 @@
       "note": "Minimální konfigurace: Intel HD Graphics 4000 or equivalent, Intel Core i3-6100 or equivalent"
     },
     {
-      "title": "Abyssal Lapidary",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "orange"
-      },
-      "gpu": "NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
-    },
-    {
       "title": "Citystate Metropolis",
       "tier": "orange",
       "tiers": {
@@ -216,6 +204,18 @@
       "cpu": "Intel i5-12400 / AMD Ryzen 5 7600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB), Intel i5-12400 / AMD Ryzen 5 7600"
+    },
+    {
+      "title": "Abyssal Lapidary",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "FreeStyle Football 2",
@@ -326,18 +326,6 @@
       "note": "Doporučená konfigurace: NVIDA GeForce RTX 3060 or AMD Radeon RX 6700, Intel Core i7-10700K or AMD Ryzen 7 5800X"
     },
     {
-      "title": "Rudý prapor: Válka za osvobození",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 6600 XT (8 GB VRAM)",
-      "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 6600 XT (8 GB VRAM), Intel Core i5-12400 / AMD Ryzen 5 5600"
-    },
-    {
       "title": "Blood of Rome",
       "tier": "green",
       "tiers": {
@@ -348,6 +336,18 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 Ti, 4 GB / AMD Radeon RX 560, 4 GB, Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
+      "title": "Rudý prapor: Válka za osvobození",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 6600 XT (8 GB VRAM)",
+      "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 6600 XT (8 GB VRAM), Intel Core i5-12400 / AMD Ryzen 5 5600"
     },
     {
       "title": "Professor Layton and the New World of Steam",
@@ -444,6 +444,18 @@
       "cpu": "AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 or AMD Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent"
+    },
+    {
+      "title": "Aeterna Lucis",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GTX 1070 | Radeon RX Vega 56",
+      "cpu": "Intel i7-7700 | AMD Ryzen 7 1700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GTX 1070 | Radeon RX Vega 56, Intel i7-7700 | AMD Ryzen 7 1700X"
     },
     {
       "title": "Horse Racing Manager",
@@ -950,18 +962,6 @@
       "note": "Minimální konfigurace: GTX750TI, Intel Core i3"
     },
     {
-      "title": "Winter Whiskers",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660, AMD Radeon RX 590, or equivalent",
-      "cpu": "Intel Core i5-9400, AMD Ryzen 5 2600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660, AMD Radeon RX 590, or equivalent, Intel Core i5-9400, AMD Ryzen 5 2600"
-    },
-    {
       "title": "Line Up and Wait",
       "tier": "green",
       "tiers": {
@@ -972,6 +972,18 @@
       "cpu": "Quad-core 64-bit CPU, 3.0 GHz or faster",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: A dedicated or recent integrated GPU with Vulkan support, Quad-core 64-bit CPU, 3.0 GHz or faster"
+    },
+    {
+      "title": "Winter Whiskers",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660, AMD Radeon RX 590, or equivalent",
+      "cpu": "Intel Core i5-9400, AMD Ryzen 5 2600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660, AMD Radeon RX 590, or equivalent, Intel Core i5-9400, AMD Ryzen 5 2600"
     },
     {
       "title": "FPV Military Kamikaze Drone Simulator",
@@ -1032,78 +1044,6 @@
       "cpu": "Intel i5",
       "usedMinimum": true,
       "note": "Minimální konfigurace: NVIDIA GTX1080, Intel i5"
-    },
-    {
-      "title": "TV Station Tycoon",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)",
-      "cpu": "Quad-core 2.5 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
-    },
-    {
-      "title": "草莓味儿Strawberry Flavor Sci-Fi",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel® HD Graphics 3000",
-      "cpu": "Intel Core i3 2.00 GHz 或 AMD A10",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Intel® HD Graphics 3000, Intel Core i3 2.00 GHz 或 AMD A10"
-    },
-    {
-      "title": "My Cat Cafe Simulator",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 2060 / AMD RX 6600",
-      "cpu": "Intel Core i7-9700 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 2060 / AMD RX 6600, Intel Core i7-9700 / AMD Ryzen 5 3600"
-    },
-    {
-      "title": "The First Pixel",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GT 240 / AMD Radeon HD 4670 / Intel HD Graphics 4000",
-      "cpu": "Intel Core i3 2.00 GHz or AMD equivalent",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GT 240 / AMD Radeon HD 4670 / Intel HD Graphics 4000, Intel Core i3 2.00 GHz or AMD equivalent"
-    },
-    {
-      "title": "Hexagod",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Support for OpenGL 3.3",
-      "cpu": "2.5Ghz or better",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Support for OpenGL 3.3, 2.5Ghz or better"
-    },
-    {
-      "title": "The Incident at Galley House",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD Graphics 510",
-      "cpu": "2.0Ghz Dual Core",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics 510, 2.0Ghz Dual Core"
     }
   ]
 }
