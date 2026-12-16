@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:10:52.485Z",
+  "updatedAt": "2026-12-16T19:11:55.796Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -542,6 +542,18 @@
       "note": "Doporučená konfigurace: Nvidia RTX 4060, Intel i5-13500"
     },
     {
+      "title": "Sandcastle",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 950 / AMD Radeon RX 560",
+      "cpu": "Intel Core i5 / AMD Ryzen",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 950 / AMD Radeon RX 560, Intel Core i5 / AMD Ryzen"
+    },
+    {
       "title": "Navigator Project",
       "tier": "green",
       "tiers": {
@@ -576,18 +588,6 @@
       "cpu": "Intel Core i3-2100 / AMD FX-4100",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11), Intel Core i3-2100 / AMD FX-4100"
-    },
-    {
-      "title": "Sandcastle",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 950 / AMD Radeon RX 560",
-      "cpu": "Intel Core i5 / AMD Ryzen",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 950 / AMD Radeon RX 560, Intel Core i5 / AMD Ryzen"
     },
     {
       "title": "The Regreening",
@@ -734,18 +734,6 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1060 or AMD RX 580 class graphics card, 6-core CPU, Intel Core i5 10th gen or AMD Ryzen 5 3600 or better"
     },
     {
-      "title": "京门之下",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel HD Graphics 530 / AMD Radeon Vega 8 or better",
-      "cpu": "Intel Core i5-6500 / AMD Ryzen 3 1200 or better",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Intel HD Graphics 530 / AMD Radeon Vega 8 or better, Intel Core i5-6500 / AMD Ryzen 3 1200 or better"
-    },
-    {
       "title": "Corner Cutters",
       "tier": "green",
       "tiers": {
@@ -756,18 +744,6 @@
       "cpu": "Intel Core i7-8700K or AMD Ryzen 7 2700X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
-    },
-    {
-      "title": "RIP ME!",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550)",
-      "cpu": "Quad-core 2.5 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550), Quad-core 2.5 GHz"
     }
   ]
 }
