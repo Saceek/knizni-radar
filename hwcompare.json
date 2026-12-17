@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T04:11:19.886Z",
+  "updatedAt": "2026-12-17T05:11:22.581Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -182,16 +182,16 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 or equivalent, AMD R5 3600X or equivalent"
     },
     {
-      "title": "查无此人",
-      "tier": "green",
+      "title": "Abyssal Lapidary",
+      "tier": "red",
       "tiers": {
-        "allyx": "green",
-        "pc": "green"
+        "allyx": "red",
+        "pc": "orange"
       },
-      "gpu": "Intel HD Graphics 4000 or equivalent",
-      "cpu": "Intel Core i3-6100 or equivalent",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics 4000 or equivalent, Intel Core i3-6100 or equivalent"
+      "gpu": "NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "Citystate Metropolis",
@@ -206,16 +206,16 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB), Intel i5-12400 / AMD Ryzen 5 7600"
     },
     {
-      "title": "Abyssal Lapidary",
-      "tier": "red",
+      "title": "查无此人",
+      "tier": "green",
       "tiers": {
-        "allyx": "red",
-        "pc": "orange"
+        "allyx": "green",
+        "pc": "green"
       },
-      "gpu": "NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 4070 / AMD Radeon RX 7900 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
+      "gpu": "Intel HD Graphics 4000 or equivalent",
+      "cpu": "Intel Core i3-6100 or equivalent",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics 4000 or equivalent, Intel Core i3-6100 or equivalent"
     },
     {
       "title": "FreeStyle Football 2",
@@ -446,18 +446,6 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 or AMD Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400 or equivalent"
     },
     {
-      "title": "Aeterna Lucis",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GTX 1070 | Radeon RX Vega 56",
-      "cpu": "Intel i7-7700 | AMD Ryzen 7 1700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GTX 1070 | Radeon RX Vega 56, Intel i7-7700 | AMD Ryzen 7 1700X"
-    },
-    {
       "title": "Muri: Wildwoods",
       "tier": "green",
       "tiers": {
@@ -468,6 +456,18 @@
       "cpu": "Intel Core i5 7400 or AMD Ryzen 5 1400",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5, Intel Core i5 7400 or AMD Ryzen 5 1400"
+    },
+    {
+      "title": "Aeterna Lucis",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GTX 1070 | Radeon RX Vega 56",
+      "cpu": "Intel i7-7700 | AMD Ryzen 7 1700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GTX 1070 | Radeon RX Vega 56, Intel i7-7700 | AMD Ryzen 7 1700X"
     },
     {
       "title": "Horse Racing Manager",
@@ -494,6 +494,18 @@
       "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580 or better, Quad-core 64-bit CPU, 3 GHz"
     },
     {
+      "title": "Sandcastle",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 950 / AMD Radeon RX 560",
+      "cpu": "Intel Core i5 / AMD Ryzen",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 950 / AMD Radeon RX 560, Intel Core i5 / AMD Ryzen"
+    },
+    {
       "title": "Tiny Fortress",
       "tier": "green",
       "tiers": {
@@ -516,18 +528,6 @@
       "cpu": "Intel Core i5-4460",
       "usedMinimum": true,
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 Ti, Intel Core i5-4460"
-    },
-    {
-      "title": "Sandcastle",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 950 / AMD Radeon RX 560",
-      "cpu": "Intel Core i5 / AMD Ryzen",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 950 / AMD Radeon RX 560, Intel Core i5 / AMD Ryzen"
     },
     {
       "title": "LYSSA: Goddess of Rage",
