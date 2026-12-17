@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:11:21.060Z",
+  "updatedAt": "2026-12-17T02:11:08.784Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -86,18 +86,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 / GTX 1660 Super / AMD Radeon RX 5600 XT, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Rayman Legends Retold",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "RTX-2060 S, RX-5700, Arc A750",
-      "cpu": "i5-8400, Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX-2060 S, RX-5700, Arc A750, i5-8400, Ryzen 5 3600"
-    },
-    {
       "title": "Standard Procedures",
       "tier": "green",
       "tiers": {
@@ -108,6 +96,18 @@
       "cpu": "Intel Core i5-1135G7 @ 2.40GHZ",
       "usedMinimum": true,
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 970, Intel Core i5-1135G7 @ 2.40GHZ"
+    },
+    {
+      "title": "Rayman Legends Retold",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "RTX-2060 S, RX-5700, Arc A750",
+      "cpu": "i5-8400, Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: RTX-2060 S, RX-5700, Arc A750, i5-8400, Ryzen 5 3600"
     },
     {
       "title": "Dumpster Gang",
@@ -458,18 +458,6 @@
       "note": "Doporučená konfigurace: Nvidia GTX 1070 | Radeon RX Vega 56, Intel i7-7700 | AMD Ryzen 7 1700X"
     },
     {
-      "title": "Horse Racing Manager",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Support for OpenGL 3.3",
-      "cpu": "2 Ghz",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Support for OpenGL 3.3, 2 Ghz"
-    },
-    {
       "title": "Muri: Wildwoods",
       "tier": "green",
       "tiers": {
@@ -480,6 +468,18 @@
       "cpu": "Intel Core i5 7400 or AMD Ryzen 5 1400",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Nvidia GTX 970 or AMD RX 570 - Support DX11 and Shader Model 4.5, Intel Core i5 7400 or AMD Ryzen 5 1400"
+    },
+    {
+      "title": "Horse Racing Manager",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Support for OpenGL 3.3",
+      "cpu": "2 Ghz",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Support for OpenGL 3.3, 2 Ghz"
     },
     {
       "title": "Quickdrive",
@@ -638,18 +638,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580, Intel Core i5-9400 or AMD Ryzen 5 2600"
     },
     {
-      "title": "Dinghai: The Ocean Pillar",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060",
-      "cpu": "AMD Ryzen 5 5600 or Intel Core i5-12400",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
-    },
-    {
       "title": "MMOS: MMO Simulator",
       "tier": "green",
       "tiers": {
@@ -660,6 +648,18 @@
       "cpu": "Any",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Integrated, Any"
+    },
+    {
+      "title": "Dinghai: The Ocean Pillar",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060",
+      "cpu": "AMD Ryzen 5 5600 or Intel Core i5-12400",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
     },
     {
       "title": "Drink the Ocean",
@@ -770,6 +770,18 @@
       "note": "Minimální konfigurace: Intel HD Graphics, 2.0 GHz dual-core"
     },
     {
+      "title": "Barnburners",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT",
+      "cpu": "Intel Core i5-9400F / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT, Intel Core i5-9400F / AMD Ryzen 5 3600"
+    },
+    {
       "title": "Fart Together",
       "tier": "green",
       "tiers": {
@@ -792,18 +804,6 @@
       "cpu": "Intel Celeron",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Intel HD Graphics, Intel Celeron"
-    },
-    {
-      "title": "Barnburners",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT",
-      "cpu": "Intel Core i5-9400F / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT, Intel Core i5-9400F / AMD Ryzen 5 3600"
     },
     {
       "title": "Steel Wolverines: Modern Armored Combat",
@@ -950,18 +950,6 @@
       "note": "Minimální konfigurace: GTX750TI, Intel Core i3"
     },
     {
-      "title": "Winter Whiskers",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660, AMD Radeon RX 590, or equivalent",
-      "cpu": "Intel Core i5-9400, AMD Ryzen 5 2600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660, AMD Radeon RX 590, or equivalent, Intel Core i5-9400, AMD Ryzen 5 2600"
-    },
-    {
       "title": "Line Up and Wait",
       "tier": "green",
       "tiers": {
@@ -972,6 +960,18 @@
       "cpu": "Quad-core 64-bit CPU, 3.0 GHz or faster",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: A dedicated or recent integrated GPU with Vulkan support, Quad-core 64-bit CPU, 3.0 GHz or faster"
+    },
+    {
+      "title": "Winter Whiskers",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660, AMD Radeon RX 590, or equivalent",
+      "cpu": "Intel Core i5-9400, AMD Ryzen 5 2600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660, AMD Radeon RX 590, or equivalent, Intel Core i5-9400, AMD Ryzen 5 2600"
     },
     {
       "title": "HANGOUT",
@@ -1104,6 +1104,18 @@
       "cpu": "2.5Ghz or better",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Support for OpenGL 3.3, 2.5Ghz or better"
+    },
+    {
+      "title": "Dumpster Diving Simulator",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1660 / AMD RX 5600 XT",
+      "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1660 / AMD RX 5600 XT, Intel Core i7-8700 / AMD Ryzen 5 3600"
     },
     {
       "title": "The Incident at Galley House",
@@ -1308,6 +1320,30 @@
       "cpu": "Intel Core i5 9600 / Ryzen 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce RTX 3060 / Intel Arc B570 / Radeon RX 7600, Intel Core i5 9600 / Ryzen 3600"
+    },
+    {
+      "title": "Hellblade II: Senua’s Saga",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "Nvidia RTX 3080 | AMD RX 6800 XT | Intel Arc A770",
+      "cpu": "Intel i7-10700K | AMD Ryzen 5 5600X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia RTX 3080 | AMD RX 6800 XT | Intel Arc A770, Intel i7-10700K | AMD Ryzen 5 5600X"
+    },
+    {
+      "title": "Gears of War: E-Day",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT",
+      "cpu": "AMD Ryzen 5 5600 / Intel i5-11600K",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT, AMD Ryzen 5 5600 / Intel i5-11600K"
     }
   ]
 }
