@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T16:10:52.943Z",
+  "updatedAt": "2026-12-17T17:12:02.937Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -60,18 +60,6 @@
       "cpu": "8-core 64-bit CPU with AVX2, 4 GHz or faster",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 4070, AMD RX 7800 XT, or newer, 8-core 64-bit CPU with AVX2, 4 GHz or faster"
-    },
-    {
-      "title": "Standard Procedures",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 970",
-      "cpu": "Intel Core i5-1135G7 @ 2.40GHZ",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 970, Intel Core i5-1135G7 @ 2.40GHZ"
     },
     {
       "title": "Lost Bitcoin",
@@ -168,6 +156,18 @@
       "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2060 / AMD RX 5700, Intel Core i5-10400 / AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Standard Procedures",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 970",
+      "cpu": "Intel Core i5-1135G7 @ 2.40GHZ",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 970, Intel Core i5-1135G7 @ 2.40GHZ"
     },
     {
       "title": "Quadrillion Carrots",
@@ -758,18 +758,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT, Intel Core i7-8700K or AMD Ryzen 7 2700X"
     },
     {
-      "title": "RIP ME!",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550)",
-      "cpu": "Quad-core 2.5 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550), Quad-core 2.5 GHz"
-    },
-    {
       "title": "Red Ball 4",
       "tier": "green",
       "tiers": {
@@ -780,18 +768,6 @@
       "cpu": "2.0 GHz dual-core",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Intel HD Graphics, 2.0 GHz dual-core"
-    },
-    {
-      "title": "Fart Together",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 590",
-      "cpu": "Intel Core i5-10400 or AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 590, Intel Core i5-10400 or AMD Ryzen 5 3600"
     },
     {
       "title": "Borderfall",
@@ -806,16 +782,28 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 or better, Quad core 3.0 GHz"
     },
     {
-      "title": "Barnburners",
+      "title": "RIP ME!",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT",
-      "cpu": "Intel Core i5-9400F / AMD Ryzen 5 3600",
+      "gpu": "OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550)",
+      "cpu": "Quad-core 2.5 GHz",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT, Intel Core i5-9400F / AMD Ryzen 5 3600"
+      "note": "Doporučená konfigurace: OpenGL 3.3 compatible GPU (e.g. Intel UHD Graphics 620, GeForce GT 1030, Radeon RX 550), Quad-core 2.5 GHz"
+    },
+    {
+      "title": "Fart Together",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 590",
+      "cpu": "Intel Core i5-10400 or AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 590, Intel Core i5-10400 or AMD Ryzen 5 3600"
     }
   ]
 }
