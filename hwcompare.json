@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:11:24.566Z",
+  "updatedAt": "2026-12-18T09:10:26.601Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -722,18 +722,6 @@
       "note": "Minimální konfigurace: Intel HD Graphics, 2.0 GHz dual-core"
     },
     {
-      "title": "Barnburners",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT",
-      "cpu": "Intel Core i5-9400F / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT, Intel Core i5-9400F / AMD Ryzen 5 3600"
-    },
-    {
       "title": "Fart Together",
       "tier": "green",
       "tiers": {
@@ -744,6 +732,18 @@
       "cpu": "Intel Core i5-10400 or AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 590, Intel Core i5-10400 or AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Barnburners",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT",
+      "cpu": "Intel Core i5-9400F / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 5600 XT, Intel Core i5-9400F / AMD Ryzen 5 3600"
     },
     {
       "title": "RIP ME!",
@@ -806,18 +806,6 @@
       "note": "Minimální konfigurace: 256 MB graphics memory, 2.0 GHz 64-bit"
     },
     {
-      "title": "Farm Factory Simulator",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "GeForce RTX 2060 / Radeon RX 5600 XT",
-      "cpu": "AMD Ryzen 5 5600X / Intel Core i5-12400",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce RTX 2060 / Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400"
-    },
-    {
       "title": "龙之传奇",
       "tier": "green",
       "tiers": {
@@ -830,16 +818,16 @@
       "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
     },
     {
-      "title": "Elements Destiny",
-      "tier": "green",
+      "title": "Farm Factory Simulator",
+      "tier": "orange",
       "tiers": {
-        "allyx": "green",
+        "allyx": "orange",
         "pc": "green"
       },
-      "gpu": "Integrated Graphics Card",
-      "cpu": "Dual Core Processor 2 Ghz",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Integrated Graphics Card, Dual Core Processor 2 Ghz"
+      "gpu": "GeForce RTX 2060 / Radeon RX 5600 XT",
+      "cpu": "AMD Ryzen 5 5600X / Intel Core i5-12400",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce RTX 2060 / Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400"
     },
     {
       "title": "Winter Whiskers",
@@ -852,6 +840,18 @@
       "cpu": "Intel Core i5-9400, AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660, AMD Radeon RX 590, or equivalent, Intel Core i5-9400, AMD Ryzen 5 2600"
+    },
+    {
+      "title": "Elements Destiny",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated Graphics Card",
+      "cpu": "Dual Core Processor 2 Ghz",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated Graphics Card, Dual Core Processor 2 Ghz"
     },
     {
       "title": "That Damn Grass",
@@ -1308,6 +1308,42 @@
       "cpu": "Intel® Core™ i5-8400 Processor",
       "usedMinimum": true,
       "note": "Minimální konfigurace: GeForce GTX 1060 (6GB) or equivalent, Intel® Core™ i5-8400 Processor"
+    },
+    {
+      "title": "MOUSE: P.I. For Hire",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "GeForce RTX 3060 / Intel Arc B570 / Radeon RX 7600",
+      "cpu": "Intel Core i5 9600 / Ryzen 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce RTX 3060 / Intel Arc B570 / Radeon RX 7600, Intel Core i5 9600 / Ryzen 3600"
+    },
+    {
+      "title": "Hellblade II: Senua’s Saga",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "Nvidia RTX 3080 | AMD RX 6800 XT | Intel Arc A770",
+      "cpu": "Intel i7-10700K | AMD Ryzen 5 5600X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia RTX 3080 | AMD RX 6800 XT | Intel Arc A770, Intel i7-10700K | AMD Ryzen 5 5600X"
+    },
+    {
+      "title": "Gears of War: E-Day",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT",
+      "cpu": "AMD Ryzen 5 5600 / Intel i5-11600K",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT, AMD Ryzen 5 5600 / Intel i5-11600K"
     }
   ]
 }
