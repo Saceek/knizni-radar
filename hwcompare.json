@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:11:07.950Z",
+  "updatedAt": "2026-12-18T00:11:28.940Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -374,18 +374,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM), Intel Core i7-10700 / AMD Ryzen 7 3700X"
     },
     {
-      "title": "Waltz and Jam",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "RTX 2070, RX 6600",
-      "cpu": "Intel Core i7-6700, Ryzen 5 1500X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX 2070, RX 6600, Intel Core i7-6700, Ryzen 5 1500X"
-    },
-    {
       "title": "Horde of Distraction",
       "tier": "green",
       "tiers": {
@@ -674,18 +662,6 @@
       "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580, Quad-core 3.0 GHz"
     },
     {
-      "title": "Dinghai: The Ocean Pillar",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060",
-      "cpu": "AMD Ryzen 5 5600 or Intel Core i5-12400",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: AMD Radeon RX 6700 XT / NVIDIA RTX 3060Ti or RTX 4060, AMD Ryzen 5 5600 or Intel Core i5-12400"
-    },
-    {
       "title": "A Wasteland Full of Cats",
       "tier": "green",
       "tiers": {
@@ -816,6 +792,42 @@
       "cpu": "Intel Core i5-10400 or AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 or AMD Radeon RX 590, Intel Core i5-10400 or AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Steel Wolverines: Modern Armored Combat",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 960 / AMD Radeon RX 560",
+      "cpu": "Intel Core i5-4570 / AMD Ryzen 3 1200",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 960 / AMD Radeon RX 560, Intel Core i5-4570 / AMD Ryzen 3 1200"
+    },
+    {
+      "title": "Planet No More",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics",
+      "cpu": "Intel Celeron",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics, Intel Celeron"
+    },
+    {
+      "title": "Something is Wrong with the Library",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel HD Graphics 2000",
+      "cpu": "@ 2 GHz",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel HD Graphics 2000, @ 2 GHz"
     }
   ]
 }
