@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:11:22.702Z",
+  "updatedAt": "2026-12-18T16:10:37.705Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -72,18 +72,6 @@
       "cpu": "Intel Core i7-10700 / AMD Ryzen 7 5800X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6700 XT, 8 GB, Intel Core i7-10700 / AMD Ryzen 7 5800X"
-    },
-    {
-      "title": "Dumpster Gang",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 1660 Ti (6144 MB) \t Radeon RX 5700 (8192 MB)",
-      "cpu": "Intel Core i5-10600K (6 * 4100) \t AMD Ryzen 5 2600 (6 * 3400)",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce GTX 1660 Ti (6144 MB) \t Radeon RX 5700 (8192 MB), Intel Core i5-10600K (6 * 4100) \t AMD Ryzen 5 2600 (6 * 3400)"
     },
     {
       "title": "10 Million Pixels",
@@ -480,18 +468,6 @@
       "cpu": "Intel Core i5-9600K or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GTX 1050 or equivalent, Intel Core i5-9600K or equivalent"
-    },
-    {
-      "title": "HITLER BACKROOMS",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 11 GPU or better, 2GB VRAM",
-      "cpu": "Intel or AMD Quad Core or better",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: DirectX 11 GPU or better, 2GB VRAM, Intel or AMD Quad Core or better"
     },
     {
       "title": "Navigator Project",
@@ -924,6 +900,30 @@
       "cpu": "Intel® Core™ i5 10th gen or above",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce® GTX 1060 3GB or above, Intel® Core™ i5 10th gen or above"
+    },
+    {
+      "title": "重返校园2：首富上学",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "1060 6gb/Rx 580",
+      "cpu": "Intel Core i5 3470 @ 3.2GHZ (4 个 CPU) / AMD X8 FX-8350 @ 4GHZ",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: 1060 6gb/Rx 580, Intel Core i5 3470 @ 3.2GHZ (4 个 CPU) / AMD X8 FX-8350 @ 4GHZ"
+    },
+    {
+      "title": "余烬列车 - Ember Express",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX1080",
+      "cpu": "Intel i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GTX1080, Intel i5"
     }
   ]
 }
