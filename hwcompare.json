@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:11:07.711Z",
+  "updatedAt": "2026-12-19T23:11:12.455Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -254,18 +254,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2070 SUPER / AMD Radeon RX 5700 XT, Intel(R) Core(TM) i7-10700K CPU @ 3.80GHz / AMD Ryzen 7 3800X 8-Core Prosessor"
     },
     {
-      "title": "Horde of Distraction",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GTX 1070 / AMD RX 570",
-      "cpu": "4 Cores / 3.5 GHz+",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GTX 1070 / AMD RX 570, 4 Cores / 3.5 GHz+"
-    },
-    {
       "title": "Mik",
       "tier": "green",
       "tiers": {
@@ -276,6 +264,18 @@
       "cpu": "Intel i5-6600k",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Nvidia GeForce GTX 1050, Intel i5-6600k"
+    },
+    {
+      "title": "Horde of Distraction",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GTX 1070 / AMD RX 570",
+      "cpu": "4 Cores / 3.5 GHz+",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GTX 1070 / AMD RX 570, 4 Cores / 3.5 GHz+"
     },
     {
       "title": "Meltdown Crew",
@@ -734,6 +734,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 (12 GB VRAM) / AMD Radeon RX 6700 XT (12 GB VRAM), 6-core processor"
     },
     {
+      "title": "FPV Military Kamikaze Drone Simulator",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "GeForce RTX 2060",
+      "cpu": "Intel Core i5, AMD Ryzen 5",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce RTX 2060, Intel Core i5, AMD Ryzen 5"
+    },
+    {
       "title": "墨魂",
       "tier": "green",
       "tiers": {
@@ -756,18 +768,6 @@
       "cpu": "Any",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Any, Any"
-    },
-    {
-      "title": "FPV Military Kamikaze Drone Simulator",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "GeForce RTX 2060",
-      "cpu": "Intel Core i5, AMD Ryzen 5",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce RTX 2060, Intel Core i5, AMD Ryzen 5"
     },
     {
       "title": "Salt and Soil: A Frontier Family Sim",
@@ -936,18 +936,6 @@
       "cpu": "Quad-core 2.5 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
-    },
-    {
-      "title": "Sushi On Wheels",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX660",
-      "cpu": "Intel Core i5",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX660, Intel Core i5"
     }
   ]
 }
