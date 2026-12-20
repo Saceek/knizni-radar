@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:11:47.801Z",
+  "updatedAt": "2026-12-20T07:11:26.969Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -266,18 +266,6 @@
       "note": "Minimální konfigurace: Nvidia GeForce GTX 1050, Intel i5-6600k"
     },
     {
-      "title": "Horde of Distraction",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GTX 1070 / AMD RX 570",
-      "cpu": "4 Cores / 3.5 GHz+",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GTX 1070 / AMD RX 570, 4 Cores / 3.5 GHz+"
-    },
-    {
       "title": "Meltdown Crew",
       "tier": "green",
       "tiers": {
@@ -288,6 +276,18 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent, Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent"
+    },
+    {
+      "title": "Horde of Distraction",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GTX 1070 / AMD RX 570",
+      "cpu": "4 Cores / 3.5 GHz+",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GTX 1070 / AMD RX 570, 4 Cores / 3.5 GHz+"
     },
     {
       "title": "Put Out The Sun",
@@ -398,18 +398,6 @@
       "note": "Doporučená konfigurace: DirectX 11 GPU or better, 2GB VRAM, Intel or AMD Quad Core or better"
     },
     {
-      "title": "LYSSA: Goddess of Rage",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1050 or equivalent",
-      "cpu": "Intel Core i5-9600K or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1050 or equivalent, Intel Core i5-9600K or equivalent"
-    },
-    {
       "title": "GEARSMITH",
       "tier": "green",
       "tiers": {
@@ -420,6 +408,18 @@
       "cpu": "Quad-core 3.0 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 750 / Radeon R7 260X or better, Quad-core 3.0 GHz"
+    },
+    {
+      "title": "LYSSA: Goddess of Rage",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1050 or equivalent",
+      "cpu": "Intel Core i5-9600K or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1050 or equivalent, Intel Core i5-9600K or equivalent"
     },
     {
       "title": "Drink the Ocean",
@@ -710,6 +710,18 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1660 / AMD RX 5600 XT, Intel Core i7-8700 / AMD Ryzen 5 3600"
     },
     {
+      "title": "墨魂",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "OpenGL 3.0 compatible graphics card",
+      "cpu": "Intel Core i5 or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: OpenGL 3.0 compatible graphics card, Intel Core i5 or equivalent"
+    },
+    {
       "title": "Elements Destiny",
       "tier": "green",
       "tiers": {
@@ -734,16 +746,16 @@
       "note": "Doporučená konfigurace: GeForce RTX 2060 / Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400"
     },
     {
-      "title": "墨魂",
+      "title": "Salt and Soil: A Frontier Family Sim",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "OpenGL 3.0 compatible graphics card",
-      "cpu": "Intel Core i5 or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: OpenGL 3.0 compatible graphics card, Intel Core i5 or equivalent"
+      "gpu": "Intel UHD Graphics 620",
+      "cpu": "Intel Core i3 / AMD equivalent",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Intel UHD Graphics 620, Intel Core i3 / AMD equivalent"
     },
     {
       "title": "FPV Military Kamikaze Drone Simulator",
@@ -768,18 +780,6 @@
       "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6600 XT (8GB), Intel Core i7-8700 / AMD Ryzen 5 3600"
-    },
-    {
-      "title": "Salt and Soil: A Frontier Family Sim",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Intel UHD Graphics 620",
-      "cpu": "Intel Core i3 / AMD equivalent",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel UHD Graphics 620, Intel Core i3 / AMD equivalent"
     },
     {
       "title": "Chuzzle 2",
@@ -842,6 +842,18 @@
       "note": "Minimální konfigurace: GTX750TI, Intel Core i3"
     },
     {
+      "title": "余烬列车 - Ember Express",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX1080",
+      "cpu": "Intel i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GTX1080, Intel i5"
+    },
+    {
       "title": "Stuck On Me",
       "tier": "green",
       "tiers": {
@@ -864,18 +876,6 @@
       "cpu": "i5-3570K 3.4 GHz 4 Core",
       "usedMinimum": true,
       "note": "Minimální konfigurace: GeForce GTX 1050 (2GB), i5-3570K 3.4 GHz 4 Core"
-    },
-    {
-      "title": "余烬列车 - Ember Express",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX1080",
-      "cpu": "Intel i5",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GTX1080, Intel i5"
     },
     {
       "title": "重返校园2：首富上学",
@@ -912,6 +912,54 @@
       "cpu": "2.5Ghz or better",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Support for OpenGL 3.3, 2.5Ghz or better"
+    },
+    {
+      "title": "Fakutori",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super",
+      "cpu": "Intel Core i5-12450H / RX 4050",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super, Intel Core i5-12450H / RX 4050"
+    },
+    {
+      "title": "Fear Not: Christmas Night",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1060 / AMD Radeon RX 580 (6 GB)",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580 (6 GB), Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
+      "title": "Sushi On Wheels",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX660",
+      "cpu": "Intel Core i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX660, Intel Core i5"
+    },
+    {
+      "title": "TV Station Tycoon",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)",
+      "cpu": "Quad-core 2.5 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
     }
   ]
 }
