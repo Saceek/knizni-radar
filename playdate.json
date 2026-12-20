@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T04:26:16.856Z",
+ "updatedAt": "2026-12-20T08:25:02.073Z",
  "games": [
   {
    "id": "pd:deja-vu",
@@ -270,14 +270,16 @@
    "img": "https://play.date/media/games/505489/Augur_Website_Image_Small.png",
    "url": "https://play.date/games/augur/",
    "ranks": {
-    "newest": 15
+    "newest": 15,
+    "sale": 1
    },
    "genres": [
     "Strategy",
     "Puzzle"
    ],
-   "price": "$8",
+   "price": "$6",
    "detailAt": "2026-12-14",
+   "sale": "$8 → $6",
    "free": false,
    "firstSeen": null
   },
@@ -906,14 +908,16 @@
    "img": "https://play.date/media/games/492863/BaseArt-WebsiteFeature-800x480-2xLogo-OptionA.png",
    "url": "https://play.date/games/pizza-patrol/",
    "ranks": {
-    "newest": 49
+    "newest": 49,
+    "sale": 2
    },
    "genres": [
     "Action",
     "Adventure"
    ],
-   "price": "$5",
+   "price": "$1",
    "detailAt": "2026-12-14",
+   "sale": "$5 → $1",
    "free": false,
    "firstSeen": null
   },
@@ -1113,7 +1117,7 @@
    "url": "https://play.date/games/the-magician/",
    "ranks": {
     "newest": 60,
-    "sale": 1
+    "sale": 3
    },
    "genres": [
     "Puzzle"
@@ -1415,7 +1419,7 @@
    "url": "https://play.date/games/bear-coin-blitz/",
    "ranks": {
     "newest": 76,
-    "sale": 2
+    "sale": 4
    },
    "genres": [
     "Puzzle",
@@ -1791,7 +1795,7 @@
    "url": "https://play.date/games/the-fall-of-magic-castle/",
    "ranks": {
     "newest": 96,
-    "sale": 3
+    "sale": 5
    },
    "genres": [
     "Adventure",
@@ -2255,7 +2259,7 @@
    "img": "https://play.date/media/games/450465/Playdate-Catalog-art-web-small_0BNmRkV.png",
    "url": "https://play.date/games/diora/",
    "ranks": {
-    "sale": 4
+    "sale": 6
    },
    "genres": [
     "Puzzle",
@@ -2268,6 +2272,46 @@
    "firstSeen": null
   },
   {
+   "id": "pd:long-puppy",
+   "src": "catalog",
+   "title": "Long Puppy",
+   "dev": "indiana-jonas",
+   "img": "https://play.date/media/games/393520/LongPuppy_websiteImage_small_ZuNFG6s.png",
+   "url": "https://play.date/games/long-puppy/",
+   "ranks": {
+    "sale": 7
+   },
+   "genres": [
+    "Adventure",
+    "Action"
+   ],
+   "price": "$4",
+   "detailAt": "2026-12-20",
+   "sale": "sleva",
+   "free": false,
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "pd:rowbot-rally",
+   "src": "catalog",
+   "title": "RowBot Rally",
+   "dev": "Rae",
+   "img": "https://play.date/media/games/243372/Web_Small.gif",
+   "url": "https://play.date/games/rowbot-rally/",
+   "ranks": {
+    "sale": 8
+   },
+   "genres": [
+    "Racing",
+    "Adventure"
+   ],
+   "price": "$10",
+   "detailAt": "2026-12-20",
+   "sale": "sleva",
+   "free": false,
+   "firstSeen": "2026-12-20"
+  },
+  {
    "id": "pd:magic-castle",
    "src": "catalog",
    "title": "Magic Castle",
@@ -2275,7 +2319,7 @@
    "img": "https://play.date/media/games/348727/websiteImageSmallSize.png",
    "url": "https://play.date/games/magic-castle/",
    "ranks": {
-    "sale": 5
+    "sale": 9
    },
    "genres": [
     "RPG",
@@ -2295,7 +2339,7 @@
    "img": "https://play.date/media/games/212879/cover_yellow_logo_tag.png",
    "url": "https://play.date/games/the-fall-of-elena-temple/",
    "ranks": {
-    "sale": 6
+    "sale": 10
    },
    "genres": [
     "Puzzle",
@@ -2325,7 +2369,7 @@
    "rcount": 10,
    "ranks": {
     "popular": 1,
-    "top": 53,
+    "top": 52,
     "sale": 1
    },
    "firstSeen": null
@@ -2372,30 +2416,7 @@
    "ranks": {
     "popular": 3,
     "top": 43,
-    "sellers": 5
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1512694",
-   "src": "itch",
-   "title": "LCD Yacht",
-   "dev": "Nathan Korth",
-   "img": "https://img.itch.zone/aW1nLzg4NzMyMzkucG5n/315x250%23c/sWSN6%2B.png",
-   "url": "https://nkorth.itch.io/yacht",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Card Game"
-   ],
-   "text": "The classic LCD dice game",
-   "rating": 4.65,
-   "rcount": 17,
-   "ranks": {
-    "popular": 4,
-    "top": 47,
-    "free": 2
+    "sellers": 6
    },
    "firstSeen": null
   },
@@ -2416,9 +2437,32 @@
    "rating": 4.91,
    "rcount": 35,
    "ranks": {
-    "popular": 5,
+    "popular": 4,
     "top": 7,
-    "sellers": 18,
+    "sellers": 2,
+    "free": 2
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1512694",
+   "src": "itch",
+   "title": "LCD Yacht",
+   "dev": "Nathan Korth",
+   "img": "https://img.itch.zone/aW1nLzg4NzMyMzkucG5n/315x250%23c/sWSN6%2B.png",
+   "url": "https://nkorth.itch.io/yacht",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Card Game"
+   ],
+   "text": "The classic LCD dice game",
+   "rating": 4.65,
+   "rcount": 17,
+   "ranks": {
+    "popular": 5,
+    "top": 47,
     "free": 3
    },
    "firstSeen": null
@@ -2447,6 +2491,52 @@
    "firstSeen": null
   },
   {
+   "id": "itch:1837974",
+   "src": "itch",
+   "title": "Woodland",
+   "dev": "thatsmaik",
+   "img": "https://img.itch.zone/aW1nLzEwNzg1MDQxLmdpZg==/315x250%23c/7WWXlZ.gif",
+   "url": "https://thatsmaik.itch.io/woodland",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "Tiny island adventure game for the Playdate",
+   "rating": 4.87,
+   "rcount": 15,
+   "ranks": {
+    "popular": 7,
+    "top": 33,
+    "free": 4
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2016215",
+   "src": "itch",
+   "title": "Stream",
+   "dev": "King Krab Games",
+   "img": "https://img.itch.zone/aW1nLzExODU5OTcwLnBuZw==/315x250%23c/hRfRuh.png",
+   "url": "https://king-krab-games.itch.io/stream",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Puzzle"
+   ],
+   "text": "A puzzle game recreation of Flow made for the playdate",
+   "rating": 4.81,
+   "rcount": 16,
+   "ranks": {
+    "popular": 8,
+    "top": 36,
+    "free": 5
+   },
+   "firstSeen": null
+  },
+  {
    "id": "itch:5207821",
    "src": "itch",
    "title": "At the Helm",
@@ -2463,32 +2553,33 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "popular": 7,
+    "popular": 9,
     "sellers": 1,
     "sale": 3
    },
    "firstSeen": "2026-12-17"
   },
   {
-   "id": "itch:1224132",
+   "id": "itch:1512145",
    "src": "itch",
-   "title": "Bloom",
-   "dev": "RNG Party Games",
-   "img": "https://img.itch.zone/aW1nLzgzNjEwMzIucG5n/315x250%23c/CA1QLb.png",
-   "url": "https://rngpartygames.itch.io/bloom",
-   "price": "$9.99",
-   "free": false,
+   "title": "super corporate tax evader",
+   "dev": "osuika",
+   "img": "https://img.itch.zone/aW1nLzEwOTA1MjIzLnBuZw==/315x250%23c/bD%2F4ME.png",
+   "url": "https://osuika.itch.io/super-corporate-tax-evader-playdate",
+   "price": null,
+   "free": true,
    "sale": null,
    "genres": [
-    "Simulation"
+    "Action"
    ],
-   "text": "A real-time narrative-driven social sim about starting up a flower shop made exclusively for Playdate.",
-   "rating": 4.77,
-   "rcount": 77,
+   "text": "shred all your documents and don't let the tax lawyers catch you",
+   "rating": 4.66,
+   "rcount": 35,
    "ranks": {
-    "popular": 8,
-    "top": 4,
-    "sellers": 57
+    "popular": 10,
+    "top": 32,
+    "sellers": 70,
+    "free": 6
    },
    "firstSeen": null
   },
@@ -2507,31 +2598,54 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "popular": 9,
-    "free": 4
+    "popular": 11,
+    "free": 7
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1679023",
+   "id": "itch:1584601",
    "src": "itch",
-   "title": "Stars of the Screen",
-   "dev": "Mouflon Cloud",
-   "img": "https://img.itch.zone/aW1nLzEyNTI4MTkzLmpwZw==/315x250%23c/7r3ZwH.jpg",
-   "url": "https://mouflon-cloud.itch.io/stars-of-the-screen",
-   "price": "$3.50",
+   "title": "Skwish for Playdate",
+   "dev": "pawprints",
+   "img": "https://img.itch.zone/aW1nLzExOTc1MDgwLnBuZw==/315x250%23c/m5PrSZ.png",
+   "url": "https://pawprints.itch.io/skwish-playdate",
+   "price": "$5",
    "free": false,
-   "sale": "-30%",
+   "sale": null,
    "genres": [
     "Puzzle"
    ],
-   "text": "A game of relaxation, loading, and [REDACTED]",
-   "rating": 4.74,
-   "rcount": 19,
+   "text": "Satisfying puzzle game (free demo available)",
+   "rating": 4.8,
+   "rcount": 40,
    "ranks": {
-    "popular": 10,
-    "top": 39,
-    "sale": 4
+    "popular": 12,
+    "top": 11,
+    "sellers": 69
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1224132",
+   "src": "itch",
+   "title": "Bloom",
+   "dev": "RNG Party Games",
+   "img": "https://img.itch.zone/aW1nLzgzNjEwMzIucG5n/315x250%23c/CA1QLb.png",
+   "url": "https://rngpartygames.itch.io/bloom",
+   "price": "$9.99",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Simulation"
+   ],
+   "text": "A real-time narrative-driven social sim about starting up a flower shop made exclusively for Playdate.",
+   "rating": 4.77,
+   "rcount": 77,
+   "ranks": {
+    "popular": 13,
+    "top": 4,
+    "sellers": 59
    },
    "firstSeen": null
   },
@@ -2552,79 +2666,77 @@
    "rating": 5,
    "rcount": 23,
    "ranks": {
-    "popular": 11,
+    "popular": 14,
     "top": 8,
-    "sellers": 60
+    "sellers": 63
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1512145",
+   "id": "itch:1679023",
    "src": "itch",
-   "title": "super corporate tax evader",
-   "dev": "osuika",
-   "img": "https://img.itch.zone/aW1nLzEwOTA1MjIzLnBuZw==/315x250%23c/bD%2F4ME.png",
-   "url": "https://osuika.itch.io/super-corporate-tax-evader-playdate",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Action"
-   ],
-   "text": "shred all your documents and don't let the tax lawyers catch you",
-   "rating": 4.66,
-   "rcount": 35,
-   "ranks": {
-    "popular": 12,
-    "top": 32,
-    "sellers": 67,
-    "free": 5
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1837974",
-   "src": "itch",
-   "title": "Woodland",
-   "dev": "thatsmaik",
-   "img": "https://img.itch.zone/aW1nLzEwNzg1MDQxLmdpZg==/315x250%23c/7WWXlZ.gif",
-   "url": "https://thatsmaik.itch.io/woodland",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Adventure"
-   ],
-   "text": "Tiny island adventure game for the Playdate",
-   "rating": 4.87,
-   "rcount": 15,
-   "ranks": {
-    "popular": 13,
-    "top": 33,
-    "free": 6
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1532303",
-   "src": "itch",
-   "title": "Tapeworm Disco Puzzle Playdate",
-   "dev": "LowtekGames",
-   "img": "https://img.itch.zone/aW1nLzEwNzAyMTAyLnBuZw==/315x250%23c/u2SOrI.png",
-   "url": "https://lowtekgames.itch.io/tapeworm-disco-puzzle-playdate",
-   "price": "$9",
+   "title": "Stars of the Screen",
+   "dev": "Mouflon Cloud",
+   "img": "https://img.itch.zone/aW1nLzEyNTI4MTkzLmpwZw==/315x250%23c/7r3ZwH.jpg",
+   "url": "https://mouflon-cloud.itch.io/stars-of-the-screen",
+   "price": "$3.50",
    "free": false,
-   "sale": null,
+   "sale": "-30%",
    "genres": [
     "Puzzle"
    ],
-   "text": "playdate edition",
-   "rating": 4.79,
-   "rcount": 24,
+   "text": "A game of relaxation, loading, and [REDACTED]",
+   "rating": 4.74,
+   "rcount": 19,
    "ranks": {
-    "popular": 14,
-    "top": 21,
-    "sellers": 70
+    "popular": 15,
+    "top": 39,
+    "sale": 4
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1820653",
+   "src": "itch",
+   "title": "Music Box for Playdate",
+   "dev": "Tizian Zeltner",
+   "img": "https://img.itch.zone/aW1nLzI2OTA3MzI4LmpwZw==/315x250%23c/eEEBrg.jpg",
+   "url": "https://tizian.itch.io/playdate-music-box",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [],
+   "text": "A tiny musical instrument for the Playdate.",
+   "rating": 4.71,
+   "rcount": 28,
+   "ranks": {
+    "popular": 16,
+    "top": 31,
+    "sellers": 54,
+    "free": 8
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1523251",
+   "src": "itch",
+   "title": "Illumination",
+   "dev": "Cadin Batrack",
+   "img": "https://img.itch.zone/aW1nLzg4ODUwMzEucG5n/315x250%23c/wcEzQz.png",
+   "url": "https://cadinb.itch.io/illumination",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Visual Novel"
+   ],
+   "text": "A mini-comic featuring The Botanist",
+   "rating": 4.91,
+   "rcount": 23,
+   "ranks": {
+    "popular": 17,
+    "top": 13,
+    "free": 9
    },
    "firstSeen": null
   },
@@ -2645,31 +2757,8 @@
    "rating": 4.83,
    "rcount": 23,
    "ranks": {
-    "popular": 15,
+    "popular": 18,
     "top": 19
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1583438",
-   "src": "itch",
-   "title": "Reflector",
-   "dev": "King Krab Games",
-   "img": "https://img.itch.zone/aW1nLzk4NzM1OTEucG5n/315x250%23c/2ziduB.png",
-   "url": "https://king-krab-games.itch.io/reflector",
-   "price": "$1.50",
-   "free": false,
-   "sale": "-50%",
-   "genres": [
-    "Action"
-   ],
-   "text": "An action arcade high score chaser made for the Playdate",
-   "rating": 4.89,
-   "rcount": 9,
-   "ranks": {
-    "popular": 16,
-    "top": 54,
-    "sale": 5
    },
    "firstSeen": null
   },
@@ -2690,7 +2779,7 @@
    "rating": 4.97,
    "rcount": 32,
    "ranks": {
-    "popular": 17,
+    "popular": 19,
     "top": 6
    },
    "firstSeen": null
@@ -2712,53 +2801,78 @@
    "rating": 4.88,
    "rcount": 17,
    "ranks": {
-    "popular": 18,
-    "top": 22,
-    "sellers": 43
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1820653",
-   "src": "itch",
-   "title": "Music Box for Playdate",
-   "dev": "Tizian Zeltner",
-   "img": "https://img.itch.zone/aW1nLzI2OTA3MzI4LmpwZw==/315x250%23c/eEEBrg.jpg",
-   "url": "https://tizian.itch.io/playdate-music-box",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [],
-   "text": "A tiny musical instrument for the Playdate.",
-   "rating": 4.71,
-   "rcount": 28,
-   "ranks": {
-    "popular": 19,
-    "top": 31,
-    "sellers": 51,
-    "free": 7
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1986274",
-   "src": "itch",
-   "title": "Voidblazers",
-   "dev": "tkers",
-   "img": "https://img.itch.zone/aW1nLzE5NzU5NjI1LnBuZw==/315x250%23c/QSvHzA.png",
-   "url": "https://tkers.itch.io/voidblazers",
-   "price": "$4",
-   "free": false,
-   "sale": "In bundle",
-   "genres": [
-    "Shooter"
-   ],
-   "text": "A story-driven shoot 'em up for Playdate",
-   "rating": 4.7,
-   "rcount": 10,
-   "ranks": {
     "popular": 20,
-    "top": 52,
+    "top": 23,
+    "sellers": 46
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1532303",
+   "src": "itch",
+   "title": "Tapeworm Disco Puzzle Playdate",
+   "dev": "LowtekGames",
+   "img": "https://img.itch.zone/aW1nLzEwNzAyMTAyLnBuZw==/315x250%23c/u2SOrI.png",
+   "url": "https://lowtekgames.itch.io/tapeworm-disco-puzzle-playdate",
+   "price": "$9",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Puzzle"
+   ],
+   "text": "playdate edition",
+   "rating": 4.79,
+   "rcount": 24,
+   "ranks": {
+    "popular": 21,
+    "top": 21,
+    "sellers": 72
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1583438",
+   "src": "itch",
+   "title": "Reflector",
+   "dev": "King Krab Games",
+   "img": "https://img.itch.zone/aW1nLzk4NzM1OTEucG5n/315x250%23c/2ziduB.png",
+   "url": "https://king-krab-games.itch.io/reflector",
+   "price": "$1.50",
+   "free": false,
+   "sale": "-50%",
+   "genres": [
+    "Action"
+   ],
+   "text": "An action arcade high score chaser made for the Playdate",
+   "rating": 4.89,
+   "rcount": 9,
+   "ranks": {
+    "popular": 22,
+    "top": 54,
+    "sale": 5
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1467549",
+   "src": "itch",
+   "title": "Life’s Too Short",
+   "dev": "Pixel Ghost",
+   "img": "https://img.itch.zone/aW1nLzEzMDAwMzEzLmdpZg==/315x250%23c/wFlVhL.gif",
+   "url": "https://pixel-ghost.itch.io/lifestooshort",
+   "price": "$1.40",
+   "free": false,
+   "sale": "-30%",
+   "genres": [
+    "Adventure"
+   ],
+   "text": "Spooky comedy horror game made for the Playdate console",
+   "rating": 4.91,
+   "rcount": 32,
+   "ranks": {
+    "popular": 23,
+    "top": 9,
+    "sellers": 13,
     "sale": 6
    },
    "firstSeen": null
@@ -2780,31 +2894,31 @@
    "rating": 4.89,
    "rcount": 28,
    "ranks": {
-    "popular": 21,
+    "popular": 24,
     "top": 10
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1584601",
+   "id": "itch:1986274",
    "src": "itch",
-   "title": "Skwish for Playdate",
-   "dev": "pawprints",
-   "img": "https://img.itch.zone/aW1nLzExOTc1MDgwLnBuZw==/315x250%23c/m5PrSZ.png",
-   "url": "https://pawprints.itch.io/skwish-playdate",
-   "price": "$5",
+   "title": "Voidblazers",
+   "dev": "tkers",
+   "img": "https://img.itch.zone/aW1nLzE5NzU5NjI1LnBuZw==/315x250%23c/QSvHzA.png",
+   "url": "https://tkers.itch.io/voidblazers",
+   "price": "$4",
    "free": false,
-   "sale": null,
+   "sale": "In bundle",
    "genres": [
-    "Puzzle"
+    "Shooter"
    ],
-   "text": "Satisfying puzzle game (free demo available)",
-   "rating": 4.8,
-   "rcount": 40,
+   "text": "A story-driven shoot 'em up for Playdate",
+   "rating": 4.7,
+   "rcount": 10,
    "ranks": {
-    "popular": 22,
-    "top": 11,
-    "sellers": 66
+    "popular": 25,
+    "top": 53,
+    "sale": 7
    },
    "firstSeen": null
   },
@@ -2825,53 +2939,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "popular": 23,
-    "free": 8
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:2016215",
-   "src": "itch",
-   "title": "Stream",
-   "dev": "King Krab Games",
-   "img": "https://img.itch.zone/aW1nLzExODU5OTcwLnBuZw==/315x250%23c/hRfRuh.png",
-   "url": "https://king-krab-games.itch.io/stream",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Puzzle"
-   ],
-   "text": "A puzzle game recreation of Flow made for the playdate",
-   "rating": 4.81,
-   "rcount": 16,
-   "ranks": {
-    "popular": 24,
-    "top": 36,
-    "free": 9
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1698466",
-   "src": "itch",
-   "title": "Factory Farming",
-   "dev": "timboe",
-   "img": "https://img.itch.zone/aW1nLzE1MzEwODE4LnBuZw==/315x250%23c/dwjaTu.png",
-   "url": "https://timboe.itch.io/factory-farming",
-   "price": "$5",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Simulation"
-   ],
-   "text": "Free demo. Cultivation meets Automation, only on Playdate.",
-   "rating": 4.79,
-   "rcount": 14,
-   "ranks": {
-    "popular": 25,
-    "top": 42
+    "popular": 26,
+    "free": 10
    },
    "firstSeen": null
   },
@@ -2892,31 +2961,30 @@
    "rating": 4.88,
    "rcount": 16,
    "ranks": {
-    "popular": 26,
-    "top": 29
+    "popular": 27,
+    "top": 28
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1604971",
+   "id": "itch:1698466",
    "src": "itch",
-   "title": "A Balanced Brew",
-   "dev": "FrankbsadGames",
-   "img": "https://img.itch.zone/aW1nLzEyMDk3MjQwLnBuZw==/315x250%23c/yF2BLZ.png",
-   "url": "https://frankbsadgames.itch.io/a-balanced-brew",
-   "price": "$8",
+   "title": "Factory Farming",
+   "dev": "timboe",
+   "img": "https://img.itch.zone/aW1nLzE1MzEwODE4LnBuZw==/315x250%23c/dwjaTu.png",
+   "url": "https://timboe.itch.io/factory-farming",
+   "price": "$5",
    "free": false,
    "sale": null,
    "genres": [
     "Simulation"
    ],
-   "text": "a unicycle-mounted quest for a good coffee",
-   "rating": 4.76,
-   "rcount": 38,
+   "text": "Free demo. Cultivation meets Automation, only on Playdate.",
+   "rating": 4.79,
+   "rcount": 14,
    "ranks": {
-    "popular": 27,
-    "top": 16,
-    "sellers": 62
+    "popular": 28,
+    "top": 42
    },
    "firstSeen": null
   },
@@ -2937,8 +3005,31 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "popular": 28,
-    "sellers": 10
+    "popular": 29,
+    "sellers": 11
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1604971",
+   "src": "itch",
+   "title": "A Balanced Brew",
+   "dev": "FrankbsadGames",
+   "img": "https://img.itch.zone/aW1nLzEyMDk3MjQwLnBuZw==/315x250%23c/yF2BLZ.png",
+   "url": "https://frankbsadgames.itch.io/a-balanced-brew",
+   "price": "$8",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Simulation"
+   ],
+   "text": "a unicycle-mounted quest for a good coffee",
+   "rating": 4.76,
+   "rcount": 38,
+   "ranks": {
+    "popular": 30,
+    "top": 16,
+    "sellers": 65
    },
    "firstSeen": null
   },
@@ -2959,54 +3050,8 @@
    "rating": 4.55,
    "rcount": 11,
    "ranks": {
-    "popular": 29,
-    "top": 64,
-    "sale": 7
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1523251",
-   "src": "itch",
-   "title": "Illumination",
-   "dev": "Cadin Batrack",
-   "img": "https://img.itch.zone/aW1nLzg4ODUwMzEucG5n/315x250%23c/wcEzQz.png",
-   "url": "https://cadinb.itch.io/illumination",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Visual Novel"
-   ],
-   "text": "A mini-comic featuring The Botanist",
-   "rating": 4.91,
-   "rcount": 23,
-   "ranks": {
-    "popular": 30,
-    "top": 13,
-    "free": 10
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1879825",
-   "src": "itch",
-   "title": "Soko",
-   "dev": "tkers",
-   "img": "https://img.itch.zone/aW1nLzExMTI0MzI2LnBuZw==/315x250%23c/Wpea4f.png",
-   "url": "https://tkers.itch.io/soko",
-   "price": "$1",
-   "free": false,
-   "sale": "-50%",
-   "genres": [
-    "Puzzle"
-   ],
-   "text": "A teeny Sokoban for Playdate",
-   "rating": 4.6,
-   "rcount": 10,
-   "ranks": {
     "popular": 31,
-    "top": 58,
+    "top": 64,
     "sale": 8
    },
    "firstSeen": null
@@ -3034,45 +3079,48 @@
    "firstSeen": null
   },
   {
-   "id": "itch:2027050",
+   "id": "itch:1879825",
    "src": "itch",
-   "title": "SOLAR DESCENT",
-   "dev": "qhoang",
-   "img": "https://img.itch.zone/aW1nLzI2NDUwMTAyLnBuZw==/315x250%23c/o8m1Vc.png",
-   "url": "https://qhoang.itch.io/solar-descent",
-   "price": "$5.99",
+   "title": "Soko",
+   "dev": "tkers",
+   "img": "https://img.itch.zone/aW1nLzExMTI0MzI2LnBuZw==/315x250%23c/Wpea4f.png",
+   "url": "https://tkers.itch.io/soko",
+   "price": "$1",
    "free": false,
-   "sale": null,
+   "sale": "-50%",
    "genres": [
-    "Adventure"
+    "Puzzle"
    ],
-   "text": "Action-adventure in the vein of retro Zelda titles.",
-   "rating": 5,
-   "rcount": 11,
+   "text": "A teeny Sokoban for Playdate",
+   "rating": 4.6,
+   "rcount": 10,
    "ranks": {
     "popular": 33,
-    "top": 25
+    "top": 58,
+    "sale": 9
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1682694",
+   "id": "itch:1527309",
    "src": "itch",
-   "title": "Pocket Pets!",
-   "dev": "SquidGod",
-   "img": "https://img.itch.zone/aW1nLzExMTQwOTM2LnBuZw==/315x250%23c/tmHVam.png",
-   "url": "https://squidgod.itch.io/pocket-pets",
-   "price": "$4",
-   "free": false,
+   "title": "You Cannot Go Back!",
+   "dev": "timboe",
+   "img": "https://img.itch.zone/aW1nLzEzNTkwNjk0LnBuZw==/315x250%23c/eUfURR.png",
+   "url": "https://timboe.itch.io/you-cannot-go-back",
+   "price": null,
+   "free": true,
    "sale": null,
-   "genres": [],
-   "text": "A virtual pet game for the Playdate",
-   "rating": 4.93,
-   "rcount": 14,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "A game for Playdate. Test your memory, reach the treasure. Keep moving forwards, for you cannot go back!",
+   "rating": 4.46,
+   "rcount": 13,
    "ranks": {
     "popular": 34,
-    "top": 24,
-    "sellers": 63
+    "top": 66,
+    "free": 11
    },
    "firstSeen": null
   },
@@ -3095,8 +3143,73 @@
    "ranks": {
     "popular": 35,
     "newest": 38,
-    "sellers": 14,
-    "sale": 9
+    "sellers": 17,
+    "sale": 10
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1617140",
+   "src": "itch",
+   "title": "OneBit Frogger",
+   "dev": "oscarbraindead",
+   "img": "https://img.itch.zone/aW1nLzk0NjY4NjYucG5n/315x250%23c/bCrG8n.png",
+   "url": "https://oscarbraindead.itch.io/onebit-frogger-playdate",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Action"
+   ],
+   "text": "Classic arcade Frogger gameplay for your PlayDate console",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "popular": 36,
+    "free": 12
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2027050",
+   "src": "itch",
+   "title": "SOLAR DESCENT",
+   "dev": "qhoang",
+   "img": "https://img.itch.zone/aW1nLzI2NDUwMTAyLnBuZw==/315x250%23c/o8m1Vc.png",
+   "url": "https://qhoang.itch.io/solar-descent",
+   "price": "$5.99",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "Action-adventure in the vein of retro Zelda titles.",
+   "rating": 5,
+   "rcount": 11,
+   "ranks": {
+    "popular": 37,
+    "top": 26
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1682694",
+   "src": "itch",
+   "title": "Pocket Pets!",
+   "dev": "SquidGod",
+   "img": "https://img.itch.zone/aW1nLzExMTQwOTM2LnBuZw==/315x250%23c/tmHVam.png",
+   "url": "https://squidgod.itch.io/pocket-pets",
+   "price": "$4",
+   "free": false,
+   "sale": null,
+   "genres": [],
+   "text": "A virtual pet game for the Playdate",
+   "rating": 4.93,
+   "rcount": 14,
+   "ranks": {
+    "popular": 38,
+    "top": 24,
+    "sellers": 66
    },
    "firstSeen": null
   },
@@ -3117,9 +3230,9 @@
    "rating": 4.7,
    "rcount": 20,
    "ranks": {
-    "popular": 36,
+    "popular": 39,
     "top": 41,
-    "sellers": 59
+    "sellers": 62
    },
    "firstSeen": null
   },
@@ -3140,51 +3253,10 @@
    "rating": 4.5,
    "rcount": 10,
    "ranks": {
-    "popular": 37,
+    "popular": 40,
     "top": 67,
-    "sellers": 50,
-    "free": 11
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1585683",
-   "src": "itch",
-   "title": "Fish'n Feathers for Playdate",
-   "dev": "Vogelscript",
-   "img": "https://img.itch.zone/aW1nLzkyNjgxOTgucG5n/315x250%23c/qYTqQU.png",
-   "url": "https://vogelscript.itch.io/fish-n-feathers",
-   "price": "$5",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Action"
-   ],
-   "text": "Fish are falling from the sky in this arcade fishing mashup for Playdate",
-   "rating": 4.89,
-   "rcount": 18,
-   "ranks": {
-    "popular": 38,
-    "top": 20
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1965375",
-   "src": "itch",
-   "title": "Granular",
-   "dev": "Orllewin",
-   "img": "https://img.itch.zone/aW1nLzExNTY1MjU4LnBuZw==/315x250%23c/7p13%2Fn.png",
-   "url": "https://orllewin.itch.io/granular",
-   "price": "$8",
-   "free": false,
-   "sale": null,
-   "genres": [],
-   "text": "An experimental grain sampler.",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "popular": 39
+    "sellers": 53,
+    "free": 13
    },
    "firstSeen": null
   },
@@ -3205,8 +3277,49 @@
    "rating": 4.82,
    "rcount": 11,
    "ranks": {
-    "popular": 40,
+    "popular": 41,
     "top": 45
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1585683",
+   "src": "itch",
+   "title": "Fish'n Feathers for Playdate",
+   "dev": "Vogelscript",
+   "img": "https://img.itch.zone/aW1nLzkyNjgxOTgucG5n/315x250%23c/qYTqQU.png",
+   "url": "https://vogelscript.itch.io/fish-n-feathers",
+   "price": "$5",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Action"
+   ],
+   "text": "Fish are falling from the sky in this arcade fishing mashup for Playdate",
+   "rating": 4.89,
+   "rcount": 18,
+   "ranks": {
+    "popular": 42,
+    "top": 20
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1965375",
+   "src": "itch",
+   "title": "Granular",
+   "dev": "Orllewin",
+   "img": "https://img.itch.zone/aW1nLzExNTY1MjU4LnBuZw==/315x250%23c/7p13%2Fn.png",
+   "url": "https://orllewin.itch.io/granular",
+   "price": "$8",
+   "free": false,
+   "sale": null,
+   "genres": [],
+   "text": "An experimental grain sampler.",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "popular": 43
    },
    "firstSeen": null
   },
@@ -3227,96 +3340,8 @@
    "rating": 5,
    "rcount": 10,
    "ranks": {
-    "popular": 41,
-    "top": 30
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1467549",
-   "src": "itch",
-   "title": "Life’s Too Short",
-   "dev": "Pixel Ghost",
-   "img": "https://img.itch.zone/aW1nLzEzMDAwMzEzLmdpZg==/315x250%23c/wFlVhL.gif",
-   "url": "https://pixel-ghost.itch.io/lifestooshort",
-   "price": "$1.40",
-   "free": false,
-   "sale": "-30%",
-   "genres": [
-    "Adventure"
-   ],
-   "text": "Spooky comedy horror game made for the Playdate console",
-   "rating": 4.91,
-   "rcount": 32,
-   "ranks": {
-    "popular": 42,
-    "top": 9,
-    "sellers": 68,
-    "sale": 10
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1956079",
-   "src": "itch",
-   "title": "The Keyper",
-   "dev": "Cool Lemon Club",
-   "img": "https://img.itch.zone/aW1nLzE1Mjg1MjE1LnBuZw==/315x250%23c/Q37gZi.png",
-   "url": "https://cool-lemon-club.itch.io/the-keyper",
-   "price": "$2.99",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Adventure"
-   ],
-   "text": "A new caretaker in an old, mysterious building. Collect keys and unlock the secrets beneath.",
-   "rating": 5,
-   "rcount": 14,
-   "ranks": {
-    "popular": 43,
-    "top": 17
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1956521",
-   "src": "itch",
-   "title": "Core Fault",
-   "dev": "SquidGod",
-   "img": "https://img.itch.zone/aW1nLzExNTA1MTM5LnBuZw==/315x250%23c/mfo0FA.png",
-   "url": "https://squidgod.itch.io/core-fault",
-   "price": "$6",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Action"
-   ],
-   "text": "A Survivors-like game for the Playdate",
-   "rating": 4.85,
-   "rcount": 13,
-   "ranks": {
     "popular": 44,
-    "top": 38
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1459961",
-   "src": "itch",
-   "title": "ART7 + ART-O-Ween",
-   "dev": "Ledbetter Games",
-   "img": "https://img.itch.zone/aW1nLzEwODA0MzE4LmdpZg==/315x250%23c/p8tyj2.gif",
-   "url": "https://ledbetter-games.itch.io/art7",
-   "price": "$7",
-   "free": false,
-   "sale": null,
-   "genres": [],
-   "text": "1-bit Art Gallery & Spooky Adventure Game for the Playdate console",
-   "rating": 4.67,
-   "rcount": 12,
-   "ranks": {
-    "popular": 45,
-    "top": 51
+    "top": 30
    },
    "firstSeen": null
   },
@@ -3337,8 +3362,30 @@
    "rating": null,
    "rcount": null,
    "ranks": {
+    "popular": 45,
+    "free": 14
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1956521",
+   "src": "itch",
+   "title": "Core Fault",
+   "dev": "SquidGod",
+   "img": "https://img.itch.zone/aW1nLzExNTA1MTM5LnBuZw==/315x250%23c/mfo0FA.png",
+   "url": "https://squidgod.itch.io/core-fault",
+   "price": "$6",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Action"
+   ],
+   "text": "A Survivors-like game for the Playdate",
+   "rating": 4.85,
+   "rcount": 13,
+   "ranks": {
     "popular": 46,
-    "free": 12
+    "top": 38
    },
    "firstSeen": null
   },
@@ -3361,7 +3408,49 @@
    "ranks": {
     "popular": 47,
     "top": 44,
-    "sellers": 61
+    "sellers": 64
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1956079",
+   "src": "itch",
+   "title": "The Keyper",
+   "dev": "Cool Lemon Club",
+   "img": "https://img.itch.zone/aW1nLzE1Mjg1MjE1LnBuZw==/315x250%23c/Q37gZi.png",
+   "url": "https://cool-lemon-club.itch.io/the-keyper",
+   "price": "$2.99",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "A new caretaker in an old, mysterious building. Collect keys and unlock the secrets beneath.",
+   "rating": 5,
+   "rcount": 14,
+   "ranks": {
+    "popular": 48,
+    "top": 17
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1459961",
+   "src": "itch",
+   "title": "ART7 + ART-O-Ween",
+   "dev": "Ledbetter Games",
+   "img": "https://img.itch.zone/aW1nLzEwODA0MzE4LmdpZg==/315x250%23c/p8tyj2.gif",
+   "url": "https://ledbetter-games.itch.io/art7",
+   "price": "$7",
+   "free": false,
+   "sale": null,
+   "genres": [],
+   "text": "1-bit Art Gallery & Spooky Adventure Game for the Playdate console",
+   "rating": 4.67,
+   "rcount": 12,
+   "ranks": {
+    "popular": 49,
+    "top": 51
    },
    "firstSeen": null
   },
@@ -3382,9 +3471,9 @@
    "rating": 4.61,
    "rcount": 18,
    "ranks": {
-    "popular": 48,
+    "popular": 50,
     "top": 50,
-    "free": 13
+    "free": 15
    },
    "firstSeen": null
   },
@@ -3405,74 +3494,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "popular": 49,
-    "sellers": 64
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1527309",
-   "src": "itch",
-   "title": "You Cannot Go Back!",
-   "dev": "timboe",
-   "img": "https://img.itch.zone/aW1nLzEzNTkwNjk0LnBuZw==/315x250%23c/eUfURR.png",
-   "url": "https://timboe.itch.io/you-cannot-go-back",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Adventure"
-   ],
-   "text": "A game for Playdate. Test your memory, reach the treasure. Keep moving forwards, for you cannot go back!",
-   "rating": 4.46,
-   "rcount": 13,
-   "ranks": {
-    "popular": 50,
-    "top": 66,
-    "free": 14
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:2118277",
-   "src": "itch",
-   "title": "Castle Tintagel",
-   "dev": "PixelatedOpus",
-   "img": "https://img.itch.zone/aW1nLzEyNTc5ODUwLnBuZw==/315x250%23c/2xIVAd.png",
-   "url": "https://pixelatedopus.itch.io/castle-tintagel",
-   "price": "$8.99",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Platformer"
-   ],
-   "text": null,
-   "rating": 4.5,
-   "rcount": 12,
-   "ranks": {
     "popular": 51,
-    "top": 65
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:2928021",
-   "src": "itch",
-   "title": "Blop, Your Virtual Buddy",
-   "dev": "TenTibor",
-   "img": "https://img.itch.zone/aW1nLzIwMjA0MzA3LnBuZw==/315x250%23c/wo3xZc.png",
-   "url": "https://tentibor.itch.io/blop",
-   "price": "$5",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Simulation"
-   ],
-   "text": "Nurture the Little Companion in Your Pocket",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "popular": 52
+    "sellers": 67
    },
    "firstSeen": null
   },
@@ -3493,10 +3516,120 @@
    "rating": 4.79,
    "rcount": 29,
    "ranks": {
-    "popular": 53,
+    "popular": 52,
     "top": 18,
-    "sellers": 11,
-    "free": 15
+    "sellers": 12,
+    "free": 16
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1629009",
+   "src": "itch",
+   "title": "Rainblocks",
+   "dev": "sg",
+   "img": "https://img.itch.zone/aW1nLzk1ODU5NDAuZ2lm/315x250%23c/a5wftf.gif",
+   "url": "https://zenzoa.itch.io/rainblocks",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Puzzle"
+   ],
+   "text": "A chill falling blocks game for the Playdate.",
+   "rating": 4.54,
+   "rcount": 26,
+   "ranks": {
+    "popular": 53,
+    "top": 48,
+    "free": 17
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2928021",
+   "src": "itch",
+   "title": "Blop, Your Virtual Buddy",
+   "dev": "TenTibor",
+   "img": "https://img.itch.zone/aW1nLzIwMjA0MzA3LnBuZw==/315x250%23c/wo3xZc.png",
+   "url": "https://tentibor.itch.io/blop",
+   "price": "$5",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Simulation"
+   ],
+   "text": "Nurture the Little Companion in Your Pocket",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "popular": 54
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2928495",
+   "src": "itch",
+   "title": "HEXA",
+   "dev": "Rae",
+   "img": "https://img.itch.zone/aW1nLzIzMzUzMDUzLnBuZw==/315x250%23c/wcOdnw.png",
+   "url": "https://raewtf.itch.io/hexa",
+   "price": "$8",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Puzzle"
+   ],
+   "text": "Board the helm of Starship HEXA, and conquer the universe the only way you know how: shapes.",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "popular": 55
+   },
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "itch:1943217",
+   "src": "itch",
+   "title": "Binairo - Logic Puzzle",
+   "dev": "PocketGames",
+   "img": "https://img.itch.zone/aW1nLzEyMDYwODM5LnBuZw==/315x250%23c/pLYwPc.png",
+   "url": "https://pocketgames.itch.io/binairo",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Puzzle"
+   ],
+   "text": "Easy-to-play logic puzzle",
+   "rating": 4.86,
+   "rcount": 14,
+   "ranks": {
+    "popular": 56,
+    "top": 35,
+    "free": 18
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2118277",
+   "src": "itch",
+   "title": "Castle Tintagel",
+   "dev": "PixelatedOpus",
+   "img": "https://img.itch.zone/aW1nLzEyNTc5ODUwLnBuZw==/315x250%23c/2xIVAd.png",
+   "url": "https://pixelatedopus.itch.io/castle-tintagel",
+   "price": "$8.99",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Platformer"
+   ],
+   "text": null,
+   "rating": 4.5,
+   "rcount": 12,
+   "ranks": {
+    "popular": 57,
+    "top": 65
    },
    "firstSeen": null
   },
@@ -3517,119 +3650,29 @@
    "rating": 4.3,
    "rcount": 20,
    "ranks": {
-    "popular": 54,
+    "popular": 58,
     "top": 72,
-    "free": 16
+    "free": 19
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1629492",
+   "id": "itch:3544290",
    "src": "itch",
-   "title": "Shadow Gadget: Gen2",
-   "dev": "Strangest.io",
-   "img": "https://img.itch.zone/aW1nLzEwNzI3NzA0LmdpZg==/315x250%23c/sU4U0x.gif",
-   "url": "https://thestrangest.itch.io/shadow-gadget",
-   "price": "$13",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Simulation"
-   ],
-   "text": "Shadow Gadget is a passive creature collecting idle game for the Playdate!",
-   "rating": 4.5,
-   "rcount": 14,
-   "ranks": {
-    "popular": 55,
-    "top": 62
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1617140",
-   "src": "itch",
-   "title": "OneBit Frogger",
-   "dev": "oscarbraindead",
-   "img": "https://img.itch.zone/aW1nLzk0NjY4NjYucG5n/315x250%23c/bCrG8n.png",
-   "url": "https://oscarbraindead.itch.io/onebit-frogger-playdate",
+   "title": "Hopper",
+   "dev": "tkers",
+   "img": "https://img.itch.zone/aW1nLzIxMTA1NjA2LnBuZw==/315x250%23c/IqSfUU.png",
+   "url": "https://tkers.itch.io/hopper",
    "price": null,
    "free": true,
    "sale": null,
-   "genres": [
-    "Action"
-   ],
-   "text": "Classic arcade Frogger gameplay for your PlayDate console",
+   "genres": [],
+   "text": "Browse like it’s 1991",
    "rating": null,
    "rcount": null,
-   "ranks": {
-    "popular": 56,
-    "free": 17
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1650041",
-   "src": "itch",
-   "title": "Castle Helios",
-   "dev": "Jongjungbu",
-   "img": "https://img.itch.zone/aW1nLzEwNzMxNDExLnBuZw==/315x250%23c/5WKuGd.png",
-   "url": "https://jongjungbu.itch.io/castle-helios-playdate",
-   "price": "$6.99",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Adventure"
-   ],
-   "text": "Puzzle exploration for Playdate",
-   "rating": 4.5,
-   "rcount": 10,
-   "ranks": {
-    "popular": 57,
-    "top": 68
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1560992",
-   "src": "itch",
-   "title": "Cranky Bird",
-   "dev": "Jerry Verhoeven",
-   "img": "https://img.itch.zone/aW1nLzk2MjI1MDkucG5n/315x250%23c/bohoTe.png",
-   "url": "https://jerryverhoeven.itch.io/cranky-bird",
-   "price": "$1.49",
-   "free": false,
-   "sale": "-50%",
-   "genres": [
-    "Adventure"
-   ],
-   "text": "A flappy adventure with a cranky bird for Playdate.",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "popular": 58,
-    "sale": 11
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1691290",
-   "src": "itch",
-   "title": "Shining Gadget: Gen2",
-   "dev": "Strangest.io",
-   "img": "https://img.itch.zone/aW1nLzEwNzI3Njk4LmdpZg==/315x250%23c/Rp03UV.gif",
-   "url": "https://thestrangest.itch.io/shining-gadget",
-   "price": "$13",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Simulation"
-   ],
-   "text": "Shining Gadget is a passive creature collecting idle game for the Playdate!",
-   "rating": 4.88,
-   "rcount": 8,
    "ranks": {
     "popular": 59,
-    "top": 71
+    "free": 20
    },
    "firstSeen": null
   },
@@ -3656,46 +3699,46 @@
    "firstSeen": null
   },
   {
-   "id": "itch:1463001",
+   "id": "itch:1560992",
    "src": "itch",
-   "title": "CAT WORLD",
-   "dev": "pawprints",
-   "img": "https://img.itch.zone/aW1nLzEwNzUxNTk5LnBuZw==/315x250%23c/egS%2BQZ.png",
-   "url": "https://pawprints.itch.io/cat-world",
-   "price": "$2",
+   "title": "Cranky Bird",
+   "dev": "Jerry Verhoeven",
+   "img": "https://img.itch.zone/aW1nLzk2MjI1MDkucG5n/315x250%23c/bohoTe.png",
+   "url": "https://jerryverhoeven.itch.io/cranky-bird",
+   "price": "$1.49",
    "free": false,
-   "sale": null,
+   "sale": "-50%",
    "genres": [
     "Adventure"
    ],
-   "text": "A tiny epic adventure (free demo available)",
-   "rating": 4.64,
-   "rcount": 11,
+   "text": "A flappy adventure with a cranky bird for Playdate.",
+   "rating": null,
+   "rcount": null,
    "ranks": {
     "popular": 61,
-    "top": 56
+    "sale": 11
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1755910",
+   "id": "itch:1629492",
    "src": "itch",
-   "title": "Along Came a Spider",
-   "dev": "fat nose games",
-   "img": "https://img.itch.zone/aW1nLzEwODE5MDM1LmpwZWc=/315x250%23c/bRi2ZB.jpeg",
-   "url": "https://fat-nose-games.itch.io/along-came-a-spider",
-   "price": "$2",
+   "title": "Shadow Gadget: Gen2",
+   "dev": "Strangest.io",
+   "img": "https://img.itch.zone/aW1nLzEwNzI3NzA0LmdpZg==/315x250%23c/sU4U0x.gif",
+   "url": "https://thestrangest.itch.io/shadow-gadget",
+   "price": "$13",
    "free": false,
    "sale": null,
    "genres": [
-    "Adventure"
+    "Simulation"
    ],
-   "text": "A pocket sized, cranking, top down adventure for Playdate.",
-   "rating": 4.53,
-   "rcount": 15,
+   "text": "Shadow Gadget is a passive creature collecting idle game for the Playdate!",
+   "rating": 4.5,
+   "rcount": 14,
    "ranks": {
     "popular": 62,
-    "top": 57
+    "top": 62
    },
    "firstSeen": null
   },
@@ -3723,66 +3766,6 @@
    "firstSeen": null
   },
   {
-   "id": "itch:1584473",
-   "src": "itch",
-   "title": "Addled",
-   "dev": "playdateStephen",
-   "img": "https://img.itch.zone/aW1nLzEyNTYzOTI0LmdpZg==/315x250%23c/ZmAZPh.gif",
-   "url": "https://playdatestephen.itch.io/addled-playdate",
-   "price": "$2",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Puzzle"
-   ],
-   "text": "Classic 'Puzznic' style puzzling with some new twists",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "popular": 64
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:3544290",
-   "src": "itch",
-   "title": "Hopper",
-   "dev": "tkers",
-   "img": "https://img.itch.zone/aW1nLzIxMTA1NjA2LnBuZw==/315x250%23c/IqSfUU.png",
-   "url": "https://tkers.itch.io/hopper",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [],
-   "text": "Browse like it’s 1991",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "popular": 65,
-    "free": 18
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1900729",
-   "src": "itch",
-   "title": "Tape Looper",
-   "dev": "Orllewin",
-   "img": "https://img.itch.zone/aW1nLzExMzQxMjk5LnBuZw==/315x250%23c/xivgkt.png",
-   "url": "https://orllewin.itch.io/tape-looper",
-   "price": "$4.50",
-   "free": false,
-   "sale": null,
-   "genres": [],
-   "text": "A simple sample looper for Playdate",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "popular": 66
-   },
-   "firstSeen": "2026-12-16"
-  },
-  {
    "id": "itch:1599885",
    "src": "itch",
    "title": "Rachel's Game Pack (for Playdate)",
@@ -3799,8 +3782,117 @@
    "rating": null,
    "rcount": null,
    "ranks": {
+    "popular": 64,
+    "free": 21
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1650041",
+   "src": "itch",
+   "title": "Castle Helios",
+   "dev": "Jongjungbu",
+   "img": "https://img.itch.zone/aW1nLzEwNzMxNDExLnBuZw==/315x250%23c/5WKuGd.png",
+   "url": "https://jongjungbu.itch.io/castle-helios-playdate",
+   "price": "$6.99",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "Puzzle exploration for Playdate",
+   "rating": 4.5,
+   "rcount": 10,
+   "ranks": {
+    "popular": 65,
+    "top": 68
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1691290",
+   "src": "itch",
+   "title": "Shining Gadget: Gen2",
+   "dev": "Strangest.io",
+   "img": "https://img.itch.zone/aW1nLzEwNzI3Njk4LmdpZg==/315x250%23c/Rp03UV.gif",
+   "url": "https://thestrangest.itch.io/shining-gadget",
+   "price": "$13",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Simulation"
+   ],
+   "text": "Shining Gadget is a passive creature collecting idle game for the Playdate!",
+   "rating": 4.88,
+   "rcount": 8,
+   "ranks": {
+    "popular": 66,
+    "top": 71
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1463001",
+   "src": "itch",
+   "title": "CAT WORLD",
+   "dev": "pawprints",
+   "img": "https://img.itch.zone/aW1nLzEwNzUxNTk5LnBuZw==/315x250%23c/egS%2BQZ.png",
+   "url": "https://pawprints.itch.io/cat-world",
+   "price": "$2",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "A tiny epic adventure (free demo available)",
+   "rating": 4.64,
+   "rcount": 11,
+   "ranks": {
     "popular": 67,
-    "free": 19
+    "top": 56
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1755910",
+   "src": "itch",
+   "title": "Along Came a Spider",
+   "dev": "fat nose games",
+   "img": "https://img.itch.zone/aW1nLzEwODE5MDM1LmpwZWc=/315x250%23c/bRi2ZB.jpeg",
+   "url": "https://fat-nose-games.itch.io/along-came-a-spider",
+   "price": "$2",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "A pocket sized, cranking, top down adventure for Playdate.",
+   "rating": 4.53,
+   "rcount": 15,
+   "ranks": {
+    "popular": 68,
+    "top": 57
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1488959",
+   "src": "itch",
+   "title": "focus 🍅",
+   "dev": "wsabi",
+   "img": "https://img.itch.zone/aW1nLzg2ODAzMTcucG5n/315x250%23c/rgrjHw.png",
+   "url": "https://wsabi.itch.io/focus",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [],
+   "text": "a pomodoro timer on your playdate",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "popular": 69,
+    "sellers": 43,
+    "free": 22
    },
    "firstSeen": null
   },
@@ -3821,34 +3913,30 @@
    "rating": 4.78,
    "rcount": 9,
    "ranks": {
-    "popular": 68,
+    "popular": 70,
     "top": 60,
-    "free": 20
+    "free": 23
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1501299",
+   "id": "itch:1900729",
    "src": "itch",
-   "title": "EYELAND",
-   "dev": "Ron Lent",
-   "img": "https://img.itch.zone/aW1nLzEwODE2MDUzLmpwZw==/315x250%23c/RXo5MZ.jpg",
-   "url": "https://ronlent.itch.io/eyeland",
-   "price": "$2",
+   "title": "Tape Looper",
+   "dev": "Orllewin",
+   "img": "https://img.itch.zone/aW1nLzExMzQxMjk5LnBuZw==/315x250%23c/xivgkt.png",
+   "url": "https://orllewin.itch.io/tape-looper",
+   "price": "$4.50",
    "free": false,
    "sale": null,
-   "genres": [
-    "Adventure"
-   ],
-   "text": "(  ° - °)",
-   "rating": 4.91,
-   "rcount": 78,
+   "genres": [],
+   "text": "A simple sample looper for Playdate",
+   "rating": null,
+   "rcount": null,
    "ranks": {
-    "popular": 69,
-    "top": 1,
-    "sellers": 58
+    "popular": 71
    },
-   "firstSeen": null
+   "firstSeen": "2026-12-16"
   },
   {
    "id": "itch:2796206",
@@ -3867,54 +3955,31 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "popular": 70,
-    "free": 21
+    "popular": 72,
+    "free": 24
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1808876",
+   "id": "itch:5378526",
    "src": "itch",
-   "title": "Gravity Express",
-   "dev": "Nino [Gravity Express]",
-   "img": "https://img.itch.zone/aW1nLzEzMjI0ODI3LnBuZw==/315x250%23c/%2Bg2TLY.png",
-   "url": "https://ninovanhooff.itch.io/gravity-express",
-   "price": "$9.99",
+   "title": "SPIN BRAWL",
+   "dev": "aura, Inc",
+   "img": "https://img.itch.zone/aW1nLzM0MzAzNDMyLnBuZw==/315x250%23c/IUgTZl.png",
+   "url": "https://aura-inc-game.itch.io/spin-brawl",
+   "price": "$10",
    "free": false,
    "sale": null,
    "genres": [
-    "Platformer"
+    "Fighting"
    ],
-   "text": "Battle gravity while transporting cargo",
-   "rating": 4.95,
-   "rcount": 21,
-   "ranks": {
-    "popular": 71,
-    "top": 12
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:2577570",
-   "src": "itch",
-   "title": "Legally Distinct, Planetary Based, Suika Game Clone for Playdate",
-   "dev": "Tom Rhodes",
-   "img": "https://img.itch.zone/aW1nLzE1NDE0MzA3LnBuZw==/315x250%23c/ZMEdIb.png",
-   "url": "https://tommusrhodus.itch.io/legally-distinct-planetary-based-suika-game-clone-for-playdate",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Puzzle"
-   ],
-   "text": "Play the addictive puzzle game on your Playdate, this time with planets!",
+   "text": "A 16-fighter 1-bit brawler for Playdate. Wind the crank, launch rivals into the wall, climb the tower.",
    "rating": null,
    "rcount": null,
    "ranks": {
-    "popular": 72,
-    "free": 22
+    "newest": 1
    },
-   "firstSeen": null
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "itch:5674782",
@@ -3933,7 +3998,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 1
+    "newest": 2
    },
    "firstSeen": "2026-12-20"
   },
@@ -3954,7 +4019,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 2
+    "newest": 3
    },
    "firstSeen": "2026-12-19"
   },
@@ -3975,7 +4040,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 3
+    "newest": 4
    },
    "firstSeen": "2026-12-19"
   },
@@ -3996,7 +4061,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 4
+    "newest": 5
    },
    "firstSeen": "2026-12-19"
   },
@@ -4017,7 +4082,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 5
+    "newest": 6
    },
    "firstSeen": "2026-12-19"
   },
@@ -4038,7 +4103,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 6
+    "newest": 7
    },
    "firstSeen": "2026-12-19"
   },
@@ -4059,7 +4124,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 7
+    "newest": 8
    },
    "firstSeen": "2026-12-19"
   },
@@ -4080,7 +4145,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 8
+    "newest": 9
    },
    "firstSeen": "2026-12-19"
   },
@@ -4101,7 +4166,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 9
+    "newest": 10
    },
    "firstSeen": "2026-12-19"
   },
@@ -4122,7 +4187,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 10
+    "newest": 11
    },
    "firstSeen": "2026-12-19"
   },
@@ -4143,7 +4208,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 11
+    "newest": 12
    },
    "firstSeen": "2026-12-18"
   },
@@ -4164,8 +4229,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 12,
-    "sale": 64
+    "newest": 13,
+    "sale": 70
    },
    "firstSeen": "2026-12-18"
   },
@@ -4186,7 +4251,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 13
+    "newest": 14
    },
    "firstSeen": "2026-12-18"
   },
@@ -4207,7 +4272,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 14
+    "newest": 15
    },
    "firstSeen": "2026-12-17"
   },
@@ -4228,8 +4293,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 15,
-    "sellers": 36
+    "newest": 16,
+    "sellers": 39
    },
    "firstSeen": "2026-12-17"
   },
@@ -4250,7 +4315,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 16
+    "newest": 17
    },
    "firstSeen": "2026-12-16"
   },
@@ -4271,7 +4336,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 17
+    "newest": 18
    },
    "firstSeen": "2026-12-15"
   },
@@ -4292,7 +4357,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 18
+    "newest": 19
    },
    "firstSeen": "2026-12-15"
   },
@@ -4313,7 +4378,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 19
+    "newest": 20
    },
    "firstSeen": null
   },
@@ -4334,7 +4399,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 20
+    "newest": 21
    },
    "firstSeen": null
   },
@@ -4355,7 +4420,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 21
+    "newest": 22
    },
    "firstSeen": null
   },
@@ -4376,7 +4441,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 22
+    "newest": 23
    },
    "firstSeen": null
   },
@@ -4397,7 +4462,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 23
+    "newest": 24
    },
    "firstSeen": null
   },
@@ -4418,8 +4483,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 24,
-    "sellers": 35
+    "newest": 25,
+    "sellers": 38
    },
    "firstSeen": null
   },
@@ -4440,8 +4505,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 25,
-    "sellers": 12
+    "newest": 26,
+    "sellers": 20
    },
    "firstSeen": null
   },
@@ -4460,7 +4525,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 26
+    "newest": 27
    },
    "firstSeen": null
   },
@@ -4481,7 +4546,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 27
+    "newest": 28
    },
    "firstSeen": null
   },
@@ -4502,7 +4567,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 28
+    "newest": 29
    },
    "firstSeen": null
   },
@@ -4523,8 +4588,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 29,
-    "sellers": 38
+    "newest": 30,
+    "sellers": 41
    },
    "firstSeen": null
   },
@@ -4545,8 +4610,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 30,
-    "sale": 54
+    "newest": 31,
+    "sale": 56
    },
    "firstSeen": null
   },
@@ -4567,8 +4632,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 31,
-    "sellers": 42
+    "newest": 32,
+    "sellers": 45
    },
    "firstSeen": null
   },
@@ -4589,7 +4654,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 32
+    "newest": 33
    },
    "firstSeen": null
   },
@@ -4610,8 +4675,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 33,
-    "sale": 56
+    "newest": 34,
+    "sale": 59
    },
    "firstSeen": null
   },
@@ -4632,7 +4697,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 34
+    "newest": 35
    },
    "firstSeen": null
   },
@@ -4651,7 +4716,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 35
+    "newest": 36
    },
    "firstSeen": null
   },
@@ -4672,7 +4737,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "newest": 36
+    "newest": 37
    },
    "firstSeen": null
   },
@@ -4778,7 +4843,7 @@
    "rcount": null,
    "ranks": {
     "newest": 43,
-    "sellers": 31
+    "sellers": 34
    },
    "firstSeen": null
   },
@@ -4821,7 +4886,7 @@
    "rcount": null,
    "ranks": {
     "newest": 45,
-    "sellers": 33
+    "sellers": 36
    },
    "firstSeen": null
   },
@@ -4843,8 +4908,8 @@
    "rcount": null,
    "ranks": {
     "newest": 46,
-    "sellers": 7,
-    "sale": 60
+    "sellers": 8,
+    "sale": 63
    },
    "firstSeen": null
   },
@@ -4927,7 +4992,7 @@
    "rcount": null,
    "ranks": {
     "newest": 50,
-    "sellers": 53
+    "sellers": 56
    },
    "firstSeen": null
   },
@@ -5281,8 +5346,8 @@
    "rcount": null,
    "ranks": {
     "newest": 67,
-    "sellers": 13,
-    "sale": 71
+    "sellers": 26,
+    "sale": 68
    },
    "firstSeen": null
   },
@@ -5390,6 +5455,49 @@
    "firstSeen": null
   },
   {
+   "id": "itch:1501299",
+   "src": "itch",
+   "title": "EYELAND",
+   "dev": "Ron Lent",
+   "img": "https://img.itch.zone/aW1nLzEwODE2MDUzLmpwZw==/315x250%23c/RXo5MZ.jpg",
+   "url": "https://ronlent.itch.io/eyeland",
+   "price": "$2",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "(  ° - °)",
+   "rating": 4.91,
+   "rcount": 78,
+   "ranks": {
+    "top": 1,
+    "sellers": 61
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1808876",
+   "src": "itch",
+   "title": "Gravity Express",
+   "dev": "Nino [Gravity Express]",
+   "img": "https://img.itch.zone/aW1nLzEzMjI0ODI3LnBuZw==/315x250%23c/%2Bg2TLY.png",
+   "url": "https://ninovanhooff.itch.io/gravity-express",
+   "price": "$9.99",
+   "free": false,
+   "sale": null,
+   "genres": [
+    "Platformer"
+   ],
+   "text": "Battle gravity while transporting cargo",
+   "rating": 4.95,
+   "rcount": 21,
+   "ranks": {
+    "top": 12
+   },
+   "firstSeen": null
+  },
+  {
    "id": "itch:1786255",
    "src": "itch",
    "title": "Gatecrasher",
@@ -5407,7 +5515,7 @@
    "rcount": 20,
    "ranks": {
     "top": 14,
-    "free": 33
+    "free": 35
    },
    "firstSeen": null
   },
@@ -5428,7 +5536,7 @@
    "rating": 4.88,
    "rcount": 17,
    "ranks": {
-    "top": 23
+    "top": 22
    },
    "firstSeen": null
   },
@@ -5449,7 +5557,7 @@
    "rating": 5,
    "rcount": 11,
    "ranks": {
-    "top": 26
+    "top": 25
    },
    "firstSeen": null
   },
@@ -5471,7 +5579,7 @@
    "rcount": 25,
    "ranks": {
     "top": 27,
-    "free": 49
+    "free": 37
    },
    "firstSeen": null
   },
@@ -5492,8 +5600,8 @@
    "rating": 4.88,
    "rcount": 16,
    "ranks": {
-    "top": 28,
-    "free": 59
+    "top": 29,
+    "free": 60
    },
    "firstSeen": null
   },
@@ -5515,29 +5623,7 @@
    "rcount": 23,
    "ranks": {
     "top": 34,
-    "free": 43
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1943217",
-   "src": "itch",
-   "title": "Binairo - Logic Puzzle",
-   "dev": "PocketGames",
-   "img": "https://img.itch.zone/aW1nLzEyMDYwODM5LnBuZw==/315x250%23c/pLYwPc.png",
-   "url": "https://pocketgames.itch.io/binairo",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Puzzle"
-   ],
-   "text": "Easy-to-play logic puzzle",
-   "rating": 4.86,
-   "rcount": 14,
-   "ranks": {
-    "top": 35,
-    "free": 23
+    "free": 44
    },
    "firstSeen": null
   },
@@ -5559,7 +5645,7 @@
    "rcount": 20,
    "ranks": {
     "top": 37,
-    "free": 44
+    "free": 33
    },
    "firstSeen": null
   },
@@ -5602,29 +5688,7 @@
    "rcount": 22,
    "ranks": {
     "top": 46,
-    "free": 56
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1629009",
-   "src": "itch",
-   "title": "Rainblocks",
-   "dev": "sg",
-   "img": "https://img.itch.zone/aW1nLzk1ODU5NDAuZ2lm/315x250%23c/a5wftf.gif",
-   "url": "https://zenzoa.itch.io/rainblocks",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Puzzle"
-   ],
-   "text": "A chill falling blocks game for the Playdate.",
-   "rating": 4.54,
-   "rcount": 26,
-   "ranks": {
-    "top": 48,
-    "free": 29
+    "free": 59
    },
    "firstSeen": null
   },
@@ -5646,7 +5710,7 @@
    "rcount": 15,
    "ranks": {
     "top": 49,
-    "free": 52
+    "free": 42
    },
    "firstSeen": null
   },
@@ -5689,8 +5753,7 @@
    "rating": 4.78,
    "rcount": 9,
    "ranks": {
-    "top": 61,
-    "free": 71
+    "top": 61
    },
    "firstSeen": null
   },
@@ -5733,7 +5796,7 @@
    "rcount": 8,
    "ranks": {
     "top": 69,
-    "free": 57
+    "free": 52
    },
    "firstSeen": null
   },
@@ -5775,7 +5838,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 2,
+    "sellers": 3,
     "sale": 12
    },
    "firstSeen": null
@@ -5795,7 +5858,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 3
+    "sellers": 4
    },
    "firstSeen": "2026-12-19"
   },
@@ -5816,8 +5879,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 4,
-    "sale": 53
+    "sellers": 5,
+    "sale": 57
    },
    "firstSeen": "2026-12-17"
   },
@@ -5838,8 +5901,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 6,
-    "sale": 14
+    "sellers": 7,
+    "sale": 13
    },
    "firstSeen": "2026-12-18"
   },
@@ -5860,8 +5923,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 8,
-    "sale": 62
+    "sellers": 9,
+    "sale": 67
    },
    "firstSeen": "2026-12-17"
   },
@@ -5882,9 +5945,51 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 9
+    "sellers": 10
    },
    "firstSeen": "2026-12-16"
+  },
+  {
+   "id": "itch:4911730",
+   "src": "itch",
+   "title": "BowlDrive",
+   "dev": "Miracula Works",
+   "img": "https://img.itch.zone/aW1nLzI5MzY3NDQ2LmdpZg==/315x250%23c/bIzhtu.gif",
+   "url": "https://miracula-works.itch.io/bowldrive-3d",
+   "price": "$3.20",
+   "free": false,
+   "sale": "-20%",
+   "genres": [
+    "Sports"
+   ],
+   "text": "A driving game where the finish line is ten pins",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sellers": 14
+   },
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "itch:5309201",
+   "src": "itch",
+   "title": "Struck Out",
+   "dev": "Calade Games",
+   "img": "https://img.itch.zone/aW1nLzMxODkzMjUyLmdpZg==/315x250%23c/WKvTVD.gif",
+   "url": "https://caladegames.itch.io/struck-out",
+   "price": "$0.99",
+   "free": false,
+   "sale": "-50%",
+   "genres": [
+    "Strategy"
+   ],
+   "text": "An ink-and-paper tactics RPG for Playdate. Every name in the chronicle can be crossed out — including yours.",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sellers": 16
+   },
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "itch:4997529",
@@ -5903,8 +6008,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 16,
-    "sale": 32
+    "sellers": 18,
+    "sale": 26
    },
    "firstSeen": "2026-12-18"
   },
@@ -5925,7 +6030,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 17
+    "sellers": 19
    },
    "firstSeen": "2026-12-20"
   },
@@ -5946,8 +6051,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 19,
-    "sale": 57
+    "sellers": 21,
+    "sale": 58
    },
    "firstSeen": "2026-12-19"
   },
@@ -5968,7 +6073,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 20
+    "sellers": 22
    },
    "firstSeen": null
   },
@@ -5989,7 +6094,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 21
+    "sellers": 23
    },
    "firstSeen": "2026-12-19"
   },
@@ -6010,7 +6115,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 22
+    "sellers": 24
    },
    "firstSeen": null
   },
@@ -6031,7 +6136,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 23
+    "sellers": 25
    },
    "firstSeen": null
   },
@@ -6052,7 +6157,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 24
+    "sellers": 27
    },
    "firstSeen": "2026-12-19"
   },
@@ -6071,7 +6176,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 25
+    "sellers": 28
    },
    "firstSeen": "2026-12-19"
   },
@@ -6090,7 +6195,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 26
+    "sellers": 29
    },
    "firstSeen": "2026-12-19"
   },
@@ -6111,8 +6216,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 27,
-    "sale": 30
+    "sellers": 30,
+    "sale": 33
    },
    "firstSeen": "2026-12-18"
   },
@@ -6131,7 +6236,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 28
+    "sellers": 31
    },
    "firstSeen": "2026-12-19"
   },
@@ -6152,8 +6257,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 29,
-    "free": 61
+    "sellers": 32,
+    "free": 56
    },
    "firstSeen": null
   },
@@ -6172,7 +6277,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 30
+    "sellers": 33
    },
    "firstSeen": null
   },
@@ -6193,7 +6298,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 32
+    "sellers": 35
    },
    "firstSeen": "2026-12-18"
   },
@@ -6214,8 +6319,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 34,
-    "sale": 29
+    "sellers": 37,
+    "sale": 31
    },
    "firstSeen": "2026-12-18"
   },
@@ -6236,8 +6341,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 37,
-    "sale": 51
+    "sellers": 40,
+    "sale": 43
    },
    "firstSeen": null
   },
@@ -6258,29 +6363,9 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 39
+    "sellers": 42
    },
    "firstSeen": "2026-12-16"
-  },
-  {
-   "id": "itch:1488959",
-   "src": "itch",
-   "title": "focus 🍅",
-   "dev": "wsabi",
-   "img": "https://img.itch.zone/aW1nLzg2ODAzMTcucG5n/315x250%23c/rgrjHw.png",
-   "url": "https://wsabi.itch.io/focus",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [],
-   "text": "a pomodoro timer on your playdate",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sellers": 40,
-    "free": 24
-   },
-   "firstSeen": null
   },
   {
    "id": "itch:3455635",
@@ -6299,7 +6384,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 41
+    "sellers": 44
    },
    "firstSeen": null
   },
@@ -6320,28 +6405,9 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 44
+    "sellers": 47
    },
    "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "itch:3693351",
-   "src": "itch",
-   "title": "RuneLoop (beta)",
-   "dev": "XaniaLasagna",
-   "img": "https://img.itch.zone/aW1nLzMzNzg3MDEwLnBuZw==/315x250%23c/SrLczk.png",
-   "url": "https://xanialasagna.itch.io/runeloop-beta",
-   "price": "$2",
-   "free": false,
-   "sale": "-50%",
-   "genres": [],
-   "text": null,
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sellers": 45
-   },
-   "firstSeen": null
   },
   {
    "id": "itch:1688291",
@@ -6360,7 +6426,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 46
+    "sellers": 48
    },
    "firstSeen": "2026-12-15"
   },
@@ -6381,7 +6447,26 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 47
+    "sellers": 49
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:3693351",
+   "src": "itch",
+   "title": "RuneLoop (beta)",
+   "dev": "XaniaLasagna",
+   "img": "https://img.itch.zone/aW1nLzMzNzg3MDEwLnBuZw==/315x250%23c/SrLczk.png",
+   "url": "https://xanialasagna.itch.io/runeloop-beta",
+   "price": "$2",
+   "free": false,
+   "sale": "-50%",
+   "genres": [],
+   "text": null,
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sellers": 50
    },
    "firstSeen": null
   },
@@ -6402,7 +6487,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 48
+    "sellers": 51
    },
    "firstSeen": "2026-12-15"
   },
@@ -6423,8 +6508,8 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 49,
-    "sale": 59
+    "sellers": 52,
+    "sale": 62
    },
    "firstSeen": null
   },
@@ -6445,7 +6530,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 52
+    "sellers": 55
    },
    "firstSeen": null
   },
@@ -6464,7 +6549,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 54
+    "sellers": 57
    },
    "firstSeen": null
   },
@@ -6485,7 +6570,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 55
+    "sellers": 58
    },
    "firstSeen": null
   },
@@ -6506,7 +6591,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 56
+    "sellers": 60
    },
    "firstSeen": null
   },
@@ -6527,7 +6612,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 65
+    "sellers": 68
    },
    "firstSeen": null
   },
@@ -6548,49 +6633,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sellers": 69
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1593335",
-   "src": "itch",
-   "title": "Pool",
-   "dev": "Zachary Snyder",
-   "img": "https://img.itch.zone/aW1nLzkzNjI3NjYucG5n/315x250%23c/lT2kAA.png",
-   "url": "https://the3dprintist.itch.io/pool-playdate",
-   "price": "$1",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Simulation"
-   ],
-   "text": null,
-   "rating": null,
-   "rcount": null,
-   "ranks": {
     "sellers": 71
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1104771",
-   "src": "itch",
-   "title": "Daily Driver (Tech Demo)",
-   "dev": "gingerbeardman",
-   "img": "https://img.itch.zone/aW1nLzg4NTk5MTkucG5n/315x250%23c/i7aNCH.png",
-   "url": "https://gingerbeardman.itch.io/daily-driver",
-   "price": "$6",
-   "free": false,
-   "sale": null,
-   "genres": [
-    "Racing"
-   ],
-   "text": "A fast-paced arcade driving game with a sense of humour and lots of tiny vehicles, for Playdate.",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sellers": 72
    },
    "firstSeen": null
   },
@@ -6614,6 +6657,27 @@
    "firstSeen": null
   },
   {
+   "id": "itch:2577570",
+   "src": "itch",
+   "title": "Legally Distinct, Planetary Based, Suika Game Clone for Playdate",
+   "dev": "Tom Rhodes",
+   "img": "https://img.itch.zone/aW1nLzE1NDE0MzA3LnBuZw==/315x250%23c/ZMEdIb.png",
+   "url": "https://tommusrhodus.itch.io/legally-distinct-planetary-based-suika-game-clone-for-playdate",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Puzzle"
+   ],
+   "text": "Play the addictive puzzle game on your Playdate, this time with planets!",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 26
+   },
+   "firstSeen": null
+  },
+  {
    "id": "itch:1605404",
    "src": "itch",
    "title": "Playorama",
@@ -6628,7 +6692,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "free": 26
+    "free": 27
    },
    "firstSeen": null
   },
@@ -6649,7 +6713,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "free": 27
+    "free": 28
    },
    "firstSeen": null
   },
@@ -6668,7 +6732,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "free": 28
+    "free": 29
    },
    "firstSeen": null
   },
@@ -6692,6 +6756,48 @@
    "firstSeen": null
   },
   {
+   "id": "itch:1592711",
+   "src": "itch",
+   "title": "Absence makes...",
+   "dev": "Pixel Ghost",
+   "img": "https://img.itch.zone/aW1nLzkzMTIwNjEucG5n/315x250%23c/1PayOp.png",
+   "url": "https://pixel-ghost.itch.io/absence-makes",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Visual Novel"
+   ],
+   "text": "An interactive poem made for Playdate",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 32
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1820399",
+   "src": "itch",
+   "title": "A Deep Dive",
+   "dev": "PossiblyAxolotl",
+   "img": "https://img.itch.zone/aW1nLzEwNjkyMDgxLnBuZw==/315x250%23c/kKD41e.png",
+   "url": "https://possiblyaxolotl.itch.io/a-deep-dive",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Action"
+   ],
+   "text": "a game made for PlayJam 2 about piloting a submarine",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 34
+   },
+   "firstSeen": "2026-12-15"
+  },
+  {
    "id": "itch:2467315",
    "src": "itch",
    "title": "Funny Racer",
@@ -6708,91 +6814,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "free": 32
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1659055",
-   "src": "itch",
-   "title": "your boss is calling",
-   "dev": "osuika",
-   "img": "https://img.itch.zone/aW1nLzk3NjMyNDYucG5n/315x250%23c/v70cmm.png",
-   "url": "https://osuika.itch.io/begone-meetings-i-sleep",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Action"
-   ],
-   "text": "try to work while falling asleep",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 34
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1359887",
-   "src": "itch",
-   "title": "Sprout",
-   "dev": "RNG Party Games",
-   "img": "https://img.itch.zone/aW1nLzc5MTY3OTAucG5n/315x250%23c/KEsuBV.png",
-   "url": "https://rngpartygames.itch.io/sprout",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Adventure"
-   ],
-   "text": "An action adventure game made for Playdate Pulp in 72 hours",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 35
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:2005677",
-   "src": "itch",
-   "title": "Tochi [T.U.N.R]",
-   "dev": "SN-Studios",
-   "img": "https://img.itch.zone/aW1nLzExODY1NzgyLmpwZWc=/315x250%23c/twg0LL.jpeg",
-   "url": "https://sn-studios.itch.io/tochi-tunr",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Adventure"
-   ],
-   "text": "A remake of an Action-Adventure game for the Playdate!",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
     "free": 36
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1919586",
-   "src": "itch",
-   "title": "Chek: 2 or 4 Player Playdate Board Game",
-   "dev": "Ledbetter Games",
-   "img": "https://img.itch.zone/aW1nLzExMzA3NzI1LnBuZw==/315x250%23c/v0yUi0.png",
-   "url": "https://ledbetter-games.itch.io/chek",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Strategy"
-   ],
-   "text": "Chek is an original 2 or 4 player pass n play board game for the Playdate",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 37
    },
    "firstSeen": null
   },
@@ -6816,23 +6838,86 @@
    "firstSeen": null
   },
   {
-   "id": "itch:2835978",
+   "id": "itch:1359887",
    "src": "itch",
-   "title": "Terratopia: March of The Demon King",
-   "dev": "KodiakGamesATX",
-   "img": "https://img.itch.zone/aW1nLzIwMTQ4OTY3LnBuZw==/315x250%23c/uMKzNf.png",
-   "url": "https://kodiakgamesatx.itch.io/terratopiamotdk",
+   "title": "Sprout",
+   "dev": "RNG Party Games",
+   "img": "https://img.itch.zone/aW1nLzc5MTY3OTAucG5n/315x250%23c/KEsuBV.png",
+   "url": "https://rngpartygames.itch.io/sprout",
    "price": null,
    "free": true,
    "sale": null,
    "genres": [
-    "Puzzle"
+    "Adventure"
    ],
-   "text": "A Choose Your Own Adventure and Love Letter to the RPGs of Your Childhood",
+   "text": "An action adventure game made for Playdate Pulp in 72 hours",
    "rating": null,
    "rcount": null,
    "ranks": {
     "free": 39
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1919586",
+   "src": "itch",
+   "title": "Chek: 2 or 4 Player Playdate Board Game",
+   "dev": "Ledbetter Games",
+   "img": "https://img.itch.zone/aW1nLzExMzA3NzI1LnBuZw==/315x250%23c/v0yUi0.png",
+   "url": "https://ledbetter-games.itch.io/chek",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Strategy"
+   ],
+   "text": "Chek is an original 2 or 4 player pass n play board game for the Playdate",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 40
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2005677",
+   "src": "itch",
+   "title": "Tochi [T.U.N.R]",
+   "dev": "SN-Studios",
+   "img": "https://img.itch.zone/aW1nLzExODY1NzgyLmpwZWc=/315x250%23c/twg0LL.jpeg",
+   "url": "https://sn-studios.itch.io/tochi-tunr",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "A remake of an Action-Adventure game for the Playdate!",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 41
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1659055",
+   "src": "itch",
+   "title": "your boss is calling",
+   "dev": "osuika",
+   "img": "https://img.itch.zone/aW1nLzk3NjMyNDYucG5n/315x250%23c/v70cmm.png",
+   "url": "https://osuika.itch.io/begone-meetings-i-sleep",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Action"
+   ],
+   "text": "try to work while falling asleep",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 43
    },
    "firstSeen": null
   },
@@ -6853,87 +6938,24 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "free": 40
+    "free": 45
    },
    "firstSeen": null
   },
   {
-   "id": "itch:1822392",
+   "id": "itch:2835978",
    "src": "itch",
-   "title": "Crown of Zephyr",
-   "dev": "Jongjungbu",
-   "img": "https://img.itch.zone/aW1nLzEwNjk4MzgyLnBuZw==/315x250%23c/e66BwR.png",
-   "url": "https://jongjungbu.itch.io/crown-of-zephyr-playdate",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Role Playing"
-   ],
-   "text": "PlayJam 2 RPG Entry",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 41
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:2443580",
-   "src": "itch",
-   "title": "Winnie-the-Pooh Mini Mahjong",
-   "dev": "Nathan Korth",
-   "img": "https://img.itch.zone/aW1nLzE0NjY3ODkwLnBuZw==/315x250%23c/5tauBu.png",
-   "url": "https://nkorth.itch.io/pooh-mini-mahjong",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Card Game"
-   ],
-   "text": "Build a high-scoring hand, and steal a tile to win!",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 42
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:2358311",
-   "src": "itch",
-   "title": "Quandino",
-   "dev": "tedbrakob",
-   "img": "https://img.itch.zone/aW1nLzEzOTY5OTk5LnBuZw==/315x250%23c/FC6C%2Fb.png",
-   "url": "https://tedbrakob.itch.io/quandino",
+   "title": "Terratopia: March of The Demon King",
+   "dev": "KodiakGamesATX",
+   "img": "https://img.itch.zone/aW1nLzIwMTQ4OTY3LnBuZw==/315x250%23c/uMKzNf.png",
+   "url": "https://kodiakgamesatx.itch.io/terratopiamotdk",
    "price": null,
    "free": true,
    "sale": null,
    "genres": [
     "Puzzle"
    ],
-   "text": "Falling-blocks game for playdate",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 45
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:3021674",
-   "src": "itch",
-   "title": "XTRIS",
-   "dev": "fletch",
-   "img": "https://img.itch.zone/aW1nLzE4MjcxNzQ3LmdpZg==/315x250%23c/SF1lg4.gif",
-   "url": "https://fletchmakesstuff.itch.io/pdxtris",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Action"
-   ],
-   "text": "An arcade dexterity game for Playdate! Collect as many X's as you can in 60 seconds!",
+   "text": "A Choose Your Own Adventure and Love Letter to the RPGs of Your Childhood",
    "rating": null,
    "rcount": null,
    "ranks": {
@@ -6963,19 +6985,19 @@
    "firstSeen": null
   },
   {
-   "id": "itch:1592711",
+   "id": "itch:1822392",
    "src": "itch",
-   "title": "Absence makes...",
-   "dev": "Pixel Ghost",
-   "img": "https://img.itch.zone/aW1nLzkzMTIwNjEucG5n/315x250%23c/1PayOp.png",
-   "url": "https://pixel-ghost.itch.io/absence-makes",
+   "title": "Crown of Zephyr",
+   "dev": "Jongjungbu",
+   "img": "https://img.itch.zone/aW1nLzEwNjk4MzgyLnBuZw==/315x250%23c/e66BwR.png",
+   "url": "https://jongjungbu.itch.io/crown-of-zephyr-playdate",
    "price": null,
    "free": true,
    "sale": null,
    "genres": [
-    "Visual Novel"
+    "Role Playing"
    ],
-   "text": "An interactive poem made for Playdate",
+   "text": "PlayJam 2 RPG Entry",
    "rating": null,
    "rcount": null,
    "ranks": {
@@ -6984,40 +7006,61 @@
    "firstSeen": null
   },
   {
-   "id": "itch:1899277",
+   "id": "itch:2443580",
    "src": "itch",
-   "title": "UPWARD for Playdate",
-   "dev": "DanB91",
-   "img": "https://img.itch.zone/aW1nLzExMTczNTczLnBuZw==/315x250%23c/3wdb4m.png",
-   "url": "https://danb91.itch.io/upward-for-playdate",
+   "title": "Winnie-the-Pooh Mini Mahjong",
+   "dev": "Nathan Korth",
+   "img": "https://img.itch.zone/aW1nLzE0NjY3ODkwLnBuZw==/315x250%23c/5tauBu.png",
+   "url": "https://nkorth.itch.io/pooh-mini-mahjong",
    "price": null,
    "free": true,
    "sale": null,
    "genres": [
-    "Platformer"
+    "Card Game"
    ],
-   "text": "This a port of Matthias Falk's UPWARD for the Playdate handheld!",
+   "text": "Build a high-scoring hand, and steal a tile to win!",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 49
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2358311",
+   "src": "itch",
+   "title": "Quandino",
+   "dev": "tedbrakob",
+   "img": "https://img.itch.zone/aW1nLzEzOTY5OTk5LnBuZw==/315x250%23c/FC6C%2Fb.png",
+   "url": "https://tedbrakob.itch.io/quandino",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Puzzle"
+   ],
+   "text": "Falling-blocks game for playdate",
    "rating": null,
    "rcount": null,
    "ranks": {
     "free": 50
    },
-   "firstSeen": "2026-12-19"
+   "firstSeen": null
   },
   {
-   "id": "itch:4269195",
+   "id": "itch:3021674",
    "src": "itch",
-   "title": "POWER OFF",
-   "dev": "freds72",
-   "img": "https://img.itch.zone/aW1nLzI1NDQ1Njc5LnBuZw==/315x250%23c/53WJcz.png",
-   "url": "https://freds72.itch.io/power-off",
+   "title": "XTRIS",
+   "dev": "fletch",
+   "img": "https://img.itch.zone/aW1nLzE4MjcxNzQ3LmdpZg==/315x250%23c/SF1lg4.gif",
+   "url": "https://fletchmakesstuff.itch.io/pdxtris",
    "price": null,
    "free": true,
    "sale": null,
    "genres": [
     "Action"
    ],
-   "text": "First Person Shooter for Playdate",
+   "text": "An arcade dexterity game for Playdate! Collect as many X's as you can in 60 seconds!",
    "rating": null,
    "rcount": null,
    "ranks": {
@@ -7047,221 +7090,44 @@
    "firstSeen": null
   },
   {
-   "id": "itch:4060462",
+   "id": "itch:1899277",
    "src": "itch",
-   "title": "helloyellow",
-   "dev": "Jon Simantov",
-   "img": "https://img.itch.zone/aW1nLzI1MTE5ODA0LnBuZw==/315x250%23c/4HEZ3K.png",
-   "url": "https://jonsimantov.itch.io/helloyellow",
+   "title": "UPWARD for Playdate",
+   "dev": "DanB91",
+   "img": "https://img.itch.zone/aW1nLzExMTczNTczLnBuZw==/315x250%23c/3wdb4m.png",
+   "url": "https://danb91.itch.io/upward-for-playdate",
    "price": null,
    "free": true,
    "sale": null,
-   "genres": [],
-   "text": "Voice chat for Playdate",
+   "genres": [
+    "Platformer"
+   ],
+   "text": "This a port of Matthias Falk's UPWARD for the Playdate handheld!",
    "rating": null,
    "rcount": null,
    "ranks": {
     "free": 54
    },
-   "firstSeen": null
+   "firstSeen": "2026-12-19"
   },
   {
-   "id": "itch:2412723",
+   "id": "itch:4269195",
    "src": "itch",
-   "title": "Uncrank'd Magazine App",
-   "dev": "XaniaLasagna",
-   "img": "https://img.itch.zone/aW1nLzMxNzMxMzAzLnBuZw==/315x250%23c/q95YWv.png",
-   "url": "https://xanialasagna.itch.io/uncrankd-zine-app",
+   "title": "POWER OFF",
+   "dev": "freds72",
+   "img": "https://img.itch.zone/aW1nLzI1NDQ1Njc5LnBuZw==/315x250%23c/53WJcz.png",
+   "url": "https://freds72.itch.io/power-off",
    "price": null,
    "free": true,
    "sale": null,
-   "genres": [],
-   "text": null,
+   "genres": [
+    "Action"
+   ],
+   "text": "First Person Shooter for Playdate",
    "rating": null,
    "rcount": null,
    "ranks": {
     "free": 55
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1820399",
-   "src": "itch",
-   "title": "A Deep Dive",
-   "dev": "PossiblyAxolotl",
-   "img": "https://img.itch.zone/aW1nLzEwNjkyMDgxLnBuZw==/315x250%23c/kKD41e.png",
-   "url": "https://possiblyaxolotl.itch.io/a-deep-dive",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Action"
-   ],
-   "text": "a game made for PlayJam 2 about piloting a submarine",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 58
-   },
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "itch:1483288",
-   "src": "itch",
-   "title": "relax 🌱",
-   "dev": "wsabi",
-   "img": "https://img.itch.zone/aW1nLzg2NjQ4NjUucG5n/315x250%23c/0C4Qml.png",
-   "url": "https://wsabi.itch.io/relax",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [],
-   "text": "breathing exercises on your playdate",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 60
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:2782922",
-   "src": "itch",
-   "title": "Playdate Farming Sim Demo",
-   "dev": "schwarnhild",
-   "img": "https://img.itch.zone/aW1nLzIxNzg4MTczLmdpZg==/315x250%23c/EAn3Px.gif",
-   "url": "https://schwarnhild.itch.io/tini-shepherd-prototype",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [],
-   "text": "A small prototype for a farming game made for the PlayDate with Pulp",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 62
-   },
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "itch:2695032",
-   "src": "itch",
-   "title": "DUCK GAME",
-   "dev": "osuika",
-   "img": "https://img.itch.zone/aW1nLzE2MDY5MzI5LmdpZg==/315x250%23c/Z%2B1ZuY.gif",
-   "url": "https://osuika.itch.io/ducks",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Adventure"
-   ],
-   "text": "join the ducks on their cute journey for world domination",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 63
-   },
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "itch:2077666",
-   "src": "itch",
-   "title": "Noodles & Love (release 1.1 - for playdate)",
-   "dev": "Raccoon Formality",
-   "img": "https://img.itch.zone/aW1nLzEyMjczMTY0LmdpZg==/315x250%23c/O31423.gif",
-   "url": "https://raccoon-formality.itch.io/noodles-and-love",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Visual Novel"
-   ],
-   "text": "Gay furry visual novel dating sim for the Panic Playdate handheld.",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 64
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1767660",
-   "src": "itch",
-   "title": "Hillslide",
-   "dev": "Benzalo",
-   "img": "https://img.itch.zone/aW1nLzE0MzU2Mjg3LnBuZw==/315x250%23c/87CElj.png",
-   "url": "https://benzalo.itch.io/hillslide",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [],
-   "text": null,
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 65
-   },
-   "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "itch:3289495",
-   "src": "itch",
-   "title": "Duel Of Shadows",
-   "dev": "Dom",
-   "img": "https://img.itch.zone/aW1nLzE5NjY3NzI0LnBuZw==/315x250%23c/uQjr0S.png",
-   "url": "https://dominik-haas.itch.io/duel-of-shadows",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Action"
-   ],
-   "text": "Shadows meet with blades. Fight the boss at the end of the dungeon.",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 66
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:1593121",
-   "src": "itch",
-   "title": "Nana's Words",
-   "dev": "Jerry Verhoeven",
-   "img": "https://img.itch.zone/aW1nLzkzMTQ4MjYucG5n/315x250%23c/sfbO%2BK.png",
-   "url": "https://jerryverhoeven.itch.io/nanas-words",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [
-    "Interactive Fiction"
-   ],
-   "text": "Sweet old Nana needs a little help",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 67
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "itch:3313675",
-   "src": "itch",
-   "title": "Crisp Game Lib Portable SDL Port",
-   "dev": "joyrider3774",
-   "img": "https://img.itch.zone/aW1nLzE5NzkxMjg2LnBuZw==/315x250%23c/JF4l7d.png",
-   "url": "https://joyrider3774.itch.io/crisp-game-lib-portable-sdl-port",
-   "price": null,
-   "free": true,
-   "sale": null,
-   "genres": [],
-   "text": "My SDL port of the library with added extras and newly ported games",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "free": 68
    },
    "firstSeen": null
   },
@@ -7282,51 +7148,270 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "free": 69
+    "free": 57
    },
    "firstSeen": null
   },
   {
-   "id": "itch:2272797",
+   "id": "itch:4060462",
    "src": "itch",
-   "title": "Crank & Watch: Octopus",
-   "dev": "Twocells Games",
-   "img": "https://img.itch.zone/aW1nLzEzNDY1NzEyLnBuZw==/315x250%23c/Awv8RU.png",
-   "url": "https://twocells.itch.io/crank-watch-octopus",
+   "title": "helloyellow",
+   "dev": "Jon Simantov",
+   "img": "https://img.itch.zone/aW1nLzI1MTE5ODA0LnBuZw==/315x250%23c/4HEZ3K.png",
+   "url": "https://jonsimantov.itch.io/helloyellow",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [],
+   "text": "Voice chat for Playdate",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 58
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2938542",
+   "src": "itch",
+   "title": "Hammet P.I.",
+   "dev": "jkarpago",
+   "img": "https://img.itch.zone/aW1nLzE3NjA0MzQxLnBuZw==/315x250%23c/KLaVXu.png",
+   "url": "https://jkarpago.itch.io/hammet-pi",
    "price": null,
    "free": true,
    "sale": null,
    "genres": [
-    "Action"
+    "Interactive Fiction"
    ],
-   "text": "Retrieve the treasures from the chest guarded by the octopus.",
+   "text": "You are the new detective of our beloved agency. Solve as many cases as you can so we became proud of you",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 61
+   },
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "itch:1483288",
+   "src": "itch",
+   "title": "relax 🌱",
+   "dev": "wsabi",
+   "img": "https://img.itch.zone/aW1nLzg2NjQ4NjUucG5n/315x250%23c/0C4Qml.png",
+   "url": "https://wsabi.itch.io/relax",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [],
+   "text": "breathing exercises on your playdate",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 62
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2412723",
+   "src": "itch",
+   "title": "Uncrank'd Magazine App",
+   "dev": "XaniaLasagna",
+   "img": "https://img.itch.zone/aW1nLzMxNzMxMzAzLnBuZw==/315x250%23c/q95YWv.png",
+   "url": "https://xanialasagna.itch.io/uncrankd-zine-app",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [],
+   "text": null,
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 63
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1593121",
+   "src": "itch",
+   "title": "Nana's Words",
+   "dev": "Jerry Verhoeven",
+   "img": "https://img.itch.zone/aW1nLzkzMTQ4MjYucG5n/315x250%23c/sfbO%2BK.png",
+   "url": "https://jerryverhoeven.itch.io/nanas-words",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Interactive Fiction"
+   ],
+   "text": "Sweet old Nana needs a little help",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 64
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1465337",
+   "src": "itch",
+   "title": "Snakes (Playdate Pulp)",
+   "dev": "raspberrybrain",
+   "img": "https://img.itch.zone/aW1nLzg1NTA3OTUucG5n/315x250%23c/G8RM%2F7.png",
+   "url": "https://raspberrybrain.itch.io/snakes",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Puzzle"
+   ],
+   "text": "A puzzle game made with Playdate Pulp.",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 65
+   },
+   "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "itch:2782922",
+   "src": "itch",
+   "title": "Playdate Farming Sim Demo",
+   "dev": "schwarnhild",
+   "img": "https://img.itch.zone/aW1nLzIxNzg4MTczLmdpZg==/315x250%23c/EAn3Px.gif",
+   "url": "https://schwarnhild.itch.io/tini-shepherd-prototype",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [],
+   "text": "A small prototype for a farming game made for the PlayDate with Pulp",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 66
+   },
+   "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "itch:2695032",
+   "src": "itch",
+   "title": "DUCK GAME",
+   "dev": "osuika",
+   "img": "https://img.itch.zone/aW1nLzE2MDY5MzI5LmdpZg==/315x250%23c/Z%2B1ZuY.gif",
+   "url": "https://osuika.itch.io/ducks",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Adventure"
+   ],
+   "text": "join the ducks on their cute journey for world domination",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 67
+   },
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "itch:2077666",
+   "src": "itch",
+   "title": "Noodles & Love (release 1.1 - for playdate)",
+   "dev": "Raccoon Formality",
+   "img": "https://img.itch.zone/aW1nLzEyMjczMTY0LmdpZg==/315x250%23c/O31423.gif",
+   "url": "https://raccoon-formality.itch.io/noodles-and-love",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Visual Novel"
+   ],
+   "text": "Gay furry visual novel dating sim for the Panic Playdate handheld.",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 68
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:1767660",
+   "src": "itch",
+   "title": "Hillslide",
+   "dev": "Benzalo",
+   "img": "https://img.itch.zone/aW1nLzE0MzU2Mjg3LnBuZw==/315x250%23c/87CElj.png",
+   "url": "https://benzalo.itch.io/hillslide",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [],
+   "text": null,
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 69
+   },
+   "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "itch:1590100",
+   "src": "itch",
+   "title": "Shopping Spree",
+   "dev": "PossiblyAxolotl",
+   "img": "https://img.itch.zone/aW1nLzEwMjQxNTg3LnBuZw==/315x250%23c/r7ROQy.png",
+   "url": "https://possiblyaxolotl.itch.io/shopping-spree",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [
+    "Survival"
+   ],
+   "text": "I can't remember what I was looking for... if I grab everything here one of them has to be it!",
    "rating": null,
    "rcount": null,
    "ranks": {
     "free": 70
    },
-   "firstSeen": "2026-12-17"
+   "firstSeen": "2026-12-15"
   },
   {
-   "id": "itch:1683881",
+   "id": "itch:3313675",
    "src": "itch",
-   "title": "5 more minutes",
-   "dev": "JacksonWebb",
-   "img": "https://img.itch.zone/aW1nLzk5MTc5NDAucG5n/315x250%23c/tqM8%2FV.png",
-   "url": "https://jacksonwebb.itch.io/5-more-minutes",
+   "title": "Crisp Game Lib Portable SDL Port",
+   "dev": "joyrider3774",
+   "img": "https://img.itch.zone/aW1nLzE5NzkxMjg2LnBuZw==/315x250%23c/JF4l7d.png",
+   "url": "https://joyrider3774.itch.io/crisp-game-lib-portable-sdl-port",
+   "price": null,
+   "free": true,
+   "sale": null,
+   "genres": [],
+   "text": "My SDL port of the library with added extras and newly ported games",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "free": 71
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2308918",
+   "src": "itch",
+   "title": "Piece by Piece",
+   "dev": "Powerdive Games",
+   "img": "https://img.itch.zone/aW1nLzEzNzI3OTUwLnBuZw==/315x250%23c/ej%2FmT3.png",
+   "url": "https://powerdive.itch.io/piece-by-piece",
    "price": null,
    "free": true,
    "sale": null,
    "genres": [
-    "Action"
+    "Puzzle"
    ],
-   "text": "A playdate game: fight against insomnia to get a good night's rest",
+   "text": "Solve a puzzle one piece at a time!",
    "rating": null,
    "rcount": null,
    "ranks": {
     "free": 72
    },
-   "firstSeen": "2026-12-15"
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "itch:2376046",
@@ -7345,7 +7430,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 13
+    "sale": 14
    },
    "firstSeen": "2026-12-17"
   },
@@ -7392,90 +7477,6 @@
    "firstSeen": null
   },
   {
-   "id": "itch:4002043",
-   "src": "itch",
-   "title": "Paco & Lily",
-   "dev": "tkers",
-   "img": "https://img.itch.zone/aW1nLzI0OTIwNzU2LnBuZw==/315x250%23c/WqxrLf.png",
-   "url": "https://tkers.itch.io/paco-and-lily",
-   "price": "$1.50",
-   "free": false,
-   "sale": "-50%",
-   "genres": [
-    "Adventure"
-   ],
-   "text": "Two frogs at a moonlit pond",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 17
-   },
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "itch:1812733",
-   "src": "itch",
-   "title": "Life's Too Short: A Christmas Spirit",
-   "dev": "Pixel Ghost",
-   "img": "https://img.itch.zone/aW1nLzEzMDAwMjg3LmdpZg==/315x250%23c/mN4kBC.gif",
-   "url": "https://pixel-ghost.itch.io/lifes-too-short-a-christmas-spirit-playdate",
-   "price": "$1.40",
-   "free": false,
-   "sale": "-30%",
-   "genres": [
-    "Adventure"
-   ],
-   "text": "A festive pocket horror game made exclusively for the Playdate console",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 18
-   },
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "itch:2056590",
-   "src": "itch",
-   "title": "Halfway to Dawn",
-   "dev": "Cyberleaf Studio",
-   "img": "https://img.itch.zone/aW1nLzEyMDk0MTMwLnBuZw==/315x250%23c/sQQ1PI.png",
-   "url": "https://cyberleaf.itch.io/halfway-to-dawn",
-   "price": "$3",
-   "free": false,
-   "sale": "-40%",
-   "genres": [
-    "Survival"
-   ],
-   "text": "A cinematic short narrative/arcade horror game for the Playdate",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 19
-   },
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "itch:4710378",
-   "src": "itch",
-   "title": "MonoTanks + free demo",
-   "dev": "BitCaliberGames",
-   "img": "https://img.itch.zone/aW1nLzMyMTQxNDk2LmdpZg==/315x250%23c/z8OlCV.gif",
-   "url": "https://bitcalibergames.itch.io/monotanks",
-   "price": "$2.99",
-   "free": false,
-   "sale": "-40%",
-   "genres": [
-    "Shooter"
-   ],
-   "text": "Classic Battle City tank action, reimagined in 1-bit for Playdate",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 20
-   },
-   "firstSeen": null
-  },
-  {
    "id": "itch:2730671",
    "src": "itch",
    "title": "Be Kind To Yourself",
@@ -7492,7 +7493,28 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 21
+    "sale": 17
+   },
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "itch:4002043",
+   "src": "itch",
+   "title": "Paco & Lily",
+   "dev": "tkers",
+   "img": "https://img.itch.zone/aW1nLzI0OTIwNzU2LnBuZw==/315x250%23c/WqxrLf.png",
+   "url": "https://tkers.itch.io/paco-and-lily",
+   "price": "$1.50",
+   "free": false,
+   "sale": "-50%",
+   "genres": [
+    "Adventure"
+   ],
+   "text": "Two frogs at a moonlit pond",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 18
    },
    "firstSeen": "2026-12-18"
   },
@@ -7513,9 +7535,93 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 22
+    "sale": 19
    },
    "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "itch:1812733",
+   "src": "itch",
+   "title": "Life's Too Short: A Christmas Spirit",
+   "dev": "Pixel Ghost",
+   "img": "https://img.itch.zone/aW1nLzEzMDAwMjg3LmdpZg==/315x250%23c/mN4kBC.gif",
+   "url": "https://pixel-ghost.itch.io/lifes-too-short-a-christmas-spirit-playdate",
+   "price": "$1.40",
+   "free": false,
+   "sale": "-30%",
+   "genres": [
+    "Adventure"
+   ],
+   "text": "A festive pocket horror game made exclusively for the Playdate console",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 20
+   },
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "itch:2056590",
+   "src": "itch",
+   "title": "Halfway to Dawn",
+   "dev": "Cyberleaf Studio",
+   "img": "https://img.itch.zone/aW1nLzEyMDk0MTMwLnBuZw==/315x250%23c/sQQ1PI.png",
+   "url": "https://cyberleaf.itch.io/halfway-to-dawn",
+   "price": "$3",
+   "free": false,
+   "sale": "-40%",
+   "genres": [
+    "Survival"
+   ],
+   "text": "A cinematic short narrative/arcade horror game for the Playdate",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 21
+   },
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "itch:4710378",
+   "src": "itch",
+   "title": "MonoTanks + free demo",
+   "dev": "BitCaliberGames",
+   "img": "https://img.itch.zone/aW1nLzMyMTQxNDk2LmdpZg==/315x250%23c/z8OlCV.gif",
+   "url": "https://bitcalibergames.itch.io/monotanks",
+   "price": "$2.99",
+   "free": false,
+   "sale": "-40%",
+   "genres": [
+    "Shooter"
+   ],
+   "text": "Classic Battle City tank action, reimagined in 1-bit for Playdate",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 22
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:2822594",
+   "src": "itch",
+   "title": "Magic Castle",
+   "dev": "michalakweb",
+   "img": "https://img.itch.zone/aW1nLzE2OTE3MDQ5LmdpZg==/315x250%23c/LwTnWV.gif",
+   "url": "https://michalakweb.itch.io/magic-castle",
+   "price": "$1.49",
+   "free": false,
+   "sale": "-50%",
+   "genres": [
+    "Role Playing"
+   ],
+   "text": "a Playdate game",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 23
+   },
+   "firstSeen": "2026-12-19"
   },
   {
    "id": "itch:2268811",
@@ -7534,7 +7640,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 23
+    "sale": 24
    },
    "firstSeen": "2026-12-18"
   },
@@ -7555,7 +7661,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 24
+    "sale": 25
    },
    "firstSeen": "2026-12-18"
   },
@@ -7576,7 +7682,26 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 25
+    "sale": 27
+   },
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "itch:3607536",
+   "src": "itch",
+   "title": "PossiblyAxolotl's PlayPack",
+   "dev": "PossiblyAxolotl",
+   "img": "https://img.itch.zone/aW1nLzIxNTA3ODE0LnBuZw==/315x250%23c/2kpj6Q.png",
+   "url": "https://possiblyaxolotl.itch.io/playpack",
+   "price": "$1",
+   "free": false,
+   "sale": "-50%",
+   "genres": [],
+   "text": "A mini collection of my games",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 28
    },
    "firstSeen": "2026-12-17"
   },
@@ -7597,49 +7722,9 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 26
+    "sale": 29
    },
    "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "itch:3607536",
-   "src": "itch",
-   "title": "PossiblyAxolotl's PlayPack",
-   "dev": "PossiblyAxolotl",
-   "img": "https://img.itch.zone/aW1nLzIxNTA3ODE0LnBuZw==/315x250%23c/2kpj6Q.png",
-   "url": "https://possiblyaxolotl.itch.io/playpack",
-   "price": "$1",
-   "free": false,
-   "sale": "-50%",
-   "genres": [],
-   "text": "A mini collection of my games",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 27
-   },
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "itch:2822594",
-   "src": "itch",
-   "title": "Magic Castle",
-   "dev": "michalakweb",
-   "img": "https://img.itch.zone/aW1nLzE2OTE3MDQ5LmdpZg==/315x250%23c/LwTnWV.gif",
-   "url": "https://michalakweb.itch.io/magic-castle",
-   "price": "$1.49",
-   "free": false,
-   "sale": "-50%",
-   "genres": [
-    "Role Playing"
-   ],
-   "text": "a Playdate game",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 28
-   },
-   "firstSeen": "2026-12-19"
   },
   {
    "id": "itch:4775150",
@@ -7658,7 +7743,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 31
+    "sale": 30
    },
    "firstSeen": "2026-12-18"
   },
@@ -7677,9 +7762,51 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 33
+    "sale": 32
    },
    "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "itch:3894777",
+   "src": "itch",
+   "title": "Binary Battle",
+   "dev": "Haplo",
+   "img": "https://img.itch.zone/aW1nLzIzMjU0NjgzLnBuZw==/315x250%23c/gATSZI.png",
+   "url": "https://h4plo.itch.io/binary-battle-playdate",
+   "price": "$0.99",
+   "free": false,
+   "sale": "-80%",
+   "genres": [
+    "Role Playing"
+   ],
+   "text": "An unorthodox dungeon crawler",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 34
+   },
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "itch:2567086",
+   "src": "itch",
+   "title": "Delved",
+   "dev": "SN-Studios",
+   "img": "https://img.itch.zone/aW1nLzIwMzg4Mjg2LnBuZw==/315x250%23c/JICKbu.png",
+   "url": "https://sn-studios.itch.io/delved",
+   "price": "$1.49",
+   "free": false,
+   "sale": "-50%",
+   "genres": [
+    "Platformer"
+   ],
+   "text": "A platformer made for the Playdate!",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 35
+   },
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "itch:2838373",
@@ -7698,7 +7825,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 34
+    "sale": 36
    },
    "firstSeen": "2026-12-18"
   },
@@ -7719,30 +7846,30 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 35
+    "sale": 37
    },
    "firstSeen": null
   },
   {
-   "id": "itch:3894777",
+   "id": "itch:1918352",
    "src": "itch",
-   "title": "Binary Battle",
-   "dev": "Haplo",
-   "img": "https://img.itch.zone/aW1nLzIzMjU0NjgzLnBuZw==/315x250%23c/gATSZI.png",
-   "url": "https://h4plo.itch.io/binary-battle-playdate",
-   "price": "$0.99",
+   "title": "The Lushes Land",
+   "dev": "SN-Studios",
+   "img": "https://img.itch.zone/aW1nLzExMzUzMDUyLmpwZWc=/315x250%23c/RFhKJa.jpeg",
+   "url": "https://sn-studios.itch.io/the-lushes-land",
+   "price": "$1.99",
    "free": false,
-   "sale": "-80%",
+   "sale": "-50%",
    "genres": [
-    "Role Playing"
+    "Adventure"
    ],
-   "text": "An unorthodox dungeon crawler",
+   "text": "A Spin-off of an Action-Adventure game for the Playdate!",
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 36
+    "sale": 38
    },
-   "firstSeen": "2026-12-17"
+   "firstSeen": "2026-12-20"
   },
   {
    "id": "itch:1481877",
@@ -7761,30 +7888,9 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 37
+    "sale": 39
    },
    "firstSeen": "2026-12-15"
-  },
-  {
-   "id": "itch:1814651",
-   "src": "itch",
-   "title": "Jewel Defender",
-   "dev": "Neverall Games",
-   "img": "https://img.itch.zone/aW1nLzEwODM4MzIxLmpwZw==/315x250%23c/ks5xsX.jpg",
-   "url": "https://neverall.itch.io/jewel-defender",
-   "price": "$1.20",
-   "free": false,
-   "sale": "-85%",
-   "genres": [
-    "Action"
-   ],
-   "text": "Arcade action - fight robots from taking your jewels",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 38
-   },
-   "firstSeen": "2026-12-18"
   },
   {
    "id": "itch:5258111",
@@ -7803,28 +7909,49 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 39
+    "sale": 40
    },
    "firstSeen": null
   },
   {
-   "id": "itch:2986271",
+   "id": "itch:1814651",
    "src": "itch",
-   "title": "Vollemental",
-   "dev": "Kodiak",
-   "img": "https://img.itch.zone/aW1nLzE3OTIyNTk5LnBuZw==/315x250%23c/HJZcHN.png",
-   "url": "https://thekodiak.itch.io/vollemental",
-   "price": "$3",
+   "title": "Jewel Defender",
+   "dev": "Neverall Games",
+   "img": "https://img.itch.zone/aW1nLzEwODM4MzIxLmpwZw==/315x250%23c/ks5xsX.jpg",
+   "url": "https://neverall.itch.io/jewel-defender",
+   "price": "$1.20",
    "free": false,
-   "sale": "-25%",
+   "sale": "-85%",
    "genres": [
-    "Sports"
+    "Action"
    ],
-   "text": "Get fired up for some 3v3 elemental volleyball!",
+   "text": "Arcade action - fight robots from taking your jewels",
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 40
+    "sale": 41
+   },
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "itch:4646829",
+   "src": "itch",
+   "title": "Pazuzu's Dungeon",
+   "dev": "Producciones Gorgona",
+   "img": "https://img.itch.zone/aW1nLzMyNzE4NTMxLmdpZg==/315x250%23c/zfUqX5.gif",
+   "url": "https://producciones-gorgona.itch.io/dungeon",
+   "price": "$3.60",
+   "free": false,
+   "sale": "-40%",
+   "genres": [
+    "Action"
+   ],
+   "text": "Climb to the top of the tower in this procedurally generated dungeon crawler!",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 42
    },
    "firstSeen": "2026-12-18"
   },
@@ -7845,9 +7972,30 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 41
+    "sale": 44
    },
    "firstSeen": null
+  },
+  {
+   "id": "itch:2986271",
+   "src": "itch",
+   "title": "Vollemental",
+   "dev": "Kodiak",
+   "img": "https://img.itch.zone/aW1nLzE3OTIyNTk5LnBuZw==/315x250%23c/HJZcHN.png",
+   "url": "https://thekodiak.itch.io/vollemental",
+   "price": "$3",
+   "free": false,
+   "sale": "-25%",
+   "genres": [
+    "Sports"
+   ],
+   "text": "Get fired up for some 3v3 elemental volleyball!",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 45
+   },
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "itch:4622716",
@@ -7866,9 +8014,30 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 42
+    "sale": 46
    },
    "firstSeen": "2026-12-15"
+  },
+  {
+   "id": "itch:4136467",
+   "src": "itch",
+   "title": "One Bit Bandit",
+   "dev": "tkers",
+   "img": "https://img.itch.zone/aW1nLzI3NDUxMjgzLnBuZw==/315x250%23c/QyWUhj.png",
+   "url": "https://tkers.itch.io/one-bit-bandit",
+   "price": "$0.50",
+   "free": false,
+   "sale": "-50%",
+   "genres": [
+    "Simulation"
+   ],
+   "text": "Sin to win!",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 47
+   },
+   "firstSeen": "2026-12-18"
   },
   {
    "id": "itch:2240858",
@@ -7887,7 +8056,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 43
+    "sale": 48
    },
    "firstSeen": null
   },
@@ -7908,7 +8077,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 44
+    "sale": 49
    },
    "firstSeen": "2026-12-17"
   },
@@ -7927,30 +8096,9 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 45
+    "sale": 50
    },
    "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "itch:5154226",
-   "src": "itch",
-   "title": "Mira's Word Search",
-   "dev": "Miracula Works",
-   "img": "https://img.itch.zone/aW1nLzMwODU1NjQ1LmdpZg==/315x250%23c/HC3UEu.gif",
-   "url": "https://miracula-works.itch.io/miras-word-search",
-   "price": "$2.40",
-   "free": false,
-   "sale": "-20%",
-   "genres": [
-    "Puzzle"
-   ],
-   "text": "Sarch words and relax",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 46
-   },
-   "firstSeen": "2026-12-17"
   },
   {
    "id": "itch:4958694",
@@ -7969,30 +8117,30 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 47
+    "sale": 51
    },
    "firstSeen": null
   },
   {
-   "id": "itch:4646829",
+   "id": "itch:5154226",
    "src": "itch",
-   "title": "Pazuzu's Dungeon",
-   "dev": "Producciones Gorgona",
-   "img": "https://img.itch.zone/aW1nLzMyNzE4NTMxLmdpZg==/315x250%23c/zfUqX5.gif",
-   "url": "https://producciones-gorgona.itch.io/dungeon",
-   "price": "$3.60",
+   "title": "Mira's Word Search",
+   "dev": "Miracula Works",
+   "img": "https://img.itch.zone/aW1nLzMwODU1NjQ1LmdpZg==/315x250%23c/HC3UEu.gif",
+   "url": "https://miracula-works.itch.io/miras-word-search",
+   "price": "$2.40",
    "free": false,
-   "sale": "-40%",
+   "sale": "-20%",
    "genres": [
-    "Action"
+    "Puzzle"
    ],
-   "text": "Climb to the top of the tower in this procedurally generated dungeon crawler!",
+   "text": "Sarch words and relax",
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 48
+    "sale": 52
    },
-   "firstSeen": "2026-12-18"
+   "firstSeen": "2026-12-17"
   },
   {
    "id": "itch:5278808",
@@ -8011,7 +8159,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 49
+    "sale": 53
    },
    "firstSeen": null
   },
@@ -8032,28 +8180,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 50
-   },
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "itch:4136467",
-   "src": "itch",
-   "title": "One Bit Bandit",
-   "dev": "tkers",
-   "img": "https://img.itch.zone/aW1nLzI3NDUxMjgzLnBuZw==/315x250%23c/QyWUhj.png",
-   "url": "https://tkers.itch.io/one-bit-bandit",
-   "price": "$0.50",
-   "free": false,
-   "sale": "-50%",
-   "genres": [
-    "Simulation"
-   ],
-   "text": "Sin to win!",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 52
+    "sale": 54
    },
    "firstSeen": "2026-12-18"
   },
@@ -8079,27 +8206,6 @@
    "firstSeen": "2026-12-19"
   },
   {
-   "id": "itch:1981470",
-   "src": "itch",
-   "title": "Life's 2 Short: Unhooked",
-   "dev": "Pixel Ghost",
-   "img": "https://img.itch.zone/aW1nLzEzMDAwMjU0LmdpZg==/315x250%23c/9IURb8.gif",
-   "url": "https://pixel-ghost.itch.io/lifes-2-short-unhooked",
-   "price": "$3.50",
-   "free": false,
-   "sale": "-30%",
-   "genres": [
-    "Adventure"
-   ],
-   "text": "Pirate horror adventure game for the Playdate",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 58
-   },
-   "firstSeen": "2026-12-18"
-  },
-  {
    "id": "itch:4049745",
    "src": "itch",
    "title": "The Fall of Magic Castle",
@@ -8116,9 +8222,93 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 61
+    "sale": 60
    },
    "firstSeen": "2026-12-19"
+  },
+  {
+   "id": "itch:1981470",
+   "src": "itch",
+   "title": "Life's 2 Short: Unhooked",
+   "dev": "Pixel Ghost",
+   "img": "https://img.itch.zone/aW1nLzEzMDAwMjU0LmdpZg==/315x250%23c/9IURb8.gif",
+   "url": "https://pixel-ghost.itch.io/lifes-2-short-unhooked",
+   "price": "$3.50",
+   "free": false,
+   "sale": "-30%",
+   "genres": [
+    "Adventure"
+   ],
+   "text": "Pirate horror adventure game for the Playdate",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 61
+   },
+   "firstSeen": "2026-12-18"
+  },
+  {
+   "id": "itch:5078345",
+   "src": "itch",
+   "title": "Dynamo",
+   "dev": "Cactoid Interactive",
+   "img": "https://img.itch.zone/aW1nLzMwNDE3MzExLnBuZw==/315x250%23c/d4oMdW.png",
+   "url": "https://cactoid-interactive.itch.io/dynamo",
+   "price": "$2.40",
+   "free": false,
+   "sale": "-40%",
+   "genres": [
+    "Survival"
+   ],
+   "text": "Horror in the dark on Playdate: wind the crank to charge your torch. The light lets you see. The crank is heard.",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 64
+   },
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "id": "itch:5078342",
+   "src": "itch",
+   "title": "Stay Toasty!",
+   "dev": "Cactoid Interactive",
+   "img": "https://img.itch.zone/aW1nLzMwNDExMTQwLnBuZw==/315x250%23c/gs7ykG.png",
+   "url": "https://cactoid-interactive.itch.io/stay-toasty",
+   "price": "$2.40",
+   "free": false,
+   "sale": "-40%",
+   "genres": [
+    "Sports"
+   ],
+   "text": "Skate, BMX, raft and wakeboard a summer road trip: seven places, 21 levels, the crank as your wheel.",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 65
+   },
+   "firstSeen": null
+  },
+  {
+   "id": "itch:5078338",
+   "src": "itch",
+   "title": "Stay Frosty!",
+   "dev": "Cactoid Interactive",
+   "img": "https://img.itch.zone/aW1nLzMwNDExMTUxLnBuZw==/315x250%23c/EICp5b.png",
+   "url": "https://cactoid-interactive.itch.io/stay-frosty",
+   "price": "$2.40",
+   "free": false,
+   "sale": "-40%",
+   "genres": [
+    "Sports"
+   ],
+   "text": "Snowboard, ski, tube and sledge down seven mountains. The crank steers like a wheel: pump, drift, spin and flip.",
+   "rating": null,
+   "rcount": null,
+   "ranks": {
+    "sale": 66
+   },
+   "firstSeen": null
   },
   {
    "id": "itch:2923723",
@@ -8137,7 +8327,7 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 63
+    "sale": 69
    },
    "firstSeen": "2026-12-18"
   },
@@ -8158,30 +8348,9 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 65
+    "sale": 71
    },
    "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "itch:2250647",
-   "src": "itch",
-   "title": "DRESSED TO KILL!  C64 & PLAYDATE!",
-   "dev": "RetroGamma",
-   "img": "https://img.itch.zone/aW1nLzEzMzM5MDQzLnBuZw==/315x250%23c/9HCJXp.png",
-   "url": "https://zartan917.itch.io/dressed-to-kill",
-   "price": "$0.50",
-   "free": false,
-   "sale": "-50%",
-   "genres": [
-    "Visual Novel"
-   ],
-   "text": "playdate and c64 double feature!",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 66
-   },
-   "firstSeen": null
   },
   {
    "id": "itch:3804013",
@@ -8200,93 +8369,9 @@
    "rating": null,
    "rcount": null,
    "ranks": {
-    "sale": 67
-   },
-   "firstSeen": "2026-12-19"
-  },
-  {
-   "id": "itch:2257637",
-   "src": "itch",
-   "title": "Life's Too Short GB: A Christmas Spirit",
-   "dev": "Pixel Ghost",
-   "img": "https://img.itch.zone/aW1nLzEzMzg0NDQ5LnBuZw==/315x250%23c/bz2gpL.png",
-   "url": "https://pixel-ghost.itch.io/lifes-too-short-gb-a-christmas-spirit",
-   "price": "$2.80",
-   "free": false,
-   "sale": "-30%",
-   "genres": [
-    "Adventure"
-   ],
-   "text": "A home-boo Christmas adventure",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 68
-   },
-   "firstSeen": "2026-12-18"
-  },
-  {
-   "id": "itch:4207131",
-   "src": "itch",
-   "title": "Stick Man Boxing",
-   "dev": "Korky",
-   "img": "https://img.itch.zone/aW1nLzI1MDczMjk4LmdpZg==/315x250%23c/OsAc59.gif",
-   "url": "https://korky7.itch.io/stick-man-boxing",
-   "price": "$0.50",
-   "free": false,
-   "sale": "-50%",
-   "genres": [
-    "Sports"
-   ],
-   "text": "arcade boxing",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 69
-   },
-   "firstSeen": "2026-12-20"
-  },
-  {
-   "id": "itch:3342088",
-   "src": "itch",
-   "title": "DexSweeper",
-   "dev": "Fishagon LLC",
-   "img": "https://img.itch.zone/aW1nLzE5OTkwNTY0LnBuZw==/315x250%23c/D44cW5.png",
-   "url": "https://fishagon.itch.io/dexsweeper",
-   "price": "$2",
-   "free": false,
-   "sale": "-50%",
-   "genres": [
-    "Puzzle"
-   ],
-   "text": "Crank Powered Dexterity Minesweeper!",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
-    "sale": 70
-   },
-   "firstSeen": "2026-12-17"
-  },
-  {
-   "id": "itch:4911730",
-   "src": "itch",
-   "title": "BowlDrive",
-   "dev": "Miracula Works",
-   "img": "https://img.itch.zone/aW1nLzI5MzY3NDQ2LmdpZg==/315x250%23c/bIzhtu.gif",
-   "url": "https://miracula-works.itch.io/bowldrive-3d",
-   "price": "$3.20",
-   "free": false,
-   "sale": "-20%",
-   "genres": [
-    "Sports"
-   ],
-   "text": "A driving game where the finish line is ten pins",
-   "rating": null,
-   "rcount": null,
-   "ranks": {
     "sale": 72
    },
-   "firstSeen": "2026-12-17"
+   "firstSeen": "2026-12-19"
   }
  ],
  "known": {
@@ -8789,6 +8874,16 @@
   "itch:4496464": "2026-12-20",
   "itch:5140385": "2026-12-20",
   "itch:2835846": "2026-12-20",
-  "itch:4207131": "2026-12-20"
+  "itch:4207131": "2026-12-20",
+  "pd:long-puppy": "2026-12-20",
+  "pd:rowbot-rally": "2026-12-20",
+  "itch:2928495": "2026-12-20",
+  "itch:5378526": "2026-12-20",
+  "itch:5309201": "2026-12-20",
+  "itch:2938542": "2026-12-20",
+  "itch:1465337": "2026-12-20",
+  "itch:2308918": "2026-12-20",
+  "itch:2567086": "2026-12-20",
+  "itch:1918352": "2026-12-20"
  }
 }

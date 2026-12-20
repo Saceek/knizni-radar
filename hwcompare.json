@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:11:26.969Z",
+  "updatedAt": "2026-12-20T08:11:01.794Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -422,6 +422,18 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1050 or equivalent, Intel Core i5-9600K or equivalent"
     },
     {
+      "title": "Navigator Project",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 1060 6GB",
+      "cpu": "Intel Core i7-10700",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 1060 6GB, Intel Core i7-10700"
+    },
+    {
       "title": "Drink the Ocean",
       "tier": "green",
       "tiers": {
@@ -456,18 +468,6 @@
       "cpu": "Intel Core i3-2100 / AMD FX-4100",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Intel HD 4000 or NVIDIA GTX 650 / AMD HD 7750 (DX11), Intel Core i3-2100 / AMD FX-4100"
-    },
-    {
-      "title": "Navigator Project",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 1060 6GB",
-      "cpu": "Intel Core i7-10700",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 1060 6GB, Intel Core i7-10700"
     },
     {
       "title": "MMOS: MMO Simulator",
@@ -842,18 +842,6 @@
       "note": "Minimální konfigurace: GTX750TI, Intel Core i3"
     },
     {
-      "title": "余烬列车 - Ember Express",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX1080",
-      "cpu": "Intel i5",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GTX1080, Intel i5"
-    },
-    {
       "title": "Stuck On Me",
       "tier": "green",
       "tiers": {
@@ -864,6 +852,18 @@
       "cpu": "6-core CPU, Intel Core i5-9600K or AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: DirectX 12 GPU with 6 GB VRAM, NVIDIA GeForce GTX 1660 or AMD Radeon RX 5600 XT, 6-core CPU, Intel Core i5-9600K or AMD Ryzen 5 3600"
+    },
+    {
+      "title": "余烬列车 - Ember Express",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX1080",
+      "cpu": "Intel i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GTX1080, Intel i5"
     },
     {
       "title": "HANGOUT",
@@ -902,18 +902,6 @@
       "note": "Minimální konfigurace: Intel HD Graphics 620 or better (DirectX 11 compatible), Intel i5+"
     },
     {
-      "title": "Hexagod",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Support for OpenGL 3.3",
-      "cpu": "2.5Ghz or better",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Support for OpenGL 3.3, 2.5Ghz or better"
-    },
-    {
       "title": "Fakutori",
       "tier": "red",
       "tiers": {
@@ -924,6 +912,18 @@
       "cpu": "Intel Core i5-12450H / RX 4050",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super, Intel Core i5-12450H / RX 4050"
+    },
+    {
+      "title": "Hexagod",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Support for OpenGL 3.3",
+      "cpu": "2.5Ghz or better",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Support for OpenGL 3.3, 2.5Ghz or better"
     },
     {
       "title": "Fear Not: Christmas Night",
@@ -960,6 +960,54 @@
       "cpu": "Quad-core 2.5 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
+    },
+    {
+      "title": "Carrot Planet",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 570",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 570, Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
+      "title": "草莓味儿Strawberry Flavor Sci-Fi",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Intel® HD Graphics 3000",
+      "cpu": "Intel Core i3 2.00 GHz 或 AMD A10",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Intel® HD Graphics 3000, Intel Core i3 2.00 GHz 或 AMD A10"
+    },
+    {
+      "title": "A Place for Hue",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1050 or equivalent",
+      "cpu": "Intel Core i5-8400 or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 or equivalent, Intel Core i5-8400 or equivalent"
+    },
+    {
+      "title": "Mourning Tide",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 1050 series or similar",
+      "cpu": "Intel Core i5-8400 | AMD Ryzen 5 2600X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce GTX 1050 series or similar, Intel Core i5-8400 | AMD Ryzen 5 2600X"
     }
   ]
 }
