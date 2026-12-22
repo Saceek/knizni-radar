@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:10:25.048Z",
+  "updatedAt": "2026-12-22T20:10:16.148Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -674,18 +674,6 @@
       "note": "Minimální konfigurace: Intel UHD Graphics 620, Intel Core i3 / AMD equivalent"
     },
     {
-      "title": "Hoodies Squad: Alcoholypse",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Radeon HD 5000+",
-      "cpu": "i5-3320M @ 2.60 GHz / AMD Ryzen 3 3200u",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Radeon HD 5000+, i5-3320M @ 2.60 GHz / AMD Ryzen 3 3200u"
-    },
-    {
       "title": "Line Up and Wait",
       "tier": "green",
       "tiers": {
@@ -866,6 +854,18 @@
       "note": "Minimální konfigurace: GeForce GTX 1050 (2GB), i5-3570K 3.4 GHz 4 Core"
     },
     {
+      "title": "Pocket Cultivation",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GTX 750 Ti / AMD Radeon RX 550 / Intel Iris Xe or better",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or better",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GTX 750 Ti / AMD Radeon RX 550 / Intel Iris Xe or better, Intel Core i5-8400 / AMD Ryzen 5 2600 or better"
+    },
+    {
       "title": "SNOWBALLZ",
       "tier": "orange",
       "tiers": {
@@ -888,18 +888,6 @@
       "cpu": "2.5Ghz or better",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Support for OpenGL 3.3, 2.5Ghz or better"
-    },
-    {
-      "title": "Pocket Cultivation",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GTX 750 Ti / AMD Radeon RX 550 / Intel Iris Xe or better",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or better",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GTX 750 Ti / AMD Radeon RX 550 / Intel Iris Xe or better, Intel Core i5-8400 / AMD Ryzen 5 2600 or better"
     },
     {
       "title": "Mourning Tide",
@@ -936,6 +924,42 @@
       "cpu": "Intel Core i5-13400F | AMD Ryzen 5 7600x",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1070 | AMD Radeon RX-6600, Intel Core i5-13400F | AMD Ryzen 5 7600x"
+    },
+    {
+      "title": "TV Station Tycoon",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)",
+      "cpu": "Quad-core 2.5 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
+    },
+    {
+      "title": "PBA Pro Bowling 2027",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "Nvidia RTX 3060 Ti / AMD Radeon RX 6700 XT / Intel Arc B580",
+      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia RTX 3060 Ti / AMD Radeon RX 6700 XT / Intel Arc B580, Intel Core i7-10700 / AMD Ryzen 7 3700X"
+    },
+    {
+      "title": "牛来沉默",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630",
+      "cpu": "Intel Core i3",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
     }
   ]
 }
