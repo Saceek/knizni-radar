@@ -2057,10 +2057,21 @@ function viewMovies(){
  * nejprodávanější, zdarma a slevy (pořadí v jednotlivých žebříčcích = g.ranks).
  */
 const PD_SORTS = [["newest","Nejnovější"],["popular","Populární"],["top","Nejlépe hodnocené"],["sellers","Nejprodávanější"],["free","Zdarma"],["sale","Ve slevě"]];
+let pdPromise = null;   // sdílí záložka Playdate i hledání v „Přidat do seznamu“ – stáhne se jen jednou
+function pdFetch(){
+  return pdPromise ||= fetch("playdate.json?"+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{ S.pd=d||{games:[]}; return !!d; });
+}
 function pdLoad(){
   if(S.pd!==undefined) return;
   S.pd = null;
-  fetch("playdate.json?"+Date.now()).then(r=>r.ok?r.json():null).then(d=>{ S.pd=d||{games:[]}; render(); }).catch(()=>{ S.pd={games:[]}; render(); });
+  pdFetch().then(render);
+}
+// Hry pro Playdate podle názvu nebo autora; název od začátku má přednost
+function pdSearch(ql){
+  const at = x => { const i=x.title.toLowerCase().indexOf(ql); return i<0 ? 999 : i; };
+  return (S.pd?.games||[]).filter(x=>(x.title+" "+(x.dev||"")).toLowerCase().includes(ql))
+    .sort((a,b)=>at(a)-at(b) || a.title.length-b.title.length).slice(0,6)
+    .map(x=>({...pdItem(x), _category:"game", pdSrc:x.src}));
 }
 function pdList(){
   const src=S.pdSrc||"all", sort=S.pdSort||"newest", g=S.pdGenre||"Vše";
@@ -2611,7 +2622,7 @@ function searchPanelHtml(){
       </div>
       <div id="addresults" class="addresults">${resultsHtml()}</div>`;
   }
-  const ph=cat==="Hry"?"Název hry na Steamu…":cat==="Filmy & Seriály"?"Název, nebo odkaz na film/seriál na ČSFD…":"Název knihy, filmu, hry…";
+  const ph=cat==="Hry"?"Název hry (Steam, Playdate)…":cat==="Filmy & Seriály"?"Název, nebo odkaz na film/seriál na ČSFD…":"Název knihy, filmu, hry…";
   return `<div class="mrow">
       <input id="addq" placeholder="${esc(ph)}" value="${esc(S.addQ)}" autocomplete="off" />
       <button class="addbtn" id="addgo" style="align-self:auto">Hledat</button>
@@ -2622,7 +2633,7 @@ function resultsHtml(){
   if(S.addBusy) return '<div class="tiny" style="padding:8px">Hledám…</div>';
   const cat=S.addCat||"Vše";
   if(!S.addQ.trim() && !(cat==="Knihy" && S.addAuthor.trim())){
-    const hints={Hry:"Vyhledá real-time na Steamu.",Knihy:"Vyhledá real-time na databazeknih.cz, nebo vlož přímo odkaz na knihu.",Vše:"Prohledá Steam, databazeknih.cz a načtené filmy/seriály.","Filmy & Seriály":"Prohledá načtené ČSFD tituly, nebo vlož přímo odkaz na film/seriál na ČSFD."};
+    const hints={Hry:"Vyhledá real-time na Steamu a v seznamu her pro Playdate (Catalog + itch.io).",Knihy:"Vyhledá real-time na databazeknih.cz, nebo vlož přímo odkaz na knihu.",Vše:"Prohledá Steam, hry pro Playdate, databazeknih.cz a načtené filmy/seriály.","Filmy & Seriály":"Prohledá načtené ČSFD tituly, nebo vlož přímo odkaz na film/seriál na ČSFD."};
     return `<div class="tiny" style="padding:8px">${hints[cat]||hints.Vše}</div>`;
   }
   if(!S.addResults.length){
@@ -2650,14 +2661,14 @@ function resultsHtml(){
     const img=r.image||r.poster||r.cover;
     const imgHtml=img?`<img src="${esc(img)}" style="width:100%;height:100%;object-fit:cover" />`:"";
     const priceTxt=r.discount?`<span style="text-decoration:line-through">${esc(r.priceOriginal||"")}</span> ${esc(r.price||"")} <span class="gdiscount">-${r.discount}%</span>`:esc(r.price||"");
-    const sub=r.author||r.country||"";
-    const extLink=cat==="book"?(r.link||`https://www.databazeknih.cz/vyhledavani/knihy?q=${encodeURIComponent(r.title)}`):cat==="movie"||cat==="series"?`https://www.csfd.cz/hledat/?q=${encodeURIComponent(r.title)}`:null;
-    const extLinkHtml=extLink?`<a href="${esc(extLink)}" target="_blank" rel="noreferrer" style="font-size:11px;color:var(--cyan)">${cat==="book"?"databazeknih →":"ČSFD →"}</a>`:"";
+    const sub=r.author||r.country||(r.playdate&&r.dev)||"";
+    const extLink=r.playdate?r.url:cat==="book"?(r.link||`https://www.databazeknih.cz/vyhledavani/knihy?q=${encodeURIComponent(r.title)}`):cat==="movie"||cat==="series"?`https://www.csfd.cz/hledat/?q=${encodeURIComponent(r.title)}`:null;
+    const extLinkHtml=extLink?`<a href="${esc(extLink)}" target="_blank" rel="noreferrer" style="font-size:11px;color:var(--cyan)">${r.playdate?(r.pdSrc==="itch"?"itch.io →":"Playdate Catalog →"):cat==="book"?"databazeknih →":"ČSFD →"}</a>`:"";
     return `<div class="rres">
       <div class="rcover" style="background:${grad(r.title)}">${imgHtml}</div>
       <div style="flex:1;min-width:0">
         <div class="title" style="font-size:14px">${cat==="game"&&r.gamePass?gpBadge(r.title):""}${esc(r.title)}</div>
-        <div class="muted"><span class="tag" style="font-size:10px;padding:1px 6px">${catLabel}</span> ${sub?esc(sub)+" ":""} ${cat==="game"?priceTxt:""}</div>
+        <div class="muted"><span class="tag" style="font-size:10px;padding:1px 6px">${catLabel}</span>${r.playdate?` <span class="pdsrc">Playdate</span>`:""} ${sub?esc(sub)+(r.playdate && priceTxt?" · ":" "):""} ${cat==="game"?priceTxt:""}</div>
         ${extLinkHtml}
       </div>
       <button class="bk ${inBacklog(r.title,cat==="series"?"movie":cat)?'on':''}" data-add="${i}">${inBacklog(r.title,cat==="series"?"movie":cat)?'✓ V backlogu':'+ Přidat'}</button>
@@ -2714,6 +2725,11 @@ async function runSearch(){
   S.addBusy=true; updateResults();
   const online=[];
   const errs=[];
+  let pd=[];
+  if(searchGames && ql){
+    if(!await pdFetch()) errs.push("Seznam her pro Playdate se nenačetl");
+    pd=pdSearch(ql);
+  }
   // Steam search
   if(searchGames){
     try{
@@ -2757,7 +2773,7 @@ async function runSearch(){
       } else { errs.push("Databazeknih: HTTP "+r.status); }
     }catch(e){ errs.push("Databazeknih vyhledávání selhalo ("+(e.message||"chyba sítě")+")"); }
   }
-  S.addResults=[...results.slice(0,12),...online].slice(0,15);
+  S.addResults=[...pd,...[...results.slice(0,12),...online].slice(0,15)];
   if(errs.length && !S.addResults.length) S.addErr=errs.join(" · ");
   S.addBusy=false;
   updateResults();
@@ -2766,7 +2782,7 @@ function bindAddButtons(rc){
   rc.querySelectorAll('[data-add]').forEach(btn=>btn.onclick=()=>{
     const r=S.addResults[+btn.dataset.add];
     if(!r) return;
-    const item={...r};
+    const item={...r}; delete item.pdSrc;
     if(!item._category) item._category="book";
     if(item._category==="series") item._category="movie"; // backlog má jen "movie" pro film i seriál
     if(inBacklog(item.title,item._category)) return;
