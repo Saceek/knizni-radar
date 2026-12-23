@@ -1057,8 +1057,8 @@ function bonusPanelHtml(){
     <div class="bx"><h4>${icon("fire")} Hladové kategorie</h4><div class="hung">${hung}</div>
       <small style="margin-top:8px">${icon("sparkle")} Šťastný den: dnes <b style="color:var(--gold)">${XP_CAT_LBL[lc]} ×1,5</b> · rozjeté questy +10 XP za týden ${icon("clock")} · kritický zásah 1 : 8 ${icon("bolt")}</small></div>
     <div class="bx" style="--bc:var(--green)"><h4>${icon("star")} Polyhistor · +200 XP</h4>
-      <div class="polyc">${XP_CATS.map(c=>`<span class="${p.have.has(c)?"on":""}" title="${XP_CAT_LBL[c]}">${icon(XP_CAT_IC[c])}</span>`).join("")}</div>
-      <small>${p.claimed?`Získáno ${new Date(p.claimed+"T12:00:00").getDate()}. ${new Date(p.claimed+"T12:00:00").getMonth()+1}. – znovu za ${pDays} dní`:`Všechny 4 kategorie během 30 dní · máš ${XP_CATS.filter(c=>p.have.has(c)).length} / 4`}</small></div>
+      <div class="polyc">${POLY_CATS.map(c=>`<span class="${p.have.has(c)?"on":""}" title="${XP_CAT_LBL[c]}">${icon(XP_CAT_IC[c])}</span>`).join("")}</div>
+      <small>${p.claimed?`Získáno ${new Date(p.claimed+"T12:00:00").getDate()}. ${new Date(p.claimed+"T12:00:00").getMonth()+1}. – znovu za ${pDays} dní`:POLY_CATS.every(c=>p.have.has(c))?`Splněno 3 / 3 · bonus se připíše s dalším zápisem do deníku`:`Kniha, film a hra během 30 dní · máš ${POLY_CATS.filter(c=>p.have.has(c)).length} / ${POLY_CATS.length}`}</small></div>
   </div>`;
 }
 function diaryViewHtml(){
@@ -1330,13 +1330,14 @@ const rarityRank = r => {const k=rarity(r); return k==="leg"?4:k==="epic"?3:k===
  *  - Prach na questu: rozjetý quest +10 XP za každý týden od startu (max +150)
  *  - Výzva týdne: jeden rozjetý quest na týden ×1,5 (los váženě podle stáří questu)
  *  - Šťastný den: každý den jedna (náhodná) kategorie ×1,5
- *  - Polyhistor: všechny 4 kategorie během 30 dní → jednorázově +200 XP
+ *  - Polyhistor: kniha, film a hra během 30 dní → jednorázově +200 XP
  *  - Kritický zásah: při zápisu šance 1 : 8 na dvojnásobek
  * Skutečně získané XP se při zápisu zafixuje do záznamu (e.xp, e.xpB) – historie ani
  * level se tak se změnou bonusů zpětně nepřepočítávají. Starší záznamy mají základ.
  */
 const XP_VALUES = {game:120, book:80, movie:50, comic:60};
 const XP_CATS = ["book","comic","movie","game"];
+const POLY_CATS = ["book","movie","game"]; // Polyhistor: bez komiksů
 const XP_CAT_LBL = {book:"Knihy", comic:"Komiksy", movie:"Filmy", game:"Hry"};
 const XP_CAT_IC = {book:"book", comic:"comic", movie:"film", game:"game"};
 const XP_B_IC = {hunger:"fire", dust:"clock", challenge:"crown", lucky:"sparkle", poly:"star", crit:"bolt"};
@@ -1395,7 +1396,7 @@ function xpCalc(cat, {quest=null, date=todayYmd(), roll=false}={}){
   if(d){ xp+=d; B.push({k:"dust", t:`Prach na questu +${d}`}); }
   if(roll){
     const p = polyState(date); p.have.add(cat);
-    if(!p.claimed && XP_CATS.every(c=>p.have.has(c))){ xp+=200; B.push({k:"poly", t:"Polyhistor +200"}); }
+    if(!p.claimed && POLY_CATS.every(c=>p.have.has(c))){ xp+=200; B.push({k:"poly", t:"Polyhistor +200"}); }
   }
   return {xp, base, B};
 }
