@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:09:48.085Z",
+  "updatedAt": "2026-12-23T19:09:54.509Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -362,18 +362,6 @@
       "note": "Doporučená konfigurace: GeForce GTX 750 / Radeon R7 260X or better, Quad-core 3.0 GHz"
     },
     {
-      "title": "Drink the Ocean",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 1060 / Radeon RX 580",
-      "cpu": "Quad-core 3.0 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580, Quad-core 3.0 GHz"
-    },
-    {
       "title": "Pigeon Agents",
       "tier": "green",
       "tiers": {
@@ -384,6 +372,18 @@
       "cpu": "Quad-core CPU, 2.5 GHz",
       "usedMinimum": true,
       "note": "Minimální konfigurace: DirectX 12 or Vulkan capable GPU, GTX 1050 / RX 560 or better, Quad-core CPU, 2.5 GHz"
+    },
+    {
+      "title": "Drink the Ocean",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 1060 / Radeon RX 580",
+      "cpu": "Quad-core 3.0 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580, Quad-core 3.0 GHz"
     },
     {
       "title": "Rolled Out!",
@@ -422,18 +422,6 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1060 6GB, Intel Core i7-10700"
     },
     {
-      "title": "A Wasteland Full of Cats",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "512 MB display memory",
-      "cpu": "Requires a 64-bit processor and operating system",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: 512 MB display memory, Requires a 64-bit processor and operating system"
-    },
-    {
       "title": "Fear Not: Christmas Night",
       "tier": "green",
       "tiers": {
@@ -444,6 +432,18 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580 (6 GB), Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
+      "title": "A Wasteland Full of Cats",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "512 MB display memory",
+      "cpu": "Requires a 64-bit processor and operating system",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: 512 MB display memory, Requires a 64-bit processor and operating system"
     },
     {
       "title": "Borderfall",
@@ -806,6 +806,18 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 750 Ti / AMD Radeon RX 550 / Intel Iris Xe or better, Intel Core i5-8400 / AMD Ryzen 5 2600 or better"
     },
     {
+      "title": "PBA Pro Bowling 2027",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "Nvidia RTX 3060 Ti / AMD Radeon RX 6700 XT / Intel Arc B580",
+      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia RTX 3060 Ti / AMD Radeon RX 6700 XT / Intel Arc B580, Intel Core i7-10700 / AMD Ryzen 7 3700X"
+    },
+    {
       "title": "Carrot Planet",
       "tier": "green",
       "tiers": {
@@ -828,18 +840,6 @@
       "cpu": "Intel Core i5-8400 | AMD Ryzen 5 2600X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1050 series or similar, Intel Core i5-8400 | AMD Ryzen 5 2600X"
-    },
-    {
-      "title": "PBA Pro Bowling 2027",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "Nvidia RTX 3060 Ti / AMD Radeon RX 6700 XT / Intel Arc B580",
-      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia RTX 3060 Ti / AMD Radeon RX 6700 XT / Intel Arc B580, Intel Core i7-10700 / AMD Ryzen 7 3700X"
     },
     {
       "title": "Hexagod",
@@ -878,16 +878,16 @@
       "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
     },
     {
-      "title": "牛来沉默",
-      "tier": "green",
+      "title": "Subtransit Drive",
+      "tier": "orange",
       "tiers": {
-        "allyx": "green",
+        "allyx": "orange",
         "pc": "green"
       },
-      "gpu": "AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630",
-      "cpu": "Intel Core i3",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
+      "gpu": "Nvidia GeForce RTX 3060 | AMD RX 6600",
+      "cpu": "Intel® Core™ i7 (6th gen) or AMD equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GeForce RTX 3060 | AMD RX 6600, Intel® Core™ i7 (6th gen) or AMD equivalent"
     },
     {
       "title": "PAPERWORKS",
@@ -902,16 +902,16 @@
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 1060 6 GB / AMD Radeon RX 580 8 GB, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
-      "title": "Subtransit Drive",
-      "tier": "orange",
+      "title": "牛来沉默",
+      "tier": "green",
       "tiers": {
-        "allyx": "orange",
+        "allyx": "green",
         "pc": "green"
       },
-      "gpu": "Nvidia GeForce RTX 3060 | AMD RX 6600",
-      "cpu": "Intel® Core™ i7 (6th gen) or AMD equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GeForce RTX 3060 | AMD RX 6600, Intel® Core™ i7 (6th gen) or AMD equivalent"
+      "gpu": "AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630",
+      "cpu": "Intel Core i3",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: AMD Radeon RX 550 2GB&amp;Intel UHD Graphics 630, Intel Core i3"
     },
     {
       "title": "The Incident at Galley House",
@@ -1056,90 +1056,6 @@
       "cpu": "Intel Core i5-3470",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1050 (2GB), Radeon R9 380 (2GB), Intel Core i5-3470"
-    },
-    {
-      "title": "007 First Light",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GEFORCE RTX 3060 TI, AMD RX 6700 XT, INTEL DISCRETE GPU EQUIVALENT",
-      "cpu": "INTEL CORE i5 13500, AMD RYZEN 5 7600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GEFORCE RTX 3060 TI, AMD RX 6700 XT, INTEL DISCRETE GPU EQUIVALENT, INTEL CORE i5 13500, AMD RYZEN 5 7600"
-    },
-    {
-      "title": "Moss: The Forgotten Relic",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GeForce GTX 1070 8GB / AMD RX Vega 56 8GB or better",
-      "cpu": "Intel Core i7-4790 / AMD Ryzen 5 1500X or better",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Nvidia GeForce GTX 1070 8GB / AMD RX Vega 56 8GB or better, Intel Core i7-4790 / AMD Ryzen 5 1500X or better"
-    },
-    {
-      "title": "Call of the Elder Gods",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GeForce GTX 1650 / AMD Radeon RX 580",
-      "cpu": "Intel Core i5-11600K / AMD Ryzen 5 5600X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GeForce GTX 1650 / AMD Radeon RX 580, Intel Core i5-11600K / AMD Ryzen 5 5600X"
-    },
-    {
-      "title": "REPLACED",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 1060 (6GB) or equivalent",
-      "cpu": "Intel® Core™ i5-8400 Processor",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: GeForce GTX 1060 (6GB) or equivalent, Intel® Core™ i5-8400 Processor"
-    },
-    {
-      "title": "MOUSE: P.I. For Hire",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "GeForce RTX 3060 / Intel Arc B570 / Radeon RX 7600",
-      "cpu": "Intel Core i5 9600 / Ryzen 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce RTX 3060 / Intel Arc B570 / Radeon RX 7600, Intel Core i5 9600 / Ryzen 3600"
-    },
-    {
-      "title": "Hellblade II: Senua’s Saga",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "orange"
-      },
-      "gpu": "Nvidia RTX 3080 | AMD RX 6800 XT | Intel Arc A770",
-      "cpu": "Intel i7-10700K | AMD Ryzen 5 5600X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia RTX 3080 | AMD RX 6800 XT | Intel Arc A770, Intel i7-10700K | AMD Ryzen 5 5600X"
-    },
-    {
-      "title": "Gears of War: E-Day",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT",
-      "cpu": "AMD Ryzen 5 5600 / Intel i5-11600K",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT, AMD Ryzen 5 5600 / Intel i5-11600K"
     }
   ]
 }
