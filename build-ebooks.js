@@ -21,7 +21,7 @@ const KAT = "https://katalog.rokyknih.cz";
 const DBK = "https://www.databazeknih.cz";
 const KEEP_DAYS = 400;        // starší vydání se z dat vyhodí (stránka ukazuje max. 360 dní)
 const REFRESH_DAYS = 7;       // jak často obnovit hodnocení
-const MISS_RETRY_DAYS = 14;   // nenalezené na databazeknih zkusit znovu (mohou přibýt)
+const MISS_RETRY_DAYS = 7;    // nenalezené na databazeknih zkusit znovu (mohou přibýt)
 const MAX_LOOKUPS = 3000;     // strop dotazů na databazeknih za jeden běh
 const WORKERS = 3;
 
@@ -38,6 +38,18 @@ const dec = (s) => s.replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCo
   .replace(/&quot;/g, '"').replace(/&amp;/g, "&").replace(/&#0?39;/g, "'").replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n));
 // "Hory z křišťálu / Scarlett St. Clair ; přeložila…" → "Hory z křišťálu"
 const cleanTitle = (t) => t.split(" / ")[0].replace(/\s*\/\s*$/, "").trim();
+
+// "Hory z křišťálu / Scarlett St. Clair ; přeložila…" → "Scarlett St. Clair ; přeložila…"
+const respOf = (t) => t.split(" / ").slice(1).join(" / ").trim();
+const words = (t) => (t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length > 2);
+// Sedí příjmení některého autora z databazeknih na údaj v katalogu? (Larsson = Larssonová)
+function sameAuthor(resp, author) {
+  const have = words(resp);
+  return (author || "").split(",").some((a) => {
+    const sur = words(a).pop();
+    return !!sur && have.some((w) => w === sur || w.replace(/ova$/, "") === sur.replace(/ova$/, ""));
+  });
+}
 
 // Detail knihy na databazeknih → data, nebo null (nejde o knihu / slovenské vydání)
 function parseDbk(url, h) {
@@ -80,21 +92,23 @@ async function main() {
 
   // 1) katalog – letošní a loňské české e-knihy z Palmknih
   const year = new Date().getFullYear();
-  const cat = [];
+  const cat = [], seen = new Set();   // katalog za poslední stránkou vrací záznamy znovu → bez duplicit
   for (const y of [year, year - 1]) {
     const base = `/Search/Results?lookfor=&type=AllFields&filter%5B%5D=building%3A%22palmknihy%22&filter%5B%5D=language%3A%22Czech%22&filter%5B%5D=format%3A%22eBook%22&filter%5B%5D=publishDate%3A%22${y}%22&limit=20&page=`;
-    for (let pg = 1; pg < 400; pg++) {
+    for (let pg = 1, empty = 0; pg < 400 && empty < 2; pg++) {
       const h = await katGet(base + pg);
       if (pg === 1 && !/Výsledky vyhledávání/.test(h)) throw new Error("katalog se nenačetl (Anubis?)");
       const $ = cheerio.load(h); let n = 0;
       $(".result").each((_, el) => {
         const id = $(el).find(".hiddenId").attr("value");
-        if (!id || !id.startsWith("PALMKNIHY.")) return;
+        if (!id || !id.startsWith("PALMKNIHY.") || seen.has(id)) return;
+        seen.add(id);
         const isbn = ($(el).html().match(/"isbn":"(\d{9,13}X?)"/) || [])[1];
-        cat.push({ id, isbn: isbn13(isbn), title: cleanTitle($(el).find("a.title").first().text().trim()) });
+        const full = $(el).find("a.title").first().text().trim();
+        cat.push({ id, isbn: isbn13(isbn), title: cleanTitle(full), resp: respOf(full) });
         n++;
       });
-      if (!n) break;
+      empty = n ? 0 : empty + 1;   // dvě stránky po sobě bez nového záznamu = konec
     }
     console.log(`[ebooks] katalog ${y}: celkem ${cat.length}`);
   }
@@ -128,13 +142,17 @@ async function main() {
       const [u, h] = await dbkGet(`${DBK}/search?q=${c.isbn}`);
       if (u.includes("/prehled-knihy/")) { const d = parseDbk(u, h); if (d) return d; }
     }
-    // záložně podle názvu – první výsledek, jen když přesně sedí název
+    // záložně podle názvu – musí přesně sedět název a zároveň autor (stejný název mívá víc knih);
+    // když katalog autora neuvádí, jen pokud je kniha toho názvu ve výsledcích jediná
     if (c.title) {
       const [, h] = await dbkGet(`${DBK}/search?q=${encodeURIComponent(c.title)}`);
-      const m = h.match(/<a href="(\/prehled-knihy\/[^"]+)">\s*<picture>[\s\S]{0,600}?alt="Obálka knihy ([^"]+)"/);
-      if (m && norm(dec(m[2])) === norm(c.title)) {
-        const [u2, h2] = await dbkGet(DBK + m[1]);
-        const d = parseDbk(u2, h2); if (d) return d;
+      const hits = [...new Set([...h.matchAll(/<a href="(\/prehled-knihy\/[^"]+)">\s*<picture>[\s\S]{0,600}?alt="Obálka knihy ([^"]+)"/g)]
+        .filter((m) => norm(dec(m[2])) === norm(c.title)).map((m) => m[1]))];
+      if (!c.resp && hits.length !== 1) return null;
+      for (const href of hits.slice(0, 4)) {
+        const [u2, h2] = await dbkGet(DBK + href);
+        const d = parseDbk(u2, h2);
+        if (d && (!c.resp || sameAuthor(c.resp, d.author))) return d;
       }
     }
     return null;
