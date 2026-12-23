@@ -252,6 +252,21 @@
   .cont.form .fh span{flex:1;min-width:0}
   .cont.form input{width:100%;background:var(--bg3);border:1px solid var(--line);border-radius:8px;padding:8px 10px;color:var(--text);font:500 13px var(--sans);outline:none}
   .cont.form input:focus{border-color:var(--amber)}
+  /* víc her na Playdate v jedné kartě */
+  .pdlist{width:400px}
+  .pdh{display:flex;align-items:center;gap:8px;padding:12px 12px 8px;font-size:14px;font-weight:700}
+  .pdh small{margin-left:auto;font-weight:400;font-size:12px;color:var(--sub)}
+  .pdrows{max-height:236px;overflow-y:auto;scrollbar-width:thin;flex:1}
+  .pdrow{display:flex;align-items:center;gap:8px;padding:6px 12px}
+  .pdrow .pdth{flex:none;width:62px;height:37px;border-radius:5px;overflow:hidden;background:var(--bg3);display:block}
+  .pdrow .pdth img,.pdrow .pdth i{display:block;width:100%;height:100%;object-fit:cover}
+  .pdrow .m{flex:1;min-width:0} .pdrow .pdt{display:block;font-size:13px;font-weight:700} .pdrow .chg{color:var(--gold)}
+  .pdrow small{display:block;color:var(--sub);font-size:11.5px;white-space:nowrap}
+  .pdrow .bar{height:3px;border-radius:2px;background:rgba(255,255,255,.12);margin-top:4px;overflow:hidden} .pdrow .bar i{display:block;height:100%;background:var(--pd)}
+  .pdrow .qb{flex:none}
+  .pdadd{margin:4px 12px 12px;padding:7px;border:1.5px dashed rgba(255,255,255,.16);border-radius:8px;background:none;color:var(--sub);font-size:12px;cursor:pointer}
+  .pdadd:hover{color:var(--text);border-color:var(--pd)}
+  @media (max-width:900px){ .pdlist{width:min(340px,88vw)} .pdrow .pc{display:none} }
   .prog-cands{max-height:130px;overflow-y:auto;display:flex;flex-direction:column;gap:2px}
   .prog-cand{font-size:13px;padding:7px 8px;border-radius:6px;cursor:pointer}
   .prog-cand:hover{background:var(--bg3)}
@@ -800,12 +815,19 @@ const PROG_CFG = {
   game_nsw2:{icon:icon("joystick"), label:"Hra (Switch 2)", unit:"h", step:1, color:"var(--emerald)", emptyTxt:"+ přidat ručně", source:null},
   game_pd:{icon:icon("game"), label:"Hra (Playdate)", unit:"h", step:1, color:"var(--pd)", emptyTxt:"+ vybrat rozehrané", source:"game"},
 };
+// Na Playdate může být rozehraných víc her najednou: game_pd, game_pd2 … game_pd8. Každá má vlastní
+// slot (synchronizace, XP i deník fungují beze změny), v Pokračovat se ukazují v jedné společné kartě.
+const PD_SLOTS = ["game_pd", ...[2,3,4,5,6,7,8].map(n=>"game_pd"+n)];
+PD_SLOTS.forEach(k=>{ PROG_CFG[k] = PROG_CFG.game_pd; });
+const isPdSlot = cat => PD_SLOTS.includes(cat);
+const pdActive = () => PD_SLOTS.filter(k=>S.progress[k]).sort((a,b)=>(S.progress[a].startedAt||"").localeCompare(S.progress[b].startedAt||""));
+const pdFree = () => PD_SLOTS.find(k=>!S.progress[k]);
 function progressCandidates(cat){
   const cfg = PROG_CFG[cat];
   if(!cfg.source) return [];
   const baseCat = cfg.source;
   const src0 = baseCat==="movie" ? S.backlog.filter(b=>(b._category||"book")==="movie") : backlogByCategory(baseCat);
-  const src = cat==="game_pd" ? src0.filter(b=>b.playdate) : src0;   // Playdate slot nabízí jen Playdate hry
+  const src = isPdSlot(cat) ? src0.filter(b=>b.playdate && !PD_SLOTS.some(k=>isProgressActive(k,b.title))) : src0;   // Playdate sloty nabízí jen Playdate hry, které ještě neběží
   return src.map(b=>({
     title:b.title,
     image: (baseCat==="book"||baseCat==="comic")?b.cover:(baseCat==="movie"?b.poster:b.image),
@@ -814,7 +836,8 @@ function progressCandidates(cat){
     suggestedTotal: baseCat==="book" ? (b.pages||null) : (baseCat==="game" ? (hltbFor(b.title)?.hours ? Math.round(hltbFor(b.title).hours) : null) : null),
   }));
 }
-const PROG_SHORT = {book:"Beletrie", book_self:"Seberozvoj", comic:"Komiks", movie_solo:"Sám", movie_duo:"Ve dvou", game_pc:"PC", game_ps5:"PS5", game_nsw2:"Switch 2", game_pd:"Playdate"};
+const PROG_SHORT = {book:"Beletrie", book_self:"Seberozvoj", comic:"Komiks", movie_solo:"Sám", movie_duo:"Ve dvou", game_pc:"PC", game_ps5:"PS5", game_nsw2:"Switch 2"};
+PD_SLOTS.forEach(k=>{ PROG_SHORT[k] = "Playdate"; });
 function progressSlotHtml(cat){
   const cfg = PROG_CFG[cat];
   const item = S.progress[cat];
@@ -841,7 +864,8 @@ function progressSlotHtml(cat){
         ${!cat.startsWith("movie")?`<span class="tiny">z</span><input type="number" min="0" id="prog-tot" placeholder="celkem" value="${d.total||""}" />`:""}
         <span class="tiny">${cfg.unit}</span>
       </div>
-      <button class="addbtn prog-start" data-progstart="${cat}">${icon("play")} Začít</button>
+      <button class="addbtn prog-start" data-progstart="${cat}">${icon("play")} ${isPdSlot(cat)&&item?"Uložit":"Začít"}</button>
+      ${isPdSlot(cat)&&item?`<button class="qb rm" style="justify-content:center" data-progremove="${cat}">${icon("x")} Zrušit sledování</button>`:""}
     </div>`;
   }
 
@@ -870,11 +894,34 @@ function questXpLine(slot, item){
   const isChl = r.B.some(b=>b.k==="challenge");
   return `<div class="qxp">${isChl?`<span class="chg">${icon("crown")} Výzva týdne</span>`:""}<span>za dokončení</span><span class="xp${r.B.length?" boost":""}" title="${esc(xpTitle(r))}">+${r.xp} XP</span>${r.B.filter(b=>b.k!=="challenge").map(b=>`<span title="${esc(b.t)}" style="display:inline-flex">${icon(XP_B_IC[b.k])}</span>`).join("")}</div>`;
 }
+// Společná karta všech rozehraných her na Playdate (výběr a úprava se otevřou vedle ní jako formulář)
+function progressPdHtml(){
+  const act = pdActive(), cfg = PROG_CFG.game_pd;
+  const open = PD_SLOTS.find(k=>S.progSearching===k||S.progSetting===k);
+  const form = open ? progressSlotHtml(open) : "";
+  if(!act.length) return form || progressSlotHtml("game_pd");
+  const rows = act.map(k=>{
+    const it = S.progress[k], pct = it.total ? Math.min(100, Math.round(it.current/it.total*100)) : 0;
+    const r = xpCalc("game", {quest:it}), chl = r.B.some(b=>b.k==="challenge");
+    const link = (cls, inner) => it.url ? `<a class="${cls}" href="${esc(it.url)}" target="_blank" rel="noreferrer">${inner}</a>` : `<span class="${cls}">${inner}</span>`;
+    return `<div class="pdrow">${link("pdth", badImg(it.image) ? `<i style="background:${grad(it.title)}"></i>` : imgTag(it.image))}
+      <div class="m">${link("clip pdt", `${chl?`<span class="chg" title="Výzva týdne">${icon("crown")}</span> `:""}${esc(it.title)}`)}
+        <small>${fmtNum(it.current)} / ${it.total} ${cfg.unit}<span class="pc"> · ${pct} %</span> · <span class="xp" title="Za dokončení: ${esc(xpTitle(r))}">+${r.xp} XP</span></small>
+        <div class="bar"><i style="width:${pct}%"></i></div></div>
+      <button class="qb go" data-progdelta="${k}:1" title="+${cfg.step} ${cfg.unit}">${icon("plus")} ${cfg.step} ${cfg.unit}</button><button class="qb ico" data-progedit="${k}" title="Upravit nebo zrušit sledování">${icon("pencil")}</button></div>`;
+  }).join("");
+  const free = pdFree();
+  return form + `<div class="cont pdlist"><div class="pdh"><span class="pdsrc">Playdate</span> Rozehrané<small>${act.length} ${act.length===1?"hra":act.length<5?"hry":"her"}</small></div>
+    <div class="pdrows">${rows}</div>${free?`<button class="pdadd" data-progopen="${free}">${icon("plus")} Přidat další hru</button>`:""}</div>`;
+}
+// Karty do řady Pokračovat – Playdate sloty se sloučí do jedné karty na místě prvního z nich
+const progressCards = slots => slots.filter((c,i)=>!isPdSlot(c) || slots.findIndex(isPdSlot)===i).map(c=>isPdSlot(c)?progressPdHtml():progressSlotHtml(c)).join("");
 function progressWidgetHtml(){
   const order = ["book","book_self","comic","movie_solo","movie_duo","game_pc","game_ps5","game_nsw2","game_pd"];
   // rozjeté a právě upravované napřed, prázdné sloty na konec
-  const rank = c => (S.progSearching===c||S.progSetting===c) ? 0 : S.progress[c] ? 1 : 2;
-  return order.slice().sort((a,b)=>rank(a)-rank(b)).map(progressSlotHtml).join("");
+  const rank1 = c => (S.progSearching===c||S.progSetting===c) ? 0 : S.progress[c] ? 1 : 2;
+  const rank = c => isPdSlot(c) ? Math.min(...PD_SLOTS.map(rank1)) : rank1(c);
+  return progressCards(order.slice().sort((a,b)=>rank(a)-rank(b)));
 }
 // Je daný titul zrovna aktivní v tomhle slotu Aktivních questů? Používá se v Mém seznamu, ať
 // tlačítko "Začít" nenabízí start něčeho, co už reálně běží.
@@ -1931,7 +1978,7 @@ function backlogMovieTile(m){
 }
 function backlogGameTile(g){
   const pt = ptBadge(g.title, g.url);
-  if(g.playdate) return wTile(g, {below:`<div class="qa">${questPlatBtn("game_pd",g.title,icon("game"),"Začít na Playdate")}${rmBtn(g.title,"game")}${xpTag("game")}</div>`});
+  if(g.playdate) return wTile(g, {below:`<div class="qa">${questPlatBtn(PD_SLOTS.find(k=>isProgressActive(k,g.title))||pdFree()||"game_pd",g.title,icon("game"),"Začít na Playdate")}${rmBtn(g.title,"game")}${xpTag("game")}</div>`});
   return wTile(g, {below:`${pt?`<div class="ptl" style="padding:2px 0 4px">${pt}</div>`:""}<div class="qa">${questPlatBtn("game_pc",g.title,icon("monitor"),"Začít na PC")}${questPlatBtn("game_ps5",g.title,icon("game"),"Začít na PS5")}${questPlatBtn("game_nsw2",g.title,icon("joystick"),"Začít na Switch 2")}${rmBtn(g.title,"game")}${xpTag("game")}</div>`});
 }
 
@@ -1966,7 +2013,7 @@ function viewNews(){
   const active = Object.keys(PROG_CFG).filter(k=>S.progress[k]);
   const pull = hero ? " pull" : "";
   if(active.length){
-    html += `<section class="shelf${pull}"><h3>Pokračovat <small>tvoje aktivní questy</small><button class="more" data-goview="backlog">Můj seznam ›</button></h3><div class="srow">${active.map(progressSlotHtml).join("")}</div></section>`;
+    html += `<section class="shelf${pull}"><h3>Pokračovat <small>tvoje aktivní questy</small><button class="more" data-goview="backlog">Můj seznam ›</button></h3><div class="srow">${progressCards(active)}</div></section>`;
   }
   const sec = (t, small, arr, fn) => arr.length ? shelf(t, small, arr.map(fn).join("")) : "";
   const blocks = [
@@ -2481,7 +2528,7 @@ function viewBacklog(){
     <div class="st"><span style="color:var(--blue)">${icon("film")} Filmové</span><b>${movies.length}</b><small>filmy a seriály</small></div>
     <div class="st"><span style="color:var(--green)">${icon("game")} Herní</span><b>${games.length}</b><small>${hours?`${hours} h hraní · `:""}${games.filter(g=>{const st=czState(g.title);return st&&st.k!=="none";}).length} s češtinou</small></div>
     <div class="st"><span style="color:var(--red)">${icon("play")} Rozjeto</span><b>${activeN}</b><small>aktivních questů</small></div></div>`;
-  html += `<section class="shelf"><h3>Pokračovat <small>aktivní questy – jeden na kategorii</small></h3><div class="srow">${progressWidgetHtml()}</div></section>`;
+  html += `<section class="shelf"><h3>Pokračovat <small>aktivní questy – jeden na kategorii, na Playdate i víc her</small></h3><div class="srow">${progressWidgetHtml()}</div></section>`;
   html += `<section class="shelf" style="margin-bottom:12px"><h3>Přidat do seznamu</h3></section>` + addPanelHtml();
   if(!S.backlog.length){
     html += `<div class="empty">Seznam je prázdný. Přidej tituly tlačítkem + na dlaždicích, nebo je vyhledej výše.</div>`;
@@ -2914,7 +2961,7 @@ document.getElementById("view").onclick=e=>{
   if(e.target.dataset.podrmyes){ const id=S.podRm; S.podRm=null; savePodSubsAndSync(S.podSubs.filter(s=>podKey(s)!==id)); return; }
   const pch=e.target.closest("[data-podchart]"); if(pch){ S.podChart=pch.dataset.podchart; render(); return; }
   if(e.target.closest("[data-podaddtoggle]")){ S.podAdd=!S.podAdd; if(!S.podAdd){ S.podQ=""; S.podResults=[]; S.podMsg=""; } render(); if(S.podAdd) document.getElementById("podq")?.focus(); return; }
-  if(e.target.dataset.questyes){ const c=S.questAsk; S.questAsk=null; if(c){ S.progress[c]=null; saveProgressAndSync(S.progress); } render(); return; }
+  if(e.target.dataset.questyes){ const c=S.questAsk; S.questAsk=null; if(c){ if(S.progSetting===c){ S.progSetting=null; S.progDraft=null; } S.progress[c]=null; saveProgressAndSync(S.progress); } render(); return; }
   if(e.target.dataset.rmyes){ const a=S.rmAsk; S.rmAsk=null; if(a) removeBacklog(a.title, a.cat); else render(); return; }
   const gcz=e.target.dataset.gcz; if(gcz){ S.gameCz=gcz; render(); return; }
   const sd=e.target.dataset.sdir; if(sd){ const row=e.target.parentElement.querySelector(".srow"); row.scrollBy({left:+sd*Math.max(200,row.clientWidth*0.85), behavior:"smooth"}); return; }
