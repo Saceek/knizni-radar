@@ -32,7 +32,7 @@ function trackedGames() {
   const list = [];
   (loadJson("backlog.json") || []).filter((b) => b._category === "game").forEach((b) => list.push({ title: b.title, appid: b.appid || appidFromUrl(b.url) }));
   const prog = loadJson("progress.json") || {};
-  for (const k of ["game_pc", "game_ps5", "game_nsw2", "game"]) if (prog[k] && prog[k].title) list.push({ title: prog[k].title, appid: appidFromUrl(prog[k].url) });
+  for (const k of Object.keys(prog)) if (k.startsWith("game") && prog[k] && prog[k].title && !/play\.date|itch\.io/.test(prog[k].url || "")) list.push({ title: prog[k].title, appid: appidFromUrl(prog[k].url) });
   return list;
 }
 

@@ -252,21 +252,24 @@
   .cont.form .fh span{flex:1;min-width:0}
   .cont.form input{width:100%;background:var(--bg3);border:1px solid var(--line);border-radius:8px;padding:8px 10px;color:var(--text);font:500 13px var(--sans);outline:none}
   .cont.form input:focus{border-color:var(--amber)}
-  /* víc her na Playdate v jedné kartě */
-  .pdlist{width:400px}
-  .pdh{display:flex;align-items:center;gap:8px;padding:12px 12px 8px;font-size:14px;font-weight:700}
-  .pdh small{margin-left:auto;font-weight:400;font-size:12px;color:var(--sub)}
-  .pdrows{max-height:236px;overflow-y:auto;scrollbar-width:thin;flex:1}
-  .pdrow{display:flex;align-items:center;gap:8px;padding:6px 12px}
-  .pdrow .pdth{flex:none;width:62px;height:37px;border-radius:5px;overflow:hidden;background:var(--bg3);display:block}
-  .pdrow .pdth img,.pdrow .pdth i{display:block;width:100%;height:100%;object-fit:cover}
-  .pdrow .m{flex:1;min-width:0} .pdrow .pdt{display:block;font-size:13px;font-weight:700} .pdrow .chg{color:var(--gold)}
-  .pdrow small{display:block;color:var(--sub);font-size:11.5px;white-space:nowrap}
-  .pdrow .bar{height:3px;border-radius:2px;background:rgba(255,255,255,.12);margin-top:4px;overflow:hidden} .pdrow .bar i{display:block;height:100%;background:var(--pd)}
-  .pdrow .qb{flex:none}
-  .pdadd{margin:4px 12px 12px;padding:7px;border:1.5px dashed rgba(255,255,255,.16);border-radius:8px;background:none;color:var(--sub);font-size:12px;cursor:pointer}
-  .pdadd:hover{color:var(--text);border-color:var(--pd)}
-  @media (max-width:900px){ .pdlist{width:min(340px,88vw)} .pdrow .pc{display:none} }
+  /* víc rozjetých titulů jednoho druhu v jedné kartě */
+  .qlist{width:424px}
+  .qlh{display:flex;align-items:center;gap:8px;padding:12px 12px 8px;font-size:14px;font-weight:700}
+  .qlh small{margin-left:auto;font-weight:400;font-size:12px;color:var(--sub)}
+  .qlrows{max-height:236px;overflow-y:auto;scrollbar-width:thin;flex:1}
+  .qlrow{display:flex;align-items:center;gap:8px;padding:5px 12px}
+  .qlrow .qlth{flex:none;width:62px;height:40px;border-radius:5px;overflow:hidden;background:var(--bg3);display:block}
+  .qlrow .qlth.po{width:32px;height:46px}
+  .qlrow .qlth img,.qlrow .qlth i{display:block;width:100%;height:100%;object-fit:cover}
+  .qlrow .m{flex:1;min-width:0} .qlrow .qlt{display:block;font-size:13px;font-weight:700} .qlrow .chg{color:var(--gold)}
+  .qlrow small{display:block;color:var(--sub);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis} .qlrow .qltro{color:var(--amber)}
+  .qlrow .bar{height:3px;border-radius:2px;background:rgba(255,255,255,.12);margin-top:4px;overflow:hidden} .qlrow .bar i{display:block;height:100%}
+  .qlrow .qb{flex:none}
+  .qb.done{background:color-mix(in srgb,var(--green) 16%,transparent);border-color:var(--green);color:var(--green);justify-content:center}
+  .cont .ctl .qb.done{flex:1} .qlrow .qb.done{width:100%;margin-top:6px}
+  .qladd{margin:4px 12px 12px;padding:7px;border:1.5px dashed rgba(255,255,255,.16);border-radius:8px;background:none;color:var(--sub);font-size:12px;cursor:pointer}
+  .qladd:hover{color:var(--text);border-color:var(--amber)}
+  @media (max-width:900px){ .qlist{width:min(358px,92vw)} .qlrow .qlpc{display:none} .qlrow{gap:7px} .qlrow .qlth:not(.po){width:54px} .qlrow .go{padding-left:8px;padding-right:8px} }
   .prog-cands{max-height:130px;overflow-y:auto;display:flex;flex-direction:column;gap:2px}
   .prog-cand{font-size:13px;padding:7px 8px;border-radius:6px;cursor:pointer}
   .prog-cand:hover{background:var(--bg3)}
@@ -804,73 +807,75 @@ const DIARY_MONTHS = ["Leden","Únor","Březen","Duben","Květen","Červen","Če
 function diaryMonthLabel(dateStr){ const d=new Date(dateStr+"T00:00:00"); return `${DIARY_MONTHS[d.getMonth()]} ${d.getFullYear()}`; }
 
 // "Aktivní questy" widget - jeden aktivní quest na kategorii (kniha/film/hra dle platformy), drží fokus
-const PROG_CFG = {
-  book: {icon:icon("book"), label:"Beletrie", unit:"str.", step:10, color:"var(--violet)", emptyTxt:"+ vybrat rozečtené", source:"book"},
-  book_self:{icon:icon("plant"), label:"Seberozvoj", unit:"str.", step:10, color:"var(--green)", emptyTxt:"+ vybrat rozečtené", source:"book"},
-  comic:{icon:icon("comic"), label:"Komiks", unit:"str.", step:10, color:"var(--accent)", emptyTxt:"+ vybrat rozečtený", source:"comic"},
-  movie_solo:{icon:icon("film"), label:"Film / Seriál (sám)", unit:"%", step:5, color:"var(--cyan)", emptyTxt:"+ vybrat rozkoukané", source:"movie"},
-  movie_duo: {icon:icon("heart"), label:"Film / Seriál (s manželkou)", unit:"%", step:5, color:"var(--rose)", emptyTxt:"+ vybrat rozkoukané", source:"movie"},
-  game_pc: {icon:icon("monitor"), label:"Hra (PC)", unit:"h", step:1, color:"var(--amber)", emptyTxt:"+ vybrat rozehrané", source:"game"},
-  game_ps5:{icon:icon("game"), label:"Hra (PS5)", unit:"h", step:1, color:"var(--rose)", emptyTxt:"+ přidat ručně", source:null},
-  game_nsw2:{icon:icon("joystick"), label:"Hra (Switch 2)", unit:"h", step:1, color:"var(--emerald)", emptyTxt:"+ přidat ručně", source:null},
-  game_pd:{icon:icon("game"), label:"Hra (Playdate)", unit:"h", step:1, color:"var(--pd)", emptyTxt:"+ vybrat rozehrané", source:"game"},
+const PROG_BASE = {
+  game: {icon:icon("game"), label:"Hra", unit:"h", step:1, color:"var(--amber)", source:"game"},
+  book: {icon:icon("book"), label:"Kniha", unit:"str.", step:10, color:"var(--violet)", source:"book"},
+  comic:{icon:icon("comic"), label:"Komiks", unit:"str.", step:10, color:"var(--accent)", source:"comic"},
+  movie:{icon:icon("film"), label:"Film / seriál", unit:"%", step:5, color:"var(--cyan)", source:"movie"},
 };
-// Na Playdate může být rozehraných víc her najednou: game_pd, game_pd2 … game_pd8. Každá má vlastní
-// slot (synchronizace, XP i deník fungují beze změny), v Pokračovat se ukazují v jedné společné kartě.
-const PD_SLOTS = ["game_pd", ...[2,3,4,5,6,7,8].map(n=>"game_pd"+n)];
-PD_SLOTS.forEach(k=>{ PROG_CFG[k] = PROG_CFG.game_pd; });
-const isPdSlot = cat => PD_SLOTS.includes(cat);
-const pdActive = () => PD_SLOTS.filter(k=>S.progress[k]).sort((a,b)=>(S.progress[a].startedAt||"").localeCompare(S.progress[b].startedAt||""));
-const pdFree = () => PD_SLOTS.find(k=>!S.progress[k]);
-function progressCandidates(cat){
-  const cfg = PROG_CFG[cat];
-  if(!cfg.source) return [];
-  const baseCat = cfg.source;
-  const src0 = baseCat==="movie" ? S.backlog.filter(b=>(b._category||"book")==="movie") : backlogByCategory(baseCat);
-  const src = isPdSlot(cat) ? src0.filter(b=>b.playdate && !PD_SLOTS.some(k=>isProgressActive(k,b.title))) : src0;   // Playdate sloty nabízí jen Playdate hry, které ještě neběží
+// Každý rozjetý titul má vlastní slot (synchronizuje se po slotech, XP i deník fungují po titulech).
+// Názvy jako game_ps5, book_self nebo movie_duo jsou z doby dělení na platformy a druhy – dnes už jen
+// místa v pořadí, přejmenovat nejdou (jsou v progress.json a na ostatních zařízeních).
+const nSlots = (p, a, b) => Array.from({length:b-a+1}, (_,i)=>p+(a+i));
+const CAT_SLOTS = {
+  game: ["game_pc","game_ps5","game_nsw2","game_pd", ...nSlots("game_pd",2,8)],
+  book: ["book","book_self", ...nSlots("book_",3,8)],
+  comic:["comic", ...nSlots("comic_",2,6)],
+  movie:["movie_solo","movie_duo", ...nSlots("movie_",3,8)],
+};
+const PROG_CFG = {};
+Object.entries(CAT_SLOTS).forEach(([c,l])=>l.forEach(k=>{ PROG_CFG[k] = PROG_BASE[c]; }));
+// Karty v Pokračovat: jeden rozjetý titul = velká karta, dva a víc = seznam
+const QUEST_GROUPS = {
+  game: {label:"Hry", icon:"game", cats:["game"], next:"Další hra", empty:"vybrat rozehrané", n:["hra","hry","her"], color:"var(--amber)"},
+  book: {label:"Knihy a komiksy", icon:"book", cats:["book","comic"], next:"Další", empty:"vybrat rozečtené", n:["titul","tituly","titulů"], color:"var(--violet)"},
+  movie:{label:"Filmy a seriály", icon:"film", cats:["movie"], next:"Další", empty:"vybrat rozkoukané", n:["titul","tituly","titulů"], color:"var(--cyan)"},
+};
+const groupOf = slot => slot && Object.keys(QUEST_GROUPS).find(g=>QUEST_GROUPS[g].cats.includes(progCat(slot)));
+const groupActive = g => QUEST_GROUPS[g].cats.flatMap(c=>CAT_SLOTS[c]).filter(k=>S.progress[k]).sort((a,b)=>(S.progress[a].startedAt||"").localeCompare(S.progress[b].startedAt||""));
+const freeSlot = cat => CAT_SLOTS[cat].find(k=>!S.progress[k]);
+const groupFree = g => QUEST_GROUPS[g].cats.some(freeSlot);
+const activeSlot = (cat, title) => CAT_SLOTS[cat].find(k=>S.progress[k]?.title===title);
+function progressCandidates(baseCat){
+  if(!freeSlot(baseCat)) return [];
+  const src = S.backlog.filter(b=>(b._category||"book")===baseCat && !activeSlot(baseCat, b.title));   // jen co ještě neběží
   return src.map(b=>({
-    title:b.title,
+    cat:baseCat, title:b.title,
     image: (baseCat==="book"||baseCat==="comic")?b.cover:(baseCat==="movie"?b.poster:b.image),
     url: (baseCat==="book"||baseCat==="comic")?b.link:b.url,
     sub: (baseCat==="book"||baseCat==="comic")?b.author:(baseCat==="movie"?b.year:""),
     suggestedTotal: baseCat==="book" ? (b.pages||null) : (baseCat==="game" ? (hltbFor(b.title)?.hours ? Math.round(hltbFor(b.title).hours) : null) : null),
   }));
 }
-const PROG_SHORT = {book:"Beletrie", book_self:"Seberozvoj", comic:"Komiks", movie_solo:"Sám", movie_duo:"Ve dvou", game_pc:"PC", game_ps5:"PS5", game_nsw2:"Switch 2"};
-PD_SLOTS.forEach(k=>{ PROG_SHORT[k] = "Playdate"; });
+const progFormHead = (g, txt) => `<div class="fh"><span class="prog-ic-c" style="color:${QUEST_GROUPS[g].color}">${icon(QUEST_GROUPS[g].icon)}</span><span class="clip">${txt}</span><button class="qb ico" data-progcancel="1" title="Zavřít">${icon("x")}</button></div>`;
+// Výběr dalšího titulu do karty (S.progSearching = klíč karty z QUEST_GROUPS)
+function progressSearchHtml(g){
+  const G = QUEST_GROUPS[g], qTrim = (S.progQ||"").trim(), q = qTrim.toLowerCase();
+  const cands = G.cats.flatMap(progressCandidates).filter(c=>!q||c.title.toLowerCase().includes(q));
+  const manualRow = qTrim && freeSlot(G.cats[0]) ? `<div class="prog-cand prog-cand-manual" data-progpickmanual="${esc(qTrim)}">+ Přidat „${esc(qTrim)}“ ručně</div>` : "";
+  const emptyHint = (!cands.length && !qTrim) ? `<div class="tiny" style="padding:6px 0">V Mém seznamu nic dalšího není.</div>` : "";
+  return `<div class="cont form">${progFormHead(g, G.label)}
+    <input id="prog-q" placeholder="Hledat v Mém seznamu…" value="${esc(S.progQ)}" autocomplete="off" />
+    <div class="prog-cands">${cands.map(c=>`<div class="prog-cand" data-progpick="${esc(c.title)}" data-progcat="${c.cat}">${esc(c.title)}</div>`).join("")}${manualRow}${emptyHint}</div>
+  </div>`;
+}
 function progressSlotHtml(cat){
-  const cfg = PROG_CFG[cat];
+  const cfg = PROG_CFG[cat], g = groupOf(cat);
   const item = S.progress[cat];
-  const head = (txt, close) => `<div class="fh"><span class="prog-ic-c" style="color:${cfg.color}">${cfg.icon}</span><span class="clip">${txt}</span>${close?`<button class="qb ico" data-progcancel="${cat}" title="Zavřít">${icon("x")}</button>`:""}</div>`;
-
-  if(S.progSearching===cat){
-    const q=(S.progQ||"").trim().toLowerCase();
-    const cands = progressCandidates(cat).filter(c=>!q||c.title.toLowerCase().includes(q));
-    const qTrim = (S.progQ||"").trim();
-    const manualRow = qTrim ? `<div class="prog-cand prog-cand-manual" data-progpickmanual="${esc(qTrim)}">+ Přidat „${esc(qTrim)}“ ručně</div>` : "";
-    const emptyHint = (!cands.length && !qTrim) ? `<div class="tiny" style="padding:6px 0">${cfg.source?"V Mém seznamu nic z této kategorie.":"Zadej název hry."}</div>` : "";
-    return `<div class="cont form">${head(cfg.label, true)}
-      <input id="prog-q" placeholder="${cfg.source?"Hledat v Mém seznamu…":"Název hry…"}" value="${esc(S.progQ)}" autocomplete="off" />
-      <div class="prog-cands">${cands.map(c=>`<div class="prog-cand" data-progpick="${esc(c.title)}">${esc(c.title)}</div>`).join("")}${manualRow}${emptyHint}</div>
-    </div>`;
-  }
 
   if(S.progSetting===cat){
     const d = S.progDraft || {current:0, total: cat.startsWith("movie")?100:0};
-    return `<div class="cont form">${head(esc(d.title||cfg.label), true)}
+    return `<div class="cont form">${progFormHead(g, esc(d.title||cfg.label))}
       <div class="tiny">Kolik už máš za sebou?</div>
       <div class="prog-fields">
         <input type="number" min="0" id="prog-cur" placeholder="aktuálně" value="${d.current}" />
         ${!cat.startsWith("movie")?`<span class="tiny">z</span><input type="number" min="0" id="prog-tot" placeholder="celkem" value="${d.total||""}" />`:""}
         <span class="tiny">${cfg.unit}</span>
       </div>
-      <button class="addbtn prog-start" data-progstart="${cat}">${icon("play")} ${isPdSlot(cat)&&item?"Uložit":"Začít"}</button>
-      ${isPdSlot(cat)&&item?`<button class="qb rm" style="justify-content:center" data-progremove="${cat}">${icon("x")} Zrušit sledování</button>`:""}
+      <button class="addbtn prog-start" data-progstart="${cat}">${icon("play")} ${item?"Uložit":"Začít"}</button>
+      ${item&&progCat(cat)==="game"?doneBtn(cat):""}
+      ${item?`<button class="qb rm" style="justify-content:center" data-progremove="${cat}">${icon("x")} Zrušit sledování</button>`:""}
     </div>`;
-  }
-
-  if(!item){
-    return `<div class="cont empty-slot" data-progopen="${cat}" style="--c:${cfg.color}" role="button" tabindex="0"><div>${cfg.icon}<b>${cfg.label}</b><small>${cfg.emptyTxt.replace(/^\+\s*/,"")}</small></div></div>`;
   }
 
   const pct = item.total ? Math.min(100, Math.round(item.current/item.total*100)) : 0;
@@ -881,11 +886,12 @@ function progressSlotHtml(cat){
   return `<div class="cont">
     <div class="cim">${item.url?`<a href="${esc(item.url)}" target="_blank" rel="noreferrer">${img}</a>`:img}</div>
     <div class="pb"><i style="width:${pct}%"></i></div>
-    <div class="cb"><div class="ttl"><b class="clip" title="${esc(item.title)}">${esc(item.title)}</b><small>${fmtNum(item.current)} / ${item.total} ${cfg.unit} · ${pct} %</small></div><span class="pl"${cat.startsWith("book")?` style="color:${cfg.color}"`:""}><span class="prog-ic-c">${cfg.icon}</span>${PROG_SHORT[cat]}</span></div>
+    <div class="cb"><div class="ttl"><b class="clip" title="${esc(item.title)}">${esc(item.title)}</b><small>${fmtNum(item.current)} / ${item.total} ${cfg.unit} · ${pct} %</small></div><span class="pl"><span class="prog-ic-c">${cfg.icon}</span>${cfg.label}</span></div>
     ${isGame && ptBadge(item.title, item.url) ? `<div class="ptl">${ptBadge(item.title, item.url)}</div>` : ""}
     ${questXpLine(cat, item)}
-    <div class="ctl"><button class="qb ico" data-progdelta="${cat}:-1" title="−${cfg.step} ${cfg.unit}">${icon("minus")}</button><button class="qb go" data-progdelta="${cat}:1" title="+${cfg.step} ${cfg.unit}">${icon("plus")} ${cfg.step} ${cfg.unit}</button><span class="sp"></span>${isPdSlot(cat)&&pdFree()?`<button class="qb" data-progopen="${pdFree()}" title="Přidat další hru na Playdate">${icon("plus")} Další hra</button>`:""}
+    <div class="ctl"><button class="qb ico" data-progdelta="${cat}:-1" title="−${cfg.step} ${cfg.unit}">${icon("minus")}</button><button class="qb go" data-progdelta="${cat}:1" title="+${cfg.step} ${cfg.unit}">${icon("plus")} ${cfg.step} ${cfg.unit}</button><span class="sp"></span>${groupFree(g)?`<button class="qb" data-progopen="${g}" title="Přidat další titul">${icon("plus")} ${QUEST_GROUPS[g].next}</button>`:""}
       <button class="qb ico" data-progedit="${cat}" title="Upravit">${icon("pencil")}</button><button class="qb ico rm" data-progremove="${cat}" title="Zrušit sledování">${icon("x")}</button></div>
+    ${isOverdue(cat)?`<div class="ctl">${doneBtn(cat)}</div>`:""}
   </div>`;
 }
 // Řádek „za dokončení +X XP“ na kartě rozjetého questu, s ikonkami aktivních bonusů
@@ -894,72 +900,51 @@ function questXpLine(slot, item){
   const isChl = r.B.some(b=>b.k==="challenge");
   return `<div class="qxp">${isChl?`<span class="chg">${icon("crown")} Výzva týdne</span>`:""}<span>za dokončení</span><span class="xp${r.B.length?" boost":""}" title="${esc(xpTitle(r))}">+${r.xp} XP</span>${r.B.filter(b=>b.k!=="challenge").map(b=>`<span title="${esc(b.t)}" style="display:inline-flex">${icon(XP_B_IC[b.k])}</span>`).join("")}</div>`;
 }
-// Společná karta všech rozehraných her na Playdate (výběr a úprava se otevřou vedle ní jako formulář)
-function progressPdHtml(){
-  const act = pdActive(), cfg = PROG_CFG.game_pd;
-  const open = PD_SLOTS.find(k=>S.progSearching===k||S.progSetting===k);
-  const form = open ? progressSlotHtml(open) : "";
-  if(!act.length) return form || progressSlotHtml("game_pd");
-  // jediná hra = velká karta jako u ostatních questů, seznam až od dvou
-  if(act.length===1) return (open && open!==act[0] ? form : "") + progressSlotHtml(act[0]);
+// Karta jednoho druhu (hry / knihy a komiksy / filmy a seriály); výběr a úprava se otevřou vedle ní jako formulář
+function progressGroupHtml(g){
+  const G = QUEST_GROUPS[g], act = groupActive(g);
+  const setting = groupOf(S.progSetting)===g ? S.progSetting : null;
+  const form = S.progSearching===g ? progressSearchHtml(g) : setting ? progressSlotHtml(setting) : "";
+  if(!act.length) return form || `<div class="cont empty-slot" data-progopen="${g}" style="--c:${G.color}" role="button" tabindex="0"><div>${icon(G.icon)}<b>${G.label}</b><small>${G.empty}</small></div></div>`;
+  if(act.length===1) return setting===act[0] ? form : form + progressSlotHtml(act[0]);
   const rows = act.map(k=>{
-    const it = S.progress[k], pct = it.total ? Math.min(100, Math.round(it.current/it.total*100)) : 0;
-    const r = xpCalc("game", {quest:it}), chl = r.B.some(b=>b.k==="challenge");
+    const it = S.progress[k], cfg = PROG_CFG[k], cat = progCat(k), pct = it.total ? Math.min(100, Math.round(it.current/it.total*100)) : 0;
+    const r = xpCalc(cat, {quest:it}), chl = r.B.some(b=>b.k==="challenge");
+    const pt = cat==="game" ? playtimeFor(it.title, it.url) : null, ach = achPctOf(pt);
     const link = (cls, inner) => it.url ? `<a class="${cls}" href="${esc(it.url)}" target="_blank" rel="noreferrer">${inner}</a>` : `<span class="${cls}">${inner}</span>`;
-    return `<div class="pdrow">${link("pdth", badImg(it.image) ? `<i style="background:${grad(it.title)}"></i>` : imgTag(it.image))}
-      <div class="m">${link("clip pdt", `${chl?`<span class="chg" title="Výzva týdne">${icon("crown")}</span> `:""}${esc(it.title)}`)}
-        <small>${fmtNum(it.current)} / ${it.total} ${cfg.unit}<span class="pc"> · ${pct} %</span> · <span class="xp" title="Za dokončení: ${esc(xpTitle(r))}">+${r.xp} XP</span></small>
-        <div class="bar"><i style="width:${pct}%"></i></div></div>
+    return `<div class="qlrow">${link("qlth"+(cat==="game"?"":" po"), badImg(it.image) ? `<i style="background:${grad(it.title)}"></i>` : imgTag(it.image))}
+      <div class="m">${link("clip qlt", `${chl?`<span class="chg" title="Výzva týdne">${icon("crown")}</span> `:""}${esc(it.title)}`)}
+        <small>${cfg.unit==="%"?`${pct} %`:`${pt?.min?`<span class="qltro" title="Čas se doplňuje sám: ${pt.src} · odehráno ${fmtHours(pt.min)}">${icon("clock")} ${fmtNum(it.current)}</span>`:fmtNum(it.current)} / ${it.total} ${cfg.unit}<span class="qlpc"> · ${pct} %</span>`}${ach!=null?` · <span class="qltro" title="Achievementy${pt.min?` · odehráno ${fmtHours(pt.min)} (${pt.src})`:""}">${icon("trophy")} ${ach} %</span>`:""} · <span class="xp" title="Za dokončení: ${esc(xpTitle(r))}">+${r.xp} XP</span></small>
+        <div class="bar"><i style="width:${pct}%;background:${G.color}"></i></div>${isOverdue(k)?doneBtn(k):""}</div>
       <button class="qb go" data-progdelta="${k}:1" title="+${cfg.step} ${cfg.unit}">${icon("plus")} ${cfg.step} ${cfg.unit}</button><button class="qb ico" data-progedit="${k}" title="Upravit nebo zrušit sledování">${icon("pencil")}</button></div>`;
   }).join("");
-  const free = pdFree();
-  return form + `<div class="cont pdlist"><div class="pdh"><span class="pdsrc">Playdate</span> Rozehrané<small>${act.length} ${act.length===1?"hra":act.length<5?"hry":"her"}</small></div>
-    <div class="pdrows">${rows}</div>${free?`<button class="pdadd" data-progopen="${free}">${icon("plus")} Přidat další hru</button>`:""}</div>`;
+  return form + `<div class="cont qlist"><div class="qlh">${icon(G.icon)} ${G.label}<small>${act.length} ${G.n[act.length<5?1:2]}</small></div>
+    <div class="qlrows">${rows}</div>${groupFree(g)?`<button class="qladd" data-progopen="${g}">${icon("plus")} ${g==="game"?"Přidat další hru":"Přidat další"}</button>`:""}</div>`;
 }
-// Karty do řady Pokračovat – Playdate sloty se sloučí do jedné karty na místě prvního z nich
-const progressCards = slots => slots.filter((c,i)=>!isPdSlot(c) || slots.findIndex(isPdSlot)===i).map(c=>isPdSlot(c)?progressPdHtml():progressSlotHtml(c)).join("");
 function progressWidgetHtml(){
-  const order = ["book","book_self","comic","movie_solo","movie_duo","game_pc","game_ps5","game_nsw2","game_pd"];
-  // rozjeté a právě upravované napřed, prázdné sloty na konec
-  const rank1 = c => (S.progSearching===c||S.progSetting===c) ? 0 : S.progress[c] ? 1 : 2;
-  const rank = c => isPdSlot(c) ? Math.min(...PD_SLOTS.map(rank1)) : rank1(c);
-  return progressCards(order.slice().sort((a,b)=>rank(a)-rank(b)));
+  // rozjeté a právě upravované napřed, prázdné karty na konec
+  const rank = g => (S.progSearching===g||groupOf(S.progSetting)===g) ? 0 : groupActive(g).length ? 1 : 2;
+  return Object.keys(QUEST_GROUPS).sort((a,b)=>rank(a)-rank(b)).map(progressGroupHtml).join("");
 }
-// Je daný titul zrovna aktivní v tomhle slotu Aktivních questů? Používá se v Mém seznamu, ať
-// tlačítko "Začít" nenabízí start něčeho, co už reálně běží.
-const isProgressActive = (cat, title) => S.progress[cat] && S.progress[cat].title===title;
-// Verze pro platformové ikony (film sám/spolu, hra PC/PS5/Switch) - aktivní slot dostane
-// zelený "probíhá" vzhled s procenty místo klikacího tlačítka na start.
-function questPlatBtn(cat, title, ic, tooltip){
-  if(isProgressActive(cat,title)){
-    const item=S.progress[cat];
-    const pct = item.total ? Math.round(item.current/item.total*100) : 0;
-    return `<span class="qb live" title="Probíhá: ${item.current}/${item.total} ${cfgUnitFor(cat)}">${ic} ${pct} %</span>`;
-  }
-  return `<button class="qb" data-qscat="${cat}" data-qstitle="${esc(title)}" title="${esc(tooltip)}">${ic} ${PROG_SHORT[cat]}</button>`;
-}
-const cfgUnitFor = cat => PROG_CFG[cat]?.unit || "";
+// Titul, který zrovna běží, ukáže v Mém seznamu místo tlačítka „Začít“ procenta
 function questStartOrActive(cat, title){
-  if(isProgressActive(cat, title)){
-    const pct = S.progress[cat].total ? Math.round(S.progress[cat].current/S.progress[cat].total*100) : 0;
-    return `<span class="qb live" title="Právě probíhá">${icon("play")} ${pct} %</span>`;
-  }
-  return null;
+  const item = S.progress[activeSlot(cat, title)];
+  if(!item) return null;
+  const pct = item.total ? Math.min(100, Math.round(item.current/item.total*100)) : 0;
+  return `<span class="qb live" title="Probíhá: ${fmtNum(item.current)}/${item.total} ${PROG_BASE[cat].unit}">${icon("play")} ${pct} %</span>`;
 }
+// Otevře zápis do deníku. Quest zmizí z Pokračovat až po uložení – zavřením okna se o nic nepřijde
 function progressFinish(cat){
   const item = S.progress[cat];
-  S.progress[cat]=null;
-  saveProgressAndSync(S.progress);
-  render();
-  if(item){
-    const diaryCat = progCat(cat);
-    showDiaryModal({title:item.title, image:item.image||null, url:item.url||null, sub:item.sub||null, cat:diaryCat, quest:item, slot:cat});
-  }
+  if(!item) return;
+  showDiaryModal({title:item.title, image:item.image||null, url:item.url||null, sub:item.sub||null, cat:progCat(cat), quest:item, slot:cat});
 }
+// Hra na 100 % odhadu ještě nemusí být dohraná – hodiny běží dál a ukončí ji až tohle tlačítko
+const doneBtn = cat => `<button class="qb done" data-progdone="${cat}" title="Zapsat do deníku a ukončit sledování">${icon("check")} Dohráno</button>`;
+const isOverdue = cat => progCat(cat)==="game" && S.progress[cat]?.total && S.progress[cat].current>=S.progress[cat].total;
 // Přímý start questu z karty v Backlogu - obchází ruční hledání, položka se dohledá podle názvu
-function startQuestFromBacklog(cat, title){
+function startQuestFromBacklog(baseCat, title){
   // i podle kategorie – stejný název může mít kniha i film (Osamělý vlk)
-  const baseCat = PROG_CFG[cat].source || "game";
   const b = S.backlog.find(x=>x.title===title && (x._category||"book")===baseCat) || S.backlog.find(x=>x.title===title);
   if(!b) return;
   const item = (baseCat==="book"||baseCat==="comic")
@@ -967,10 +952,8 @@ function startQuestFromBacklog(cat, title){
     : baseCat==="movie"
     ? {title:b.title, image:b.poster||null, url:b.url||null, sub:b.year||null, suggestedTotal:null}
     : {title:b.title, image:b.image||null, url:b.url||null, sub:null, suggestedTotal: hltbFor(b.title)?.hours ? Math.round(hltbFor(b.title).hours) : null};
-  if(S.progress[cat]){
-    const ok = confirm(`Přepnout ${PROG_CFG[cat].label} z "${S.progress[cat].title}" na "${item.title}"?\nRozečtené "${S.progress[cat].title}" zůstane v backlogu s uloženým progresem.`);
-    if(!ok) return;
-  }
+  const cat = freeSlot(baseCat);
+  if(!cat){ alert("Najednou jde mít v téhle kategorii rozjetých nejvýš "+CAT_SLOTS[baseCat].length+" titulů. Nejdřív něco dokonči nebo zruš."); return; }
   S.progSearching=null;
   S.progSetting=cat;
   const defaultTotal = cat.startsWith("movie") ? 100 : (item.suggestedTotal || 0);
@@ -979,14 +962,14 @@ function startQuestFromBacklog(cat, title){
   window.scrollTo({top:0, behavior:"smooth"});
 }
 function mountProgressWidget(){
-  document.querySelectorAll("[data-progopen]").forEach(el=>el.onclick=()=>{ S.progSearching=el.dataset.progopen; S.progQ=""; render(); });
+  document.querySelectorAll("[data-progopen]").forEach(el=>el.onclick=()=>{ S.progSetting=null; S.progDraft=null; S.progSearching=el.dataset.progopen; S.progQ=""; render(); });
   document.querySelectorAll("[data-progcancel]").forEach(el=>el.onclick=()=>{ S.progSearching=null; S.progSetting=null; S.progDraft=null; render(); });
   const qi=document.getElementById("prog-q");
   if(qi){ qi.oninput=e=>{ S.progQ=e.target.value; render(); }; qi.focus(); const v=qi.value; qi.value=""; qi.value=v; }
   document.querySelectorAll("[data-progpick]").forEach(el=>el.onclick=()=>{
-    const cat=S.progSearching;
-    const c=progressCandidates(cat).find(x=>x.title===el.dataset.progpick);
-    if(!c) return;
+    const c=progressCandidates(el.dataset.progcat).find(x=>x.title===el.dataset.progpick);
+    const cat=freeSlot(el.dataset.progcat);
+    if(!c || !cat) return;
     S.progSearching=null;
     S.progSetting=cat;
     const defaultTotal = cat.startsWith("movie") ? 100 : (c.suggestedTotal || 0);
@@ -994,7 +977,8 @@ function mountProgressWidget(){
     render();
   });
   document.querySelectorAll("[data-progpickmanual]").forEach(el=>el.onclick=()=>{
-    const cat=S.progSearching;
+    const cat=freeSlot(QUEST_GROUPS[S.progSearching].cats[0]);
+    if(!cat) return;
     const title=el.dataset.progpickmanual;
     S.progSearching=null;
     S.progSetting=cat;
@@ -1007,6 +991,7 @@ function mountProgressWidget(){
     const cat=el.dataset.progedit;
     const item=S.progress[cat];
     if(!item) return;
+    S.progSearching=null;
     S.progSetting=cat;
     S.progDraft={...item};
     render();
@@ -1015,14 +1000,15 @@ function mountProgressWidget(){
   if(startBtn) startBtn.onclick=()=>{
     const cat=startBtn.dataset.progstart;
     const curEl=document.getElementById("prog-cur"), totEl=document.getElementById("prog-tot");
-    const current=Math.max(0, parseInt(curEl?.value,10)||0);
+    const current=Math.max(0, Math.round((parseFloat(curEl?.value)||0)*10)/10);
     const total=cat.startsWith("movie")?100:Math.max(1, parseInt(totEl?.value,10)||1);
     const d=S.progDraft||{};
-    S.progress[cat]={title:d.title, image:d.image||null, url:d.url||null, sub:d.sub||null, current:Math.min(current,total), total, startedAt:(d.title===S.progress[cat]?.title && S.progress[cat]?.startedAt) || d.startedAt || todayYmd()};
+    S.progress[cat]={title:d.title, image:d.image||null, url:d.url||null, sub:d.sub||null, current:progCat(cat)==="game"?current:Math.min(current,total), total, startedAt:(d.title===S.progress[cat]?.title && S.progress[cat]?.startedAt) || d.startedAt || todayYmd()};
     S.progSetting=null; S.progDraft=null;
     saveProgressAndSync(S.progress);
     render();
   };
+  document.querySelectorAll("[data-progdone]").forEach(el=>el.onclick=()=>progressFinish(el.dataset.progdone));
   document.querySelectorAll("[data-progremove]").forEach(el=>el.onclick=()=>{
     S.questAsk=el.dataset.progremove;
     render();
@@ -1032,10 +1018,11 @@ function mountProgressWidget(){
     const cfg=PROG_CFG[cat]; const item=S.progress[cat];
     if(!item) return;
     const dir=+stepStr;
-    item.current = Math.max(0, Math.min(item.total, item.current + dir*cfg.step));
-    if(item.current>=item.total){ progressFinish(cat); return; }
+    const game = progCat(cat)==="game";
+    item.current = Math.max(0, Math.min(game?Infinity:item.total, Math.round((item.current + dir*cfg.step)*10)/10));
     saveProgressAndSync(S.progress);
     render();
+    if(!game && dir>0 && item.current>=item.total) progressFinish(cat);
   });
 }
 
@@ -1058,7 +1045,7 @@ function bonusPanelHtml(){
   const daysLeft = ch ? dayDiff(todayYmd(), ch.end) : 0;
   const chBody = !ch ? `<small>Rozjeď nějaký quest v Pokračovat – každé pondělí se z rozjetých losuje výzva (starší quest = větší šance).</small>`
     : ch.done ? `<div class="chl">${ch.image?`<div class="th" style="background-image:url('${esc(ch.image)}')"></div>`:""}<div><b>${esc(ch.title)}</b><small style="color:var(--green)">${icon("check")} Splněno! Další výzva v pondělí.</small></div></div>`
-    : (()=>{ const it=S.progress[ch.slot]; const r=xpCalc(ch.cat,{quest:it}); const pct=it.total?Math.round(it.current/it.total*100):0;
+    : (()=>{ const it=S.progress[ch.slot]; const r=xpCalc(ch.cat,{quest:it}); const pct=it.total?Math.min(100,Math.round(it.current/it.total*100)):0;
         return `<div class="chl">${ch.image?`<div class="th" style="background-image:url('${esc(ch.image)}')"></div>`:""}<div style="min-width:0"><b class="clip">${esc(ch.title)}</b>
           <small>${pct} % hotovo · do neděle ${endD.getDate()}. ${endD.getMonth()+1}. (${daysLeft===0?"dnes poslední den":daysLeft===1?"zbývá 1 den":daysLeft<5?`zbývají ${daysLeft} dny`:`zbývá ${daysLeft} dní`})</small>
           <div class="big" style="margin-top:4px" title="${esc(xpTitle(r))}">+${r.xp} XP</div></div></div>`; })();
@@ -1181,6 +1168,7 @@ function diaryModalHtml(){
 function showDiaryModal(prefill){
   const existing=document.getElementById("diary-modal");
   if(existing){ existing.remove(); return; }
+  S.diaryFinish=prefill?.slot||null;
   S.diaryCat=prefill?.cat||"book"; S.diaryQ=prefill?.title||""; S.diarySelected=prefill?prefill:null; S.diaryDate=new Date().toISOString().slice(0,10); S.diaryNote="";
   const div=document.createElement("div");
   div.id="diary-modal";
@@ -1226,13 +1214,14 @@ function mountDiaryModal(div){
     const qHit = (sel?.quest && sel.quest.title===entry.title) ? [sel.slot, sel.quest]
       : Object.entries(S.progress).find(([k,p])=>p && PROG_CFG[k] && p.title===entry.title && progCat(k)===entry._category) || [];
     const quest = qHit[1] || null;
-    // druh knihy (Beletrie / Seberozvoj) podle slotu, ze kterého se dokončovalo
-    if(entry._category==="book" && qHit[0]?.startsWith("book")) entry.kind = qHit[0]==="book_self" ? "self" : "fic";
     const xr = xpCalc(entry._category, {quest, date:entry.date, roll:true});
     entry.xp = xr.xp;
     if(xr.B.length) entry.xpB = xr.B;
     S.diary.push(entry);
     saveDiaryAndSync(S.diary);
+    // až teď (po výpočtu XP, ať se neztratí bonus výzvy týdne) quest zmizí z Pokračovat
+    if(S.diaryFinish && qHit[0]===S.diaryFinish && S.progress[S.diaryFinish]?.title===entry.title){ S.progress[S.diaryFinish]=null; if(S.progSetting===S.diaryFinish){ S.progSetting=null; S.progDraft=null; } saveProgressAndSync(S.progress); }
+    S.diaryFinish=null;
     if(inBacklog(entry.title,entry._category)) removeBacklog(entry.title,entry._category);
     div.remove();
     render();
@@ -1364,7 +1353,7 @@ const todayYmd = () => ymd(Date.now());
 const dayDiff = (from, to=todayYmd()) => Math.max(0, Math.round((Date.parse(to)-Date.parse(from))/864e5));
 const fmtX = n => (Math.round(n*10)/10).toString().replace(".",",");
 const seedRand = s => { let h=2166136261; for(const c of String(s)){ h^=c.charCodeAt(0); h=Math.imul(h,16777619); } h^=h>>>13; h=Math.imul(h,1274126177); return ((h^(h>>>16))>>>0)/4294967296; };
-const progCat = slot => slot.startsWith("game")?"game":slot.startsWith("movie")?"movie":slot.startsWith("book")?"book":slot;
+const progCat = slot => slot.startsWith("game")?"game":slot.startsWith("movie")?"movie":slot.startsWith("book")?"book":slot.startsWith("comic")?"comic":slot;
 const weekStart = (t=Date.now()) => { const x=new Date(t); x.setHours(12,0,0,0); x.setDate(x.getDate()-((x.getDay()+6)%7)); return ymd(x); };
 const lastWin = cat => S.diary.filter(e=>e._category===cat).map(e=>e.date).sort().pop()||null;
 function hungerMult(cat){ const l=lastWin(cat); const w=l?Math.floor(dayDiff(l)/7):10; return Math.min(2, 1+0.1*Math.max(0,w-1)); }
@@ -1587,7 +1576,7 @@ async function loadPlaytime(){
 }
 // odehraný čas hry ze všech zdrojů – vyhrává ten s víc minutami, achievementy z toho, kde jsou
 function playtimeFor(title, url){
-  if(!S.pt) return null;
+  if(!S.pt || /play\.date|itch\.io/.test(url||"")) return null;   // hry na Playdate nemají odkud brát čas (stejnojmenná hra na Steamu by se pletla)
   const appid = ((url||"").match(/store\.steampowered\.com\/app\/(\d+)/)||[])[1];
   const st = (appid && S.pt.steamById.get(appid)) || S.pt.steam.get(czKey(title));
   const xb = S.pt.xbox.get(czKey(title));
@@ -1599,17 +1588,18 @@ function playtimeFor(title, url){
   return { min: best.min||0, src: best.src, last: best.last||null, ach };
 }
 const fmtHours = m => (m/60).toLocaleString("cs-CZ",{maximumFractionDigits:1}) + " h";
+// Steam dává počty (done/total), Xbox někdy jen procenta (pct)
+const achPctOf = p => !p?.ach ? null : p.ach.total ? Math.round(p.ach.done/p.ach.total*100) : p.ach.pct ?? null;
 function ptBadge(title, url){
   const p = playtimeFor(title, url);
   if(!p) return "";
-  // Steam dává počty (done/total), Xbox někdy jen procenta (pct)
-  const achPct = !p.ach ? null : p.ach.total ? Math.round(p.ach.done/p.ach.total*100) : p.ach.pct;
+  const achPct = achPctOf(p);
   if(!p.min && !achPct) return "";
   const tip = `${p.src}${p.min?` · odehráno ${fmtHours(p.min)}`:""}${p.ach?` · achievementy${p.ach.total?`${p.ach.done}/${p.ach.total}`:`${p.ach.pct} %`}`:""}${p.last?` · naposledy ${p.last}`:""}`;
   return `<span class="ptb" title="${esc(tip)}">${p.min?`${icon("clock")} ${fmtHours(p.min)}`:""}${achPct!=null?` ${icon("trophy")} ${achPct} %`:""}</span>`;
 }
-// Aktivní quest na PC se posune podle reálně odehraných hodin (jen nahoru, nikdy nesníží ruční zápis)
-// Platí pro všechny herní sloty (Game Pass hra může být zařazená i jako PS5), přesně na desetinu hodiny.
+// Všechny rozehrané hry se posunou podle reálně odehraných hodin (jen nahoru, nikdy nesníží ruční zápis)
+// (Steam i Xbox / Game Pass), přesně na desetinu hodiny.
 // Quest drží vlastní kopii názvu a obrázku z chvíle spuštění. Titul přidaný odkazem a hned rozjetý
 // tak zůstal s názvem z adresy a bez plakátu, i když je obohacení později doplní do Mého seznamu.
 // Spáruje se podle odkazu (ČSFD / Steam / databazeknih ID) a chybějící údaje se převezmou.
@@ -1638,14 +1628,13 @@ function healQuests(){
 function applyPlaytime(){
   if(!S.progress) return;
   let changed = false;
-  for(const cat of ["game_pc","game_ps5","game_nsw2"]){
+  for(const cat of CAT_SLOTS.game){
     const item = S.progress[cat];
     if(!item) continue;
     const p = playtimeFor(item.title, item.url);
     if(!p || !p.min) continue;
     const h = Math.round(p.min/6)/10;
-    const next = item.total ? Math.min(h, item.total) : h;
-    if(next > item.current){ item.current = next; changed = true; }
+    if(h > item.current){ item.current = h; changed = true; }   // i přes odhad (23 / 20 h) – hru ukončí až „Dohráno“
   }
   if(changed) saveProgressAndSync(S.progress);
 }
@@ -1965,7 +1954,7 @@ function backlogBookTile(b){
   const vp=vPrices(b); const min=vp.length?Math.min(...vp.map(p=>p.price)):null;
   return pTile({title:b.title, img:b.cover, pending:(b.title||"")+" "+(b.author||""), rating:b.rating, href:b.link, ribbon:libraryRibbon(b),
     sub:`${esc(b.author||"")}${b.pages?` · ${b.pages} str.`:""}`,
-    below:`<div class="qa">${questPlatBtn("book",b.title,icon("book"),"Začít jako beletrii")}${questPlatBtn("book_self",b.title,icon("plant"),"Začít jako seberozvoj")}<button class="qb ico" data-setcatval="comic" data-setcattitle="${esc(b.title)}" title="Přeřadit do komiksů">${icon("comic")}</button>${rmBtn(b.title,"book")}${xpTag("book")}</div>
+    below:`<div class="qa">${startBtn("book", b.title)}<button class="qb ico" data-setcatval="comic" data-setcattitle="${esc(b.title)}" title="Přeřadit do komiksů">${icon("comic")}</button>${rmBtn(b.title,"book")}${xpTag("book")}</div>
       ${min!=null||b.palmknihy?`<div class="qa">${min!=null?`<button class="lnk" data-more="${esc(b.title)}">od ${min} Kč ›</button>`:""}${libraryPill(b)}</div>`:""}`});
 }
 function backlogComicTile(c){
@@ -1976,12 +1965,11 @@ function backlogComicTile(c){
 function backlogMovieTile(m){
   return pTile({title:m.title, img:badImg(m.poster)?null:m.poster, rating:m.rating, ratingTitle:"ČSFD", href:m.url,
     sub:`${m.type==="seriál"?"Seriál":"Film"}${(m.vod||[])[0]?` · <span class="vod ${vodClass(m.vod[0])}">${esc(m.vod[0])}</span>`:m.year?` · ${esc(m.year)}`:""}`,
-    below:`<div class="qa">${questPlatBtn("movie_solo",m.title,icon("film"),"Začít sám")}${questPlatBtn("movie_duo",m.title,icon("heart"),"Začít s manželkou")}${rmBtn(m.title,"movie")}${xpTag("movie")}</div>`});
+    below:`<div class="qa">${startBtn("movie", m.title)}${rmBtn(m.title,"movie")}${xpTag("movie")}</div>`});
 }
 function backlogGameTile(g){
   const pt = ptBadge(g.title, g.url);
-  if(g.playdate) return wTile(g, {below:`<div class="qa">${questPlatBtn(PD_SLOTS.find(k=>isProgressActive(k,g.title))||pdFree()||"game_pd",g.title,icon("game"),"Začít na Playdate")}${rmBtn(g.title,"game")}${xpTag("game")}</div>`});
-  return wTile(g, {below:`${pt?`<div class="ptl" style="padding:2px 0 4px">${pt}</div>`:""}<div class="qa">${questPlatBtn("game_pc",g.title,icon("monitor"),"Začít na PC")}${questPlatBtn("game_ps5",g.title,icon("game"),"Začít na PS5")}${questPlatBtn("game_nsw2",g.title,icon("joystick"),"Začít na Switch 2")}${rmBtn(g.title,"game")}${xpTag("game")}</div>`});
+  return wTile(g, {below:`${pt?`<div class="ptl" style="padding:2px 0 4px">${pt}</div>`:""}<div class="qa">${startBtn("game", g.title)}${rmBtn(g.title,"game")}${xpTag("game")}</div>`});
 }
 
 /* ---- jednotlivé stránky ---- */
@@ -2012,10 +2000,10 @@ function viewNews(){
     html += `<div class="pagetop"></div>`;
   }
   html += statusNote(S.newsStatus, "novinky");
-  const active = Object.keys(PROG_CFG).filter(k=>S.progress[k]);
+  const active = Object.keys(QUEST_GROUPS).filter(g=>groupActive(g).length);
   const pull = hero ? " pull" : "";
   if(active.length){
-    html += `<section class="shelf${pull}"><h3>Pokračovat <small>tvoje aktivní questy</small><button class="more" data-goview="backlog">Můj seznam ›</button></h3><div class="srow">${progressCards(active)}</div></section>`;
+    html += `<section class="shelf${pull}"><h3>Pokračovat <small>tvoje aktivní questy</small><button class="more" data-goview="backlog">Můj seznam ›</button></h3><div class="srow">${active.map(progressGroupHtml).join("")}</div></section>`;
   }
   const sec = (t, small, arr, fn) => arr.length ? shelf(t, small, arr.map(fn).join("")) : "";
   const blocks = [
@@ -2530,7 +2518,7 @@ function viewBacklog(){
     <div class="st"><span style="color:var(--blue)">${icon("film")} Filmové</span><b>${movies.length}</b><small>filmy a seriály</small></div>
     <div class="st"><span style="color:var(--green)">${icon("game")} Herní</span><b>${games.length}</b><small>${hours?`${hours} h hraní · `:""}${games.filter(g=>{const st=czState(g.title);return st&&st.k!=="none";}).length} s češtinou</small></div>
     <div class="st"><span style="color:var(--red)">${icon("play")} Rozjeto</span><b>${activeN}</b><small>aktivních questů</small></div></div>`;
-  html += `<section class="shelf"><h3>Pokračovat <small>aktivní questy – jeden na kategorii, na Playdate i víc her</small></h3><div class="srow">${progressWidgetHtml()}</div></section>`;
+  html += `<section class="shelf"><h3>Pokračovat <small>tvoje aktivní questy</small></h3><div class="srow">${progressWidgetHtml()}</div></section>`;
   html += `<section class="shelf" style="margin-bottom:12px"><h3>Přidat do seznamu</h3></section>` + addPanelHtml();
   if(!S.backlog.length){
     html += `<div class="empty">Seznam je prázdný. Přidej tituly tlačítkem + na dlaždicích, nebo je vyhledej výše.</div>`;
@@ -2901,9 +2889,8 @@ function rmModalHtml(a){
   const b = S.backlog.find(x=>x.title===a.title && (x._category||"book")===a.cat);
   if(!b) return "";
   const label = {book:"Kniha", comic:"Komiks", game:"Hra", movie:b.type==="seriál"?"Seriál":"Film"}[a.cat];
-  const slots = Object.keys(PROG_CFG).filter(k=>(PROG_CFG[k].source||"game")===a.cat);
-  const live = slots.map(k=>S.progress[k]).find(p=>p && p.title===a.title);
-  const pct = live && live.total ? Math.round(live.current/live.total*100) : null;
+  const live = S.progress[activeSlot(a.cat, a.title)];
+  const pct = live && live.total ? Math.min(100, Math.round(live.current/live.total*100)) : null;
   const cover = b.cover||b.poster||b.image;
   return `<div class="modal-overlay" data-closemodal="1"><div class="modal rmm">
     <div class="hd">${cover?imgTag(cover,'class="cv"'):`<div class="cv" style="background:${grad(b.title)}"></div>`}<div><h2>Odebrat z Mého seznamu?</h2><div class="tiny">${esc(b.title)} · ${label}</div></div></div>
@@ -2916,7 +2903,7 @@ function questRmModalHtml(cat){
   if(!item) return "";
   const pct = item.total ? Math.min(100, Math.round(item.current/item.total*100)) : null;
   return `<div class="modal-overlay" data-closemodal="1"><div class="modal rmm">
-    <div class="hd">${item.image?imgTag(item.image,'class="cv"'):`<div class="cv" style="background:${grad(item.title)}"></div>`}<div><h2>Zrušit sledování?</h2><div class="tiny">${esc(item.title)} · ${PROG_SHORT[cat]}</div></div></div>
+    <div class="hd">${item.image?imgTag(item.image,'class="cv"'):`<div class="cv" style="background:${grad(item.title)}"></div>`}<div><h2>Zrušit sledování?</h2><div class="tiny">${esc(item.title)} · ${cfg.label}</div></div></div>
     <div class="wrn">${icon("bolt")} Přijdeš o zapsaný progres: ${fmtNum(item.current)}${item.total?` / ${item.total}`:""} ${cfg.unit}${pct!=null&&cfg.unit!=="%"?` (${pct} %)`:""}</div>
     <div class="tiny" style="margin-top:10px">V Mém seznamu titul zůstane.</div>
     <div class="mrow"><button class="btn" data-closemodal="1">Nechat</button><button class="btn danger" data-questyes="1">Zrušit sledování</button></div>
