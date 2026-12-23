@@ -884,7 +884,7 @@ function progressSlotHtml(cat){
     <div class="cb"><div class="ttl"><b class="clip" title="${esc(item.title)}">${esc(item.title)}</b><small>${fmtNum(item.current)} / ${item.total} ${cfg.unit} · ${pct} %</small></div><span class="pl"${cat.startsWith("book")?` style="color:${cfg.color}"`:""}><span class="prog-ic-c">${cfg.icon}</span>${PROG_SHORT[cat]}</span></div>
     ${isGame && ptBadge(item.title, item.url) ? `<div class="ptl">${ptBadge(item.title, item.url)}</div>` : ""}
     ${questXpLine(cat, item)}
-    <div class="ctl"><button class="qb ico" data-progdelta="${cat}:-1" title="−${cfg.step} ${cfg.unit}">${icon("minus")}</button><button class="qb go" data-progdelta="${cat}:1" title="+${cfg.step} ${cfg.unit}">${icon("plus")} ${cfg.step} ${cfg.unit}</button><span class="sp"></span>
+    <div class="ctl"><button class="qb ico" data-progdelta="${cat}:-1" title="−${cfg.step} ${cfg.unit}">${icon("minus")}</button><button class="qb go" data-progdelta="${cat}:1" title="+${cfg.step} ${cfg.unit}">${icon("plus")} ${cfg.step} ${cfg.unit}</button><span class="sp"></span>${isPdSlot(cat)&&pdFree()?`<button class="qb" data-progopen="${pdFree()}" title="Přidat další hru na Playdate">${icon("plus")} Další hra</button>`:""}
       <button class="qb ico" data-progedit="${cat}" title="Upravit">${icon("pencil")}</button><button class="qb ico rm" data-progremove="${cat}" title="Zrušit sledování">${icon("x")}</button></div>
   </div>`;
 }
@@ -900,6 +900,8 @@ function progressPdHtml(){
   const open = PD_SLOTS.find(k=>S.progSearching===k||S.progSetting===k);
   const form = open ? progressSlotHtml(open) : "";
   if(!act.length) return form || progressSlotHtml("game_pd");
+  // jediná hra = velká karta jako u ostatních questů, seznam až od dvou
+  if(act.length===1) return (open && open!==act[0] ? form : "") + progressSlotHtml(act[0]);
   const rows = act.map(k=>{
     const it = S.progress[k], pct = it.total ? Math.min(100, Math.round(it.current/it.total*100)) : 0;
     const r = xpCalc("game", {quest:it}), chl = r.B.some(b=>b.k==="challenge");
