@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:11:00.827Z",
+  "updatedAt": "2026-12-24T14:09:54.261Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -374,18 +374,6 @@
       "note": "Minimální konfigurace: Nvidia Geforce GTX 760 or equivalent, Intel Core i5 or equivalent"
     },
     {
-      "title": "Fear Not: Christmas Night",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1060 / AMD Radeon RX 580 (6 GB)",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580 (6 GB), Intel Core i5-8400 / AMD Ryzen 5 2600"
-    },
-    {
       "title": "MMOS: MMO Simulator",
       "tier": "green",
       "tiers": {
@@ -396,6 +384,18 @@
       "cpu": "Any",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Integrated, Any"
+    },
+    {
+      "title": "Fear Not: Christmas Night",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1060 / AMD Radeon RX 580 (6 GB)",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580 (6 GB), Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
       "title": "墨魂",
@@ -494,18 +494,6 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1660 / AMD RX 5600 XT, Intel Core i7-8700 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Fakutori",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "orange"
-      },
-      "gpu": "Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super",
-      "cpu": "Intel Core i5-12450H / RX 4050",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super, Intel Core i5-12450H / RX 4050"
-    },
-    {
       "title": "Red Life",
       "tier": "orange",
       "tiers": {
@@ -516,6 +504,18 @@
       "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6600 XT (8GB), Intel Core i7-8700 / AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Fakutori",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super",
+      "cpu": "Intel Core i5-12450H / RX 4050",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super, Intel Core i5-12450H / RX 4050"
     },
     {
       "title": "The Backrooms : Threshold",
@@ -686,18 +686,6 @@
       "note": "Doporučená konfigurace: Nvidia RTX 3060 Ti / AMD Radeon RX 6700 XT / Intel Arc B580, Intel Core i7-10700 / AMD Ryzen 7 3700X"
     },
     {
-      "title": "SNOWBALLZ",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 2070 / AMD RX 6700 XT",
-      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 2070 / AMD RX 6700 XT, Intel Core i7-10700 / AMD Ryzen 7 3700X"
-    },
-    {
       "title": "Pocket Cultivation",
       "tier": "green",
       "tiers": {
@@ -708,6 +696,18 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or better",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GTX 750 Ti / AMD Radeon RX 550 / Intel Iris Xe or better, Intel Core i5-8400 / AMD Ryzen 5 2600 or better"
+    },
+    {
+      "title": "SNOWBALLZ",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 2070 / AMD RX 6700 XT",
+      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 2070 / AMD RX 6700 XT, Intel Core i7-10700 / AMD Ryzen 7 3700X"
     },
     {
       "title": "Breeder Protocol",
@@ -1056,6 +1056,42 @@
       "cpu": "Intel® Core™ i5-8400 Processor",
       "usedMinimum": true,
       "note": "Minimální konfigurace: GeForce GTX 1060 (6GB) or equivalent, Intel® Core™ i5-8400 Processor"
+    },
+    {
+      "title": "MOUSE: P.I. For Hire",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "GeForce RTX 3060 / Intel Arc B570 / Radeon RX 7600",
+      "cpu": "Intel Core i5 9600 / Ryzen 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: GeForce RTX 3060 / Intel Arc B570 / Radeon RX 7600, Intel Core i5 9600 / Ryzen 3600"
+    },
+    {
+      "title": "Hellblade II: Senua’s Saga",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "Nvidia RTX 3080 | AMD RX 6800 XT | Intel Arc A770",
+      "cpu": "Intel i7-10700K | AMD Ryzen 5 5600X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia RTX 3080 | AMD RX 6800 XT | Intel Arc A770, Intel i7-10700K | AMD Ryzen 5 5600X"
+    },
+    {
+      "title": "Gears of War: E-Day",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT",
+      "cpu": "AMD Ryzen 5 5600 / Intel i5-11600K",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT, AMD Ryzen 5 5600 / Intel i5-11600K"
     }
   ]
 }
