@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T00:09:57.481Z",
+  "updatedAt": "2026-12-25T01:09:25.176Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -194,18 +194,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent, Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent"
     },
     {
-      "title": "Dropnauts",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660 / AMD Radeon RX 5600 XT, 6 GB VRAM",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 (6 cores)",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 5600 XT, 6 GB VRAM, Intel Core i5-8400 / AMD Ryzen 5 2600 (6 cores)"
-    },
-    {
       "title": "Pigeon Agents",
       "tier": "green",
       "tiers": {
@@ -218,16 +206,16 @@
       "note": "Minimální konfigurace: DirectX 12 or Vulkan capable GPU, GTX 1050 / RX 560 or better, Quad-core CPU, 2.5 GHz"
     },
     {
-      "title": "Galaxy Unwritten",
-      "tier": "red",
+      "title": "Dropnauts",
+      "tier": "green",
       "tiers": {
-        "allyx": "red",
+        "allyx": "green",
         "pc": "green"
       },
-      "gpu": "NVIDIA GeForce RTX 3060 (12 GB VRAM) / AMD Radeon RX 6700 XT (12 GB VRAM)",
-      "cpu": "6-core processor",
+      "gpu": "NVIDIA GeForce GTX 1660 / AMD Radeon RX 5600 XT, 6 GB VRAM",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 (6 cores)",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 (12 GB VRAM) / AMD Radeon RX 6700 XT (12 GB VRAM), 6-core processor"
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 5600 XT, 6 GB VRAM, Intel Core i5-8400 / AMD Ryzen 5 2600 (6 cores)"
     },
     {
       "title": "777 HERO ~The One Who Defies Time~",
@@ -240,6 +228,18 @@
       "cpu": "2 cores, 4 threads (comparable to i3-6100 or Ryzen 3 1200)",
       "usedMinimum": true,
       "note": "Minimální konfigurace: Integrated graphics with DirectX 12 support (comparable to Intel UHD 620), 2 cores, 4 threads (comparable to i3-6100 or Ryzen 3 1200)"
+    },
+    {
+      "title": "Galaxy Unwritten",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 (12 GB VRAM) / AMD Radeon RX 6700 XT (12 GB VRAM)",
+      "cpu": "6-core processor",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 (12 GB VRAM) / AMD Radeon RX 6700 XT (12 GB VRAM), 6-core processor"
     },
     {
       "title": "Quickdrive",
@@ -542,6 +542,18 @@
       "note": "Minimální konfigurace: Nvidia GTX 960 , AMD RX 560, core i5-9400"
     },
     {
+      "title": "Subtransit Drive",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "Nvidia GeForce RTX 3060 | AMD RX 6600",
+      "cpu": "Intel® Core™ i7 (6th gen) or AMD equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Nvidia GeForce RTX 3060 | AMD RX 6600, Intel® Core™ i7 (6th gen) or AMD equivalent"
+    },
+    {
       "title": "Ant Mill Inc",
       "tier": "green",
       "tiers": {
@@ -564,18 +576,6 @@
       "cpu": "2.0 GHz 64-bit",
       "usedMinimum": true,
       "note": "Minimální konfigurace: 256 MB graphics memory, 2.0 GHz 64-bit"
-    },
-    {
-      "title": "Subtransit Drive",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "Nvidia GeForce RTX 3060 | AMD RX 6600",
-      "cpu": "Intel® Core™ i7 (6th gen) or AMD equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia GeForce RTX 3060 | AMD RX 6600, Intel® Core™ i7 (6th gen) or AMD equivalent"
     },
     {
       "title": "Stuck On Me",
@@ -782,6 +782,18 @@
       "note": "Minimální konfigurace: Support for OpenGL 3.3, 2.5Ghz or better"
     },
     {
+      "title": "Carrot Planet",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 570",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 570, Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
       "title": "HANGOUT",
       "tier": "green",
       "tiers": {
@@ -804,18 +816,6 @@
       "cpu": "Intel Core i5-8400 | AMD Ryzen 5 2600X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1050 series or similar, Intel Core i5-8400 | AMD Ryzen 5 2600X"
-    },
-    {
-      "title": "Carrot Planet",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 570",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 570, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
       "title": "Todo Crew",
@@ -1080,6 +1080,18 @@
       "cpu": "Intel i7-10700K | AMD Ryzen 5 5600X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia RTX 3080 | AMD RX 6800 XT | Intel Arc A770, Intel i7-10700K | AMD Ryzen 5 5600X"
+    },
+    {
+      "title": "Gears of War: E-Day",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT",
+      "cpu": "AMD Ryzen 5 5600 / Intel i5-11600K",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 5060 / NVIDIA GeForce RTX 3060ti / AMD Radeon RX 6700 XT / Radeon RX 9060 XT, AMD Ryzen 5 5600 / Intel i5-11600K"
     }
   ]
 }
