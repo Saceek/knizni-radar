@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:09:08.468Z",
+  "updatedAt": "2026-12-26T12:09:02.565Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -110,18 +110,6 @@
       "note": "Minimální konfigurace: 512 mb, 2 GHc +"
     },
     {
-      "title": "DataCenter Tycoon",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM)",
-      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM), Intel Core i7-10700 / AMD Ryzen 7 3700X"
-    },
-    {
       "title": "OneShot: The Pancake Episode",
       "tier": "green",
       "tiers": {
@@ -132,6 +120,18 @@
       "cpu": null,
       "usedMinimum": false,
       "note": "Doporučená konfigurace: OpenGL 2.1 compatible"
+    },
+    {
+      "title": "DataCenter Tycoon",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM)",
+      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM), Intel Core i7-10700 / AMD Ryzen 7 3700X"
     },
     {
       "title": "Pigeon Agents",
@@ -170,18 +170,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 5600 XT, 6 GB VRAM, Intel Core i5-8400 / AMD Ryzen 5 2600 (6 cores)"
     },
     {
-      "title": "Meltdown Crew",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent, Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent"
-    },
-    {
       "title": "Galaxy Unwritten",
       "tier": "red",
       "tiers": {
@@ -192,6 +180,18 @@
       "cpu": "6-core processor",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 (12 GB VRAM) / AMD Radeon RX 6700 XT (12 GB VRAM), 6-core processor"
+    },
+    {
+      "title": "Meltdown Crew",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 590 or equivalent, Intel Core i5-8400 / AMD Ryzen 5 2600 or equivalent"
     },
     {
       "title": "777 HERO ~The One Who Defies Time~",
@@ -554,6 +554,18 @@
       "note": "Doporučená konfigurace: Integrated Graphics, Intel Core i5"
     },
     {
+      "title": "下凡",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "NVIDIA GeForce RTX 3070",
+      "cpu": "Intel i5 4代以上配置",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3070, Intel i5 4代以上配置"
+    },
+    {
       "title": "NowLoadingが終わらない",
       "tier": "green",
       "tiers": {
@@ -770,18 +782,6 @@
       "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
     },
     {
-      "title": "Tidy Bakery",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, 8 GB VRAM",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, 8 GB VRAM, Intel Core i5-10400 / AMD Ryzen 5 3600"
-    },
-    {
       "title": "Blood Rails",
       "tier": "green",
       "tiers": {
@@ -792,6 +792,18 @@
       "cpu": "Intel® Core™ i5-6600K / Core™ i7-4770 / AMD Ryzen™ 5 1400",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA® GeForce® RTX 2060 / AMD Radeon™ RX 580 - Sistema compatível com DirectX 12.0, Intel® Core™ i5-6600K / Core™ i7-4770 / AMD Ryzen™ 5 1400"
+    },
+    {
+      "title": "Tidy Bakery",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, 8 GB VRAM",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 / AMD Radeon RX 6600 XT, 8 GB VRAM, Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "The Incident at Galley House",
