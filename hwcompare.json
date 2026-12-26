@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:09:18.763Z",
+  "updatedAt": "2026-12-26T17:09:20.600Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -38,18 +38,6 @@
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 970, Intel Core i5-1135G7 @ 2.40GHZ"
     },
     {
-      "title": "Beatblock",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "OpenGL 3.3+",
-      "cpu": "Intel Core i3 / AMD (or equivalent)",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: OpenGL 3.3+, Intel Core i3 / AMD (or equivalent)"
-    },
-    {
       "title": "10 Million Pixels",
       "tier": "green",
       "tiers": {
@@ -60,6 +48,18 @@
       "cpu": "Intel Core i5 or AMD equivalent",
       "usedMinimum": true,
       "note": "Minimální konfigurace: NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 260X / Intel UHD 630, Intel Core i5 or AMD equivalent"
+    },
+    {
+      "title": "Beatblock",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "OpenGL 3.3+",
+      "cpu": "Intel Core i3 / AMD (or equivalent)",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: OpenGL 3.3+, Intel Core i3 / AMD (or equivalent)"
     },
     {
       "title": "Citystate Metropolis",
@@ -662,6 +662,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 / AMD Radeon RX 5600 XT (6 GB VRAM), 2.4 Ghz equivalent or greater"
     },
     {
+      "title": "Dead Zone Revive",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 11 compatible GPU",
+      "cpu": "Intel Core i5 or equivalent",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: DirectX 11 compatible GPU, Intel Core i5 or equivalent"
+    },
+    {
       "title": "Slimetopia",
       "tier": "green",
       "tiers": {
@@ -696,18 +708,6 @@
       "cpu": "Intel i5",
       "usedMinimum": true,
       "note": "Minimální konfigurace: NVIDIA GTX1080, Intel i5"
-    },
-    {
-      "title": "Dead Zone Revive",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 11 compatible GPU",
-      "cpu": "Intel Core i5 or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: DirectX 11 compatible GPU, Intel Core i5 or equivalent"
     },
     {
       "title": "Hexagod",
