@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:09:02.164Z",
+  "updatedAt": "2026-12-26T05:09:08.903Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -194,18 +194,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 (12 GB VRAM) / AMD Radeon RX 6700 XT (12 GB VRAM), 6-core processor"
     },
     {
-      "title": "777 HERO ~The One Who Defies Time~",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated graphics with DirectX 12 support (comparable to Intel UHD 620)",
-      "cpu": "2 cores, 4 threads (comparable to i3-6100 or Ryzen 3 1200)",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Integrated graphics with DirectX 12 support (comparable to Intel UHD 620), 2 cores, 4 threads (comparable to i3-6100 or Ryzen 3 1200)"
-    },
-    {
       "title": "Quickdrive",
       "tier": "green",
       "tiers": {
@@ -216,6 +204,18 @@
       "cpu": "Quad-core 64-bit CPU, 3 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: GeForce GTX 1060 / Radeon RX 580 or better, Quad-core 64-bit CPU, 3 GHz"
+    },
+    {
+      "title": "777 HERO ~The One Who Defies Time~",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated graphics with DirectX 12 support (comparable to Intel UHD 620)",
+      "cpu": "2 cores, 4 threads (comparable to i3-6100 or Ryzen 3 1200)",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Integrated graphics with DirectX 12 support (comparable to Intel UHD 620), 2 cores, 4 threads (comparable to i3-6100 or Ryzen 3 1200)"
     },
     {
       "title": "Tiny Fortress",
@@ -326,6 +326,18 @@
       "note": "Minimální konfigurace: Nvidia Geforce GTX 760 or equivalent, Intel Core i5 or equivalent"
     },
     {
+      "title": "Nobunaga Arena",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1660 (6 GB) / AMD Radeon RX 5600 XT (6 GB)",
+      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 (6 GB) / AMD Radeon RX 5600 XT (6 GB), Intel Core i5-10400 / AMD Ryzen 5 3600"
+    },
+    {
       "title": "MMOS: MMO Simulator",
       "tier": "green",
       "tiers": {
@@ -360,18 +372,6 @@
       "cpu": "Quad core 3.0 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560 or better, Quad core 3.0 GHz"
-    },
-    {
-      "title": "Nobunaga Arena",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1660 (6 GB) / AMD Radeon RX 5600 XT (6 GB)",
-      "cpu": "Intel Core i5-10400 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 (6 GB) / AMD Radeon RX 5600 XT (6 GB), Intel Core i5-10400 / AMD Ryzen 5 3600"
     },
     {
       "title": "Kaiju Princess: Super Survivor Showdown",
@@ -590,6 +590,18 @@
       "note": "Doporučená konfigurace: Nvidia RTX 3060 Ti / AMD Radeon RX 6700 XT / Intel Arc B580, Intel Core i7-10700 / AMD Ryzen 7 3700X"
     },
     {
+      "title": "下凡",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "NVIDIA GeForce RTX 3070",
+      "cpu": "Intel i5 4代以上配置",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3070, Intel i5 4代以上配置"
+    },
+    {
       "title": "Chuzzle 2",
       "tier": "green",
       "tiers": {
@@ -746,18 +758,6 @@
       "note": "Doporučená konfigurace: Nvidia RTX 2070 or AMD RX 9060, Core i5 11400 or Amd ryzen 5 5600"
     },
     {
-      "title": "TV Station Tycoon",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)",
-      "cpu": "Quad-core 2.5 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
-    },
-    {
       "title": "Dead Zone Revive",
       "tier": "green",
       "tiers": {
@@ -768,6 +768,18 @@
       "cpu": "Intel Core i5 or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: DirectX 11 compatible GPU, Intel Core i5 or equivalent"
+    },
+    {
+      "title": "TV Station Tycoon",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)",
+      "cpu": "Quad-core 2.5 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
     },
     {
       "title": "Tidy Bakery",
