@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:09:56.682Z",
+  "updatedAt": "2026-12-27T16:09:23.930Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -110,18 +110,6 @@
       "note": "Doporučená konfigurace: OpenGL 2.1 compatible"
     },
     {
-      "title": "Pigeon Agents",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 12 or Vulkan capable GPU, GTX 1050 / RX 560 or better",
-      "cpu": "Quad-core CPU, 2.5 GHz",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: DirectX 12 or Vulkan capable GPU, GTX 1050 / RX 560 or better, Quad-core CPU, 2.5 GHz"
-    },
-    {
       "title": "DataCenter Tycoon",
       "tier": "red",
       "tiers": {
@@ -132,6 +120,18 @@
       "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3060 Ti / AMD Radeon RX 6700 XT (8 GB VRAM), Intel Core i7-10700 / AMD Ryzen 7 3700X"
+    },
+    {
+      "title": "Pigeon Agents",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 12 or Vulkan capable GPU, GTX 1050 / RX 560 or better",
+      "cpu": "Quad-core CPU, 2.5 GHz",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: DirectX 12 or Vulkan capable GPU, GTX 1050 / RX 560 or better, Quad-core CPU, 2.5 GHz"
     },
     {
       "title": "Drop In - VR F2P",
@@ -386,18 +386,6 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 1060 or AMD RX 580 class graphics card, 6-core CPU, Intel Core i5 10th gen or AMD Ryzen 5 3600 or better"
     },
     {
-      "title": "Todo Crew",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "RTX 2070 / RX 6700 XT",
-      "cpu": "Intel Core i5-10600K / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: RTX 2070 / RX 6700 XT, Intel Core i5-10600K / AMD Ryzen 5 3600"
-    },
-    {
       "title": "The Backrooms : Threshold",
       "tier": "red",
       "tiers": {
@@ -408,6 +396,18 @@
       "cpu": "Intel Core i7-12700K / AMD Ryzen 7 5800X",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 4070 Super 12 GB / AMD RX 7800 XT 16 GB, Intel Core i7-12700K / AMD Ryzen 7 5800X"
+    },
+    {
+      "title": "Todo Crew",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "RTX 2070 / RX 6700 XT",
+      "cpu": "Intel Core i5-10600K / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: RTX 2070 / RX 6700 XT, Intel Core i5-10600K / AMD Ryzen 5 3600"
     },
     {
       "title": "Subtransit Drive",
@@ -422,18 +422,6 @@
       "note": "Doporučená konfigurace: Nvidia GeForce RTX 3060 | AMD RX 6600, Intel® Core™ i7 (6th gen) or AMD equivalent"
     },
     {
-      "title": "Red Life",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 3060 / AMD RX 6600 XT (8GB)",
-      "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6600 XT (8GB), Intel Core i7-8700 / AMD Ryzen 5 3600"
-    },
-    {
       "title": "Dumpster Diving Simulator",
       "tier": "green",
       "tiers": {
@@ -444,6 +432,18 @@
       "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GTX 1660 / AMD RX 5600 XT, Intel Core i7-8700 / AMD Ryzen 5 3600"
+    },
+    {
+      "title": "Red Life",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 3060 / AMD RX 6600 XT (8GB)",
+      "cpu": "Intel Core i7-8700 / AMD Ryzen 5 3600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6600 XT (8GB), Intel Core i7-8700 / AMD Ryzen 5 3600"
     },
     {
       "title": "Fakutori",
@@ -554,16 +554,16 @@
       "note": "Doporučená konfigurace: DirectX 11 compatible GPU, Intel Core i5 or equivalent"
     },
     {
-      "title": "NowLoadingが終わらない",
+      "title": "Carrot Planet",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "Intel HD Graphics 620 or better (DirectX 11 compatible)",
-      "cpu": "Intel i5+",
+      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 570",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": true,
-      "note": "Minimální konfigurace: Intel HD Graphics 620 or better (DirectX 11 compatible), Intel i5+"
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 570, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
       "title": "Pocket Cultivation",
@@ -578,16 +578,16 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 750 Ti / AMD Radeon RX 550 / Intel Iris Xe or better, Intel Core i5-8400 / AMD Ryzen 5 2600 or better"
     },
     {
-      "title": "Carrot Planet",
+      "title": "NowLoadingが終わらない",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "NVIDIA GeForce GTX 1650 / AMD Radeon RX 570",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "gpu": "Intel HD Graphics 620 or better (DirectX 11 compatible)",
+      "cpu": "Intel i5+",
       "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 1650 / AMD Radeon RX 570, Intel Core i5-8400 / AMD Ryzen 5 2600"
+      "note": "Minimální konfigurace: Intel HD Graphics 620 or better (DirectX 11 compatible), Intel i5+"
     },
     {
       "title": "PBA Pro Bowling 2027",
@@ -792,18 +792,6 @@
       "cpu": "Intel® Core™ i7-8700 / AMD Ryzen 5 3600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Nvidia GTX 2060 / AMD Radeon RX 5600 XT, Intel® Core™ i7-8700 / AMD Ryzen 5 3600"
-    },
-    {
-      "title": "Airsoft Online",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "orange"
-      },
-      "gpu": "GeForce RTX 4070",
-      "cpu": "Intel® Core™ i7 processor 14700K",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce RTX 4070, Intel® Core™ i7 processor 14700K"
     },
     {
       "title": "Valdrys",
