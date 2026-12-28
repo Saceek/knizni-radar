@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:09:38.621Z",
+  "updatedAt": "2026-12-28T10:09:01.829Z",
   "games": [
     {
       "title": "Path of Exile 2",
@@ -60,18 +60,6 @@
       "cpu": "Intel Core i3 / AMD (or equivalent)",
       "usedMinimum": true,
       "note": "Minimální konfigurace: OpenGL 3.3+, Intel Core i3 / AMD (or equivalent)"
-    },
-    {
-      "title": "Citystate Metropolis",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB)",
-      "cpu": "Intel i5-12400 / AMD Ryzen 5 7600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 3060ti (8GB) / AMD RX 6600 XT (8GB), Intel i5-12400 / AMD Ryzen 5 7600"
     },
     {
       "title": "Pigeon Agents",
@@ -204,18 +192,6 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580 (6 GB), Intel Core i5-8400 / AMD Ryzen 5 2600"
-    },
-    {
-      "title": "Tiny Fortress",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated graphics with OpenGL 3.3 support",
-      "cpu": "Intel i5 (2.0+ GHz) or equivalent",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Integrated graphics with OpenGL 3.3 support, Intel i5 (2.0+ GHz) or equivalent"
     },
     {
       "title": "DeCube",
@@ -506,18 +482,6 @@
       "note": "Doporučená konfigurace: DirectX 11 compatible GPU, Intel Core i5 or equivalent"
     },
     {
-      "title": "Metalstorm",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GT 730, Radeon R7 240",
-      "cpu": "Intel® Core™ i5 2400 3.4 GHz or i5 7400 3.5 GHz / AMD Ryzen R5 1600X 3.6 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: GeForce GT 730, Radeon R7 240, Intel® Core™ i5 2400 3.4 GHz or i5 7400 3.5 GHz / AMD Ryzen R5 1600X 3.6 GHz"
-    },
-    {
       "title": "Carrot Planet",
       "tier": "green",
       "tiers": {
@@ -686,18 +650,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1660 Super / AMD Radeon RX 5600 XT, Intel Core i5-9600K / AMD Ryzen 5 3600"
     },
     {
-      "title": "HANGOUT",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "GeForce GTX 1050 (2GB)",
-      "cpu": "i5-3570K 3.4 GHz 4 Core",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: GeForce GTX 1050 (2GB), i5-3570K 3.4 GHz 4 Core"
-    },
-    {
       "title": "Tidy Bakery",
       "tier": "orange",
       "tiers": {
@@ -722,6 +674,18 @@
       "note": "Doporučená konfigurace: NVIDIA® GeForce® RTX 2060 / AMD Radeon™ RX 580 - Sistema compatível com DirectX 12.0, Intel® Core™ i5-6600K / Core™ i7-4770 / AMD Ryzen™ 5 1400"
     },
     {
+      "title": "HANGOUT",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "GeForce GTX 1050 (2GB)",
+      "cpu": "i5-3570K 3.4 GHz 4 Core",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: GeForce GTX 1050 (2GB), i5-3570K 3.4 GHz 4 Core"
+    },
+    {
       "title": "Drain The Pool!",
       "tier": "green",
       "tiers": {
@@ -734,18 +698,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
-      "title": "TV Station Tycoon",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)",
-      "cpu": "Quad-core 2.5 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
-    },
-    {
       "title": "Starlit Archive: Idle Collector",
       "tier": "green",
       "tiers": {
@@ -756,6 +708,18 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560, Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
+      "title": "TV Station Tycoon",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent)",
+      "cpu": "Quad-core 2.5 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Integrated GPU with WebGL 2.0 support (Intel HD 4000 or equivalent), Quad-core 2.5 GHz"
     },
     {
       "title": "LIMINAL: Within",
