@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:09:31.989Z",
+  "updatedAt": "2026-12-30T03:09:17.064Z",
   "games": [
     {
       "title": "Defilade",
@@ -470,18 +470,6 @@
       "note": "Doporučená konfigurace: NVIDIA® GeForce® RTX 2060 / AMD Radeon™ RX 580 - Sistema compatível com DirectX 12.0, Intel® Core™ i5-6600K / Core™ i7-4770 / AMD Ryzen™ 5 1400"
     },
     {
-      "title": "Hexagod",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Support for OpenGL 3.3",
-      "cpu": "2.5Ghz or better",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Support for OpenGL 3.3, 2.5Ghz or better"
-    },
-    {
       "title": "Whispers from Below",
       "tier": "red",
       "tiers": {
@@ -492,6 +480,18 @@
       "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 12 GB / AMD RX 6700 XT, Intel Core i5-12400 / AMD Ryzen 5 5600"
+    },
+    {
+      "title": "Hexagod",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Support for OpenGL 3.3",
+      "cpu": "2.5Ghz or better",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: Support for OpenGL 3.3, 2.5Ghz or better"
     },
     {
       "title": "Coven of Thorns",
@@ -588,6 +588,18 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 1600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2070 / AMD Radeon RX 5700 XT, Intel Core i5-8400 / AMD Ryzen 5 1600"
+    },
+    {
+      "title": "Act Normal",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 11 or 12 compatible graphics card",
+      "cpu": "Intel Core i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: DirectX 11 or 12 compatible graphics card, Intel Core i5"
     },
     {
       "title": "The Incident at Galley House",
