@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T14:09:18.341Z",
+  "updatedAt": "2026-12-30T15:09:08.654Z",
   "games": [
     {
       "title": "Defilade",
@@ -434,18 +434,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1070 | AMD Radeon RX-6600, Intel Core i5-13400F | AMD Ryzen 5 7600x"
     },
     {
-      "title": "Chuzzle 2",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Any",
-      "cpu": "Any",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: Any, Any"
-    },
-    {
       "title": "Blood Rails",
       "tier": "green",
       "tiers": {
@@ -542,6 +530,18 @@
       "note": "Doporučená konfigurace: NVIDIA GTX 750 Ti / AMD Radeon R7 260X, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
+      "title": "Hero of the Kingdom: Echoes",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 11.0 compatible",
+      "cpu": null,
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: DirectX 11.0 compatible"
+    },
+    {
       "title": "LIMINAL: Within",
       "tier": "orange",
       "tiers": {
@@ -554,16 +554,16 @@
       "note": "Doporučená konfigurace: Nvidia GTX 2060 / AMD Radeon RX 5600 XT, Intel® Core™ i7-8700 / AMD Ryzen 5 3600"
     },
     {
-      "title": "Hero of the Kingdom: Echoes",
+      "title": "Act Normal",
       "tier": "green",
       "tiers": {
         "allyx": "green",
         "pc": "green"
       },
-      "gpu": "DirectX 11.0 compatible",
-      "cpu": null,
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: DirectX 11.0 compatible"
+      "gpu": "DirectX 11 or 12 compatible graphics card",
+      "cpu": "Intel Core i5",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: DirectX 11 or 12 compatible graphics card, Intel Core i5"
     },
     {
       "title": "KYIV 2027",
@@ -588,18 +588,6 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 1600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA RTX 2070 / AMD Radeon RX 5700 XT, Intel Core i5-8400 / AMD Ryzen 5 1600"
-    },
-    {
-      "title": "Act Normal",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 11 or 12 compatible graphics card",
-      "cpu": "Intel Core i5",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: DirectX 11 or 12 compatible graphics card, Intel Core i5"
     },
     {
       "title": "The Incident at Galley House",
