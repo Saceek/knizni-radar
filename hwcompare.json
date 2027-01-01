@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:08:18.853Z",
+  "updatedAt": "2027-01-01T06:08:49.949Z",
   "games": [
     {
       "title": "Defilade",
@@ -290,6 +290,18 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 SUPER / RTX 3060 or AMD Radeon RX 6600, 8 GB, Intel Core i7-9700K or AMD Ryzen 5 5600X"
     },
     {
+      "title": "Tactical Commanders R",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "DirectX 11 compatible GPU",
+      "cpu": "Intel Core i3",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: DirectX 11 compatible GPU, Intel Core i3"
+    },
+    {
       "title": "Pocket Cultivation",
       "tier": "green",
       "tiers": {
@@ -312,18 +324,6 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1060 / AMD Radeon RX 580, Intel Core i5-8400 / AMD Ryzen 5 2600"
-    },
-    {
-      "title": "Tactical Commanders R",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "DirectX 11 compatible GPU",
-      "cpu": "Intel Core i3",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: DirectX 11 compatible GPU, Intel Core i3"
     },
     {
       "title": "PBA Pro Bowling 2027",
@@ -434,18 +434,6 @@
       "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6600 XT, Intel Core i7-10700 / AMD Ryzen 7 3700X"
     },
     {
-      "title": "Valdrys",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "Dedicated GPU with 2 GB VRAM",
-      "cpu": "Quad-core 3.0 GHz",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Dedicated GPU with 2 GB VRAM, Quad-core 3.0 GHz"
-    },
-    {
       "title": "Bow Before the Horde",
       "tier": "green",
       "tiers": {
@@ -456,6 +444,18 @@
       "cpu": "64-bit dual-core CPU, Intel Core i3-4130 / AMD FX-6300 or equivalent",
       "usedMinimum": true,
       "note": "Minimální konfigurace: OpenGL 4.3 compatible GPU with 2 GB VRAM, NVIDIA GeForce GTX 960 / AMD Radeon RX 470 or equivalent, 64-bit dual-core CPU, Intel Core i3-4130 / AMD FX-6300 or equivalent"
+    },
+    {
+      "title": "Valdrys",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Dedicated GPU with 2 GB VRAM",
+      "cpu": "Quad-core 3.0 GHz",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Dedicated GPU with 2 GB VRAM, Quad-core 3.0 GHz"
     },
     {
       "title": "Hero of the Kingdom: Echoes",
