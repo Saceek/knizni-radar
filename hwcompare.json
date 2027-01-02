@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:09:16.317Z",
+  "updatedAt": "2027-01-02T10:09:27.040Z",
   "games": [
     {
       "title": "Todo Crew",
@@ -206,6 +206,18 @@
       "note": "Minimální konfigurace: DirectX 11 compatible GPU, Intel Core i3"
     },
     {
+      "title": "AFK Throne",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "Dedicated graphics card with DirectX 11 support",
+      "cpu": "Quad-core processor",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Dedicated graphics card with DirectX 11 support, Quad-core processor"
+    },
+    {
       "title": "Fakutori",
       "tier": "red",
       "tiers": {
@@ -350,18 +362,6 @@
       "note": "Doporučená konfigurace: GeForce RTX 2060 / Radeon RX 5600 XT, AMD Ryzen 5 5600X / Intel Core i5-12400"
     },
     {
-      "title": "KYIV 2027",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA RTX 3060 / AMD RX 6600 XT",
-      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6600 XT, Intel Core i7-10700 / AMD Ryzen 7 3700X"
-    },
-    {
       "title": "Bow Before the Horde",
       "tier": "green",
       "tiers": {
@@ -372,6 +372,18 @@
       "cpu": "64-bit dual-core CPU, Intel Core i3-4130 / AMD FX-6300 or equivalent",
       "usedMinimum": true,
       "note": "Minimální konfigurace: OpenGL 4.3 compatible GPU with 2 GB VRAM, NVIDIA GeForce GTX 960 / AMD Radeon RX 470 or equivalent, 64-bit dual-core CPU, Intel Core i3-4130 / AMD FX-6300 or equivalent"
+    },
+    {
+      "title": "KYIV 2027",
+      "tier": "orange",
+      "tiers": {
+        "allyx": "orange",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 3060 / AMD RX 6600 XT",
+      "cpu": "Intel Core i7-10700 / AMD Ryzen 7 3700X",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 3060 / AMD RX 6600 XT, Intel Core i7-10700 / AMD Ryzen 7 3700X"
     },
     {
       "title": "HANGOUT",
@@ -434,18 +446,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1650, or equivalent, Quad-core Intel or AMD processor with 64-bit and SSE4.2 support"
     },
     {
-      "title": "Grape Stomper",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 960",
-      "cpu": "Intel Core i3-8100 or AMD Ryzen 3 1200",
-      "usedMinimum": true,
-      "note": "Minimální konfigurace: NVIDIA GeForce GTX 960, Intel Core i3-8100 or AMD Ryzen 3 1200"
-    },
-    {
       "title": "No Questions Asked? As If!",
       "tier": "green",
       "tiers": {
@@ -456,6 +456,18 @@
       "cpu": "Quad-core 3.0 GHz",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: Any dedicated graphics card, Quad-core 3.0 GHz"
+    },
+    {
+      "title": "Grape Stomper",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 960",
+      "cpu": "Intel Core i3-8100 or AMD Ryzen 3 1200",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 960, Intel Core i3-8100 or AMD Ryzen 3 1200"
     },
     {
       "title": "WarOS",
