@@ -14,6 +14,7 @@ function normalizeGameTitle(s) {
   if (!s) return "";
   return s
     .replace(/[™®©]/g, "")
+    .replace(/[’‘`´]/g, "'") // Steam píše ’, katalog Game Passu '
     .replace(/\([^)]*\)/g, "")
     .replace(EDITION_RE, "")
     .replace(SUFFIX_RE, "")

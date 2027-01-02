@@ -1420,7 +1420,7 @@ const GP_EDITION_RE = /\b(standard|deluxe|ultimate|complete|goty|game of the yea
 const GP_SUFFIX_RE = /\s*[-–]?\s*\b(windows( edition)?|game preview|pc)\b\s*$/gi;
 function normalizeGameTitle(s){
   if(!s) return "";
-  return s.replace(/[™®©]/g,"").replace(/\([^)]*\)/g,"").replace(GP_EDITION_RE,"").replace(GP_SUFFIX_RE,"")
+  return s.replace(/[™®©]/g,"").replace(/[’‘`´]/g,"'").replace(/\([^)]*\)/g,"").replace(GP_EDITION_RE,"").replace(GP_SUFFIX_RE,"")
     .toLowerCase().replace(/[^a-z0-9'\s]/g," ").replace(/\s+/g," ").trim();
 }
 function isInGamePass(name){ return S.gamePassSet ? S.gamePassSet.has(normalizeGameTitle(name)) : false; }
@@ -2509,7 +2509,8 @@ function viewMetacritic(){
 
 function viewBacklog(){
   const byRarity=(a,b)=>rarityRank(b.rating)-rarityRank(a.rating) || (b.rating??-1)-(a.rating??-1);
-  const books=backlogByCategory("book").sort(byRarity), comics=backlogByCategory("comic").sort(byRarity), movies=backlogByCategory("movie").sort(byRarity), games=backlogByCategory("game").sort(byRarity);
+  const saleOf=g=>g.gamePass?0:(g.discount||0); // hry v Game Passu se dle slevy neřadí
+  const books=backlogByCategory("book").sort(byRarity), comics=backlogByCategory("comic").sort(byRarity), movies=backlogByCategory("movie").sort(byRarity), games=backlogByCategory("game").sort((a,b)=>saleOf(b)-saleOf(a) || byRarity(a,b)); // hry: největší sleva první, bez slevy dle hodnocení
   const questXP = books.length*xpCalc("book").xp + comics.length*xpCalc("comic").xp + movies.length*xpCalc("movie").xp + games.length*xpCalc("game").xp;
   const hours = Math.round(games.reduce((s,g)=>s+(hltbFor(g.title)?.hours||0),0));
   const activeN = Object.values(S.progress).filter(Boolean).length;
@@ -2524,7 +2525,7 @@ function viewBacklog(){
   if(!S.backlog.length){
     html += `<div class="empty">Seznam je prázdný. Přidej tituly tlačítkem + na dlaždicích, nebo je vyhledej výše.</div>`;
   } else {
-    html += shelf("Herní questy", games.length, games.map(backlogGameTile).join(""));
+    html += shelf("Herní questy", `${games.length}${games.some(saleOf)?" · dle slevy":""}`, games.map(backlogGameTile).join(""));
     html += shelf("Čtecí questy", books.length, books.map(backlogBookTile).join(""));
     html += shelf("Komiksové questy", comics.length, comics.map(backlogComicTile).join(""));
     html += shelf("Filmové questy", movies.length, movies.map(backlogMovieTile).join(""));
