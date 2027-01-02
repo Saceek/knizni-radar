@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:08:01.978Z",
+  "updatedAt": "2027-01-02T06:09:30.932Z",
   "games": [
     {
       "title": "Beatblock",
@@ -146,6 +146,18 @@
       "note": "Doporučená konfigurace: Nvidia GeForce RTX 3060 | AMD RX 6600, Intel® Core™ i7 (6th gen) or AMD equivalent"
     },
     {
+      "title": "Starlit Archive: Idle Collector",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 1050 / AMD Radeon RX 560",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560, Intel Core i5-8400 / AMD Ryzen 5 2600"
+    },
+    {
       "title": "Kaiju Princess: Super Survivor Showdown",
       "tier": "green",
       "tiers": {
@@ -168,18 +180,6 @@
       "cpu": "Intel Core i5 or equivalent",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: OpenGL 3.0 compatible graphics card, Intel Core i5 or equivalent"
-    },
-    {
-      "title": "Starlit Archive: Idle Collector",
-      "tier": "green",
-      "tiers": {
-        "allyx": "green",
-        "pc": "green"
-      },
-      "gpu": "NVIDIA GeForce GTX 1050 / AMD Radeon RX 560",
-      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA GeForce GTX 1050 / AMD Radeon RX 560, Intel Core i5-8400 / AMD Ryzen 5 2600"
     },
     {
       "title": "Dead Zone Revive",
@@ -206,18 +206,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 3070, Intel i5 4代以上配置"
     },
     {
-      "title": "Fakutori",
-      "tier": "red",
-      "tiers": {
-        "allyx": "red",
-        "pc": "orange"
-      },
-      "gpu": "Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super",
-      "cpu": "Intel Core i5-12450H / RX 4050",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super, Intel Core i5-12450H / RX 4050"
-    },
-    {
       "title": "Tactical Commanders R",
       "tier": "green",
       "tiers": {
@@ -228,6 +216,18 @@
       "cpu": "Intel Core i3",
       "usedMinimum": true,
       "note": "Minimální konfigurace: DirectX 11 compatible GPU, Intel Core i3"
+    },
+    {
+      "title": "Fakutori",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "orange"
+      },
+      "gpu": "Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super",
+      "cpu": "Intel Core i5-12450H / RX 4050",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: Ryzen 9 7900 / NVIDIA GeForce RTX 4070 Super, Intel Core i5-12450H / RX 4050"
     },
     {
       "title": "Ant Mill Inc",
@@ -254,18 +254,6 @@
       "note": "Doporučená konfigurace: NVIDIA GeForce RTX 2060 SUPER / RTX 3060 or AMD Radeon RX 6600, 8 GB, Intel Core i7-9700K or AMD Ryzen 5 5600X"
     },
     {
-      "title": "Did You See That?",
-      "tier": "orange",
-      "tiers": {
-        "allyx": "orange",
-        "pc": "green"
-      },
-      "gpu": "Nvidia RTX 2070 or AMD RX 9060",
-      "cpu": "Core i5 11400 or Amd ryzen 5 5600",
-      "usedMinimum": false,
-      "note": "Doporučená konfigurace: Nvidia RTX 2070 or AMD RX 9060, Core i5 11400 or Amd ryzen 5 5600"
-    },
-    {
       "title": "Metalstorm",
       "tier": "green",
       "tiers": {
@@ -278,16 +266,16 @@
       "note": "Doporučená konfigurace: GeForce GT 730, Radeon R7 240, Intel® Core™ i5 2400 3.4 GHz or i5 7400 3.5 GHz / AMD Ryzen R5 1600X 3.6 GHz"
     },
     {
-      "title": "Whispers from Below",
-      "tier": "red",
+      "title": "Did You See That?",
+      "tier": "orange",
       "tiers": {
-        "allyx": "red",
+        "allyx": "orange",
         "pc": "green"
       },
-      "gpu": "NVIDIA RTX 3060 12 GB / AMD RX 6700 XT",
-      "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600",
+      "gpu": "Nvidia RTX 2070 or AMD RX 9060",
+      "cpu": "Core i5 11400 or Amd ryzen 5 5600",
       "usedMinimum": false,
-      "note": "Doporučená konfigurace: NVIDIA RTX 3060 12 GB / AMD RX 6700 XT, Intel Core i5-12400 / AMD Ryzen 5 5600"
+      "note": "Doporučená konfigurace: Nvidia RTX 2070 or AMD RX 9060, Core i5 11400 or Amd ryzen 5 5600"
     },
     {
       "title": "Pocket Cultivation",
@@ -300,6 +288,18 @@
       "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600 or better",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: NVIDIA GTX 750 Ti / AMD Radeon RX 550 / Intel Iris Xe or better, Intel Core i5-8400 / AMD Ryzen 5 2600 or better"
+    },
+    {
+      "title": "Whispers from Below",
+      "tier": "red",
+      "tiers": {
+        "allyx": "red",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA RTX 3060 12 GB / AMD RX 6700 XT",
+      "cpu": "Intel Core i5-12400 / AMD Ryzen 5 5600",
+      "usedMinimum": false,
+      "note": "Doporučená konfigurace: NVIDIA RTX 3060 12 GB / AMD RX 6700 XT, Intel Core i5-12400 / AMD Ryzen 5 5600"
     },
     {
       "title": "Drain The Pool!",
@@ -468,6 +468,18 @@
       "cpu": "8 Core Processor ( Intel Core i7 9th or AMD Ryzen 3x00 series )",
       "usedMinimum": false,
       "note": "Doporučená konfigurace: 8GB VRAM ( Nvidia GTX 1080 TI / AMD RX5700 / Intel ARC A580 ), 8 Core Processor ( Intel Core i7 9th or AMD Ryzen 3x00 series )"
+    },
+    {
+      "title": "Grape Stomper",
+      "tier": "green",
+      "tiers": {
+        "allyx": "green",
+        "pc": "green"
+      },
+      "gpu": "NVIDIA GeForce GTX 960",
+      "cpu": "Intel Core i3-8100 or AMD Ryzen 3 1200",
+      "usedMinimum": true,
+      "note": "Minimální konfigurace: NVIDIA GeForce GTX 960, Intel Core i3-8100 or AMD Ryzen 3 1200"
     },
     {
       "title": "The Incident at Galley House",
